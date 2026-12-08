@@ -79,7 +79,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=england&resource=student-asye-pathway",
       "markdownUrl": "https://social-work-resource.netlify.app/STUDENT_ASYE_PATHWAY.md",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final"
     },
     {
@@ -144,7 +144,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=england&resource=foundations",
       "markdownUrl": "https://social-work-resource.netlify.app/modules/01-Professional-Foundations.md",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final"
     },
     {
@@ -222,7 +222,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=england&resource=children",
       "markdownUrl": "https://social-work-resource.netlify.app/modules/07-Children-Families-and-Transitions.md",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final"
     },
     {
@@ -300,7 +300,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=england&resource=sources",
       "markdownUrl": "https://social-work-resource.netlify.app/SOURCE_LIBRARY.md",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final"
     },
     {
@@ -757,7 +757,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=scotland&resource=case-route-finder",
       "markdownUrl": "https://social-work-resource.netlify.app/content/scotland/resources/case-route-finder.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -771,7 +771,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=scotland&resource=flashcards",
       "markdownUrl": "https://social-work-resource.netlify.app/content/scotland/resources/flashcards.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -785,7 +785,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=scotland&resource=student-pathway",
       "markdownUrl": "https://social-work-resource.netlify.app/content/scotland/resources/student-pathway.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -799,7 +799,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=scotland&resource=glossary",
       "markdownUrl": "https://social-work-resource.netlify.app/content/scotland/resources/glossary.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -925,7 +925,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=scotland&resource=safeguarding",
       "markdownUrl": "https://social-work-resource.netlify.app/content/scotland/resources/safeguarding.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -967,7 +967,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=scotland&resource=quick-reference",
       "markdownUrl": "https://social-work-resource.netlify.app/content/scotland/resources/quick-reference.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -995,7 +995,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=scotland&resource=printable-tools",
       "markdownUrl": "https://social-work-resource.netlify.app/content/scotland/resources/printable-tools.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1009,7 +1009,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=scotland&resource=scenarios",
       "markdownUrl": "https://social-work-resource.netlify.app/content/scotland/resources/scenarios.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1023,7 +1023,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=scotland&resource=sources",
       "markdownUrl": "https://social-work-resource.netlify.app/content/scotland/resources/sources.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1121,7 +1121,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=northern-ireland&resource=case-route-finder",
       "markdownUrl": "https://social-work-resource.netlify.app/content/northern-ireland/resources/case-route-finder.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1135,7 +1135,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=northern-ireland&resource=flashcards",
       "markdownUrl": "https://social-work-resource.netlify.app/content/northern-ireland/resources/flashcards.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1149,7 +1149,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=northern-ireland&resource=student-pathway",
       "markdownUrl": "https://social-work-resource.netlify.app/content/northern-ireland/resources/student-pathway.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1163,7 +1163,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=northern-ireland&resource=glossary",
       "markdownUrl": "https://social-work-resource.netlify.app/content/northern-ireland/resources/glossary.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1275,7 +1275,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=northern-ireland&resource=mha",
       "markdownUrl": "https://social-work-resource.netlify.app/content/northern-ireland/resources/mha.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1331,7 +1331,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=northern-ireland&resource=quick-reference",
       "markdownUrl": "https://social-work-resource.netlify.app/content/northern-ireland/resources/quick-reference.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1359,7 +1359,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=northern-ireland&resource=printable-tools",
       "markdownUrl": "https://social-work-resource.netlify.app/content/northern-ireland/resources/printable-tools.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1373,7 +1373,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=northern-ireland&resource=scenarios",
       "markdownUrl": "https://social-work-resource.netlify.app/content/northern-ireland/resources/scenarios.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1387,7 +1387,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=northern-ireland&resource=sources",
       "markdownUrl": "https://social-work-resource.netlify.app/content/northern-ireland/resources/sources.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1485,7 +1485,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=ireland&resource=case-route-finder",
       "markdownUrl": "https://social-work-resource.netlify.app/content/ireland/resources/case-route-finder.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1499,7 +1499,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=ireland&resource=flashcards",
       "markdownUrl": "https://social-work-resource.netlify.app/content/ireland/resources/flashcards.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1513,7 +1513,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=ireland&resource=student-pathway",
       "markdownUrl": "https://social-work-resource.netlify.app/content/ireland/resources/student-pathway.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1527,7 +1527,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=ireland&resource=glossary",
       "markdownUrl": "https://social-work-resource.netlify.app/content/ireland/resources/glossary.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1639,7 +1639,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=ireland&resource=mha",
       "markdownUrl": "https://social-work-resource.netlify.app/content/ireland/resources/mha.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1695,7 +1695,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=ireland&resource=quick-reference",
       "markdownUrl": "https://social-work-resource.netlify.app/content/ireland/resources/quick-reference.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1723,7 +1723,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=ireland&resource=printable-tools",
       "markdownUrl": "https://social-work-resource.netlify.app/content/ireland/resources/printable-tools.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1737,7 +1737,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=ireland&resource=scenarios",
       "markdownUrl": "https://social-work-resource.netlify.app/content/ireland/resources/scenarios.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1751,7 +1751,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=ireland&resource=sources",
       "markdownUrl": "https://social-work-resource.netlify.app/content/ireland/resources/sources.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1849,7 +1849,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=new-zealand&resource=case-route-finder",
       "markdownUrl": "https://social-work-resource.netlify.app/content/new-zealand/resources/case-route-finder.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1863,7 +1863,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=new-zealand&resource=flashcards",
       "markdownUrl": "https://social-work-resource.netlify.app/content/new-zealand/resources/flashcards.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1877,7 +1877,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=new-zealand&resource=student-pathway",
       "markdownUrl": "https://social-work-resource.netlify.app/content/new-zealand/resources/student-pathway.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -1891,7 +1891,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=new-zealand&resource=glossary",
       "markdownUrl": "https://social-work-resource.netlify.app/content/new-zealand/resources/glossary.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2031,7 +2031,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=new-zealand&resource=children",
       "markdownUrl": "https://social-work-resource.netlify.app/content/new-zealand/resources/children.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2059,7 +2059,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=new-zealand&resource=quick-reference",
       "markdownUrl": "https://social-work-resource.netlify.app/content/new-zealand/resources/quick-reference.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2087,7 +2087,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=new-zealand&resource=printable-tools",
       "markdownUrl": "https://social-work-resource.netlify.app/content/new-zealand/resources/printable-tools.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2101,7 +2101,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=new-zealand&resource=scenarios",
       "markdownUrl": "https://social-work-resource.netlify.app/content/new-zealand/resources/scenarios.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2115,7 +2115,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=new-zealand&resource=sources",
       "markdownUrl": "https://social-work-resource.netlify.app/content/new-zealand/resources/sources.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2213,7 +2213,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-nsw&resource=case-route-finder",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-nsw/resources/case-route-finder.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2227,7 +2227,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-nsw&resource=flashcards",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-nsw/resources/flashcards.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2241,7 +2241,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-nsw&resource=student-pathway",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-nsw/resources/student-pathway.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2255,7 +2255,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-nsw&resource=glossary",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-nsw/resources/glossary.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2353,7 +2353,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-nsw&resource=dols",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-nsw/resources/dols.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2423,7 +2423,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-nsw&resource=quick-reference",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-nsw/resources/quick-reference.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2451,7 +2451,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-nsw&resource=printable-tools",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-nsw/resources/printable-tools.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2465,7 +2465,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-nsw&resource=scenarios",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-nsw/resources/scenarios.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -2479,7 +2479,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-nsw&resource=sources",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-nsw/resources/sources.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -3305,7 +3305,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-victoria&resource=case-route-finder",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-victoria/resources/case-route-finder.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -3319,7 +3319,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-victoria&resource=flashcards",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-victoria/resources/flashcards.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -3333,7 +3333,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-victoria&resource=student-pathway",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-victoria/resources/student-pathway.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -3347,7 +3347,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-victoria&resource=glossary",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-victoria/resources/glossary.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -3445,7 +3445,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-victoria&resource=dols",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-victoria/resources/dols.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": null,
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -3515,7 +3515,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-victoria&resource=quick-reference",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-victoria/resources/quick-reference.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -3543,7 +3543,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-victoria&resource=printable-tools",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-victoria/resources/printable-tools.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -3557,7 +3557,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-victoria&resource=scenarios",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-victoria/resources/scenarios.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },
@@ -3571,7 +3571,7 @@
       "interactiveUrl": "https://social-work-resource.netlify.app/?jurisdiction=australia-victoria&resource=sources",
       "markdownUrl": "https://social-work-resource.netlify.app/content/australia-victoria/resources/sources.md",
       "sourceCheckedAt": null,
-      "editorialUpdatedAt": "2026-10-22",
+      "editorialUpdatedAt": "2026-12-08",
       "releaseStatus": "final",
       "practiceReviewedAt": null
     },

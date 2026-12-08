@@ -91,6 +91,10 @@ The Mental Health (Northern Ireland) Order 1986 remains relevant alongside the p
 
 An approved social worker has specific training and functions. The medical recommendation, application and hospital processes should be distinguished. A general referral to mental-health services is not a compulsory admission application.
 
+The revised Mental Health (Northern Ireland) Order Code of Practice became operational on 1 September 2026. Use the revised Code with the operative Order and local procedures; publication of the Code does not fully commence the Mental Capacity Act.
+
+Right Care Right Person phase 2 began on 1 November 2026 for concern-for-welfare calls. Health or social care services may be the appropriate responders where police thresholds are not met. Police continue to respond where appropriate, including crime or real and immediate risk to life or serious harm. Agree the receiving service, escalation and contingency arrangements; do not interpret the programme as removing emergency police involvement.
+
 
 - Identify voluntary support and whether an assessment or treatment detention route is actually being considered.
 - Check the current Order, evidence for the particular criteria and the authorised professional’s role.
@@ -103,6 +107,8 @@ The Review Tribunal and the relevant hospital discharge or review processes addr
 
 - [Mental Health (Northern Ireland) Order 1986](https://www.legislation.gov.uk/nisi/1986/595/contents)
 - [Mental health services and support](https://www.nidirect.gov.uk/articles/mental-health-services-and-support)
+- [Revised Mental Health Order Code of Practice](https://www.health-ni.gov.uk/news/department-health-launches-revised-mental-health-order-code-practice)
+- [PSNI: Right Care Right Person phase 2](https://www.psni.police.uk/latest-news/launch-phase-two-right-care-right-person)
 
 
 ## Adult Safeguarding — Northern Ireland

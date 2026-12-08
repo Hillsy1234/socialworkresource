@@ -10,6 +10,8 @@ The Disability Act 2006 and Victorian Senior Practitioner arrangements operate a
 
 The Senior Practitioner publishes directions and prohibitions, including a permanent-prohibition notice dated September 2025. Check the current rules for the particular practice and cohort before considering an application. A prohibited practice is not made permissible by including it in a behaviour support plan.
 
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
+
 ## Describe what happens in everyday life
 
 Look beyond the label used by the service. Describe locked doors, staff responses to a request to leave, supervision, physical interventions, isolation, medication used to control behaviour and restrictions on visitors, money or communication. State when each measure operates, who applies it, its duration and its cumulative effect. Distinguish a person's preferred routine from a rule enforced by staff.
@@ -65,5 +67,8 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [Current directions and prohibitions](https://www.dffh.vic.gov.au/victorian-senior-practitioners-directions-and-prohibitions)
 - [Disability Act 2006](https://www.legislation.vic.gov.au/in-force/acts/disability-act-2006)
 - [NDIS implementing-provider rules](https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers)
+- [Aged Care Quality Bulletin November 2026: restrictive practices](https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
+
+Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.

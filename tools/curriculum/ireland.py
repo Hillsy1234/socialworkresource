@@ -86,3 +86,8 @@ GDPR and the Data Protection Act 2018 govern personal-data processing alongside 
 DATA['foundations']['legal'] += '\n\nThe Social Workers Registration Board Approved Qualifications Bye-Law 2026 (S.I. 50/2026) came into operation on 17 February 2026. It replaces S.I. 311/2022 while preserving registration or restoration applications received before that date. It approves specified qualifications: check the exact award and applicant route with CORU. It is not a new professional code, automatic registration or automatic recognition of an overseas qualification.'
 DATA['foundations']['sources'].extend([{'title': 'Approved Qualifications Bye-Law 2026 (S.I. 50/2026)', 'url': 'https://www.irishstatutebook.ie/eli/2026/si/50/made/en/pdf', 'category': 'legislation'}])
 DATA['foundations']['editorialUpdatedAt'] = '2026-10-22'
+
+# Verified December follow-up.
+DATA['mha']['legal'] += '\n\nOn 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.'
+DATA['mha']['sources'].append({'title': 'MHC: community residential mental-health standards', 'url': 'https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres', 'category': 'policy'})
+DATA['mha']['editorialUpdatedAt'] = '2026-12-08'

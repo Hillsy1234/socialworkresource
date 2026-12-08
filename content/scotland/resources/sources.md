@@ -46,6 +46,8 @@ Scottish Social Services Council (SSSC)
 
 - [Adult Support and Protection (Scotland) Act 2007](https://www.legislation.gov.uk/asp/2007/10/contents)
 - [2022 adult protection guidance](https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-guidance-general-practice/pages/2/)
+- [Commencement No. 3 Regulations 2026, SSI 2026/334](https://www.legislation.gov.uk/ssi/2026/334/contents/made)
+- [Ministerial update on domestic-abuse legislation, 3 November 2026](https://www.parliament.scot/-/media/files/committees/session-7/equalities-and-human-rights-committee/correspondence/2026/non-implementation-of-legislation-da-3-november-2026.pdf)
 
 
 ### Children, Families and Transitions — Scotland
@@ -79,4 +81,9 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
 
-Targeted editorial corrections on 22 October 2026: children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+Children (Care and Justice) commencement instrument SSI 2026/335 and the 1 December scrutiny committee report require detailed follow-up, including purpose limits and drafting concerns. No blanket commencement claim is made here.
+
+
+Targeted editorial corrections through 2026-12-08: safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.

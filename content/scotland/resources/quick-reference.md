@@ -112,6 +112,10 @@ The Adult Support and Protection (Scotland) Act 2007 concerns adults aged 16 or 
 
 The council’s inquiry duty, investigative powers and protection orders are distinct. The three criteria are not an eligibility test for ordinary support. A finding that this Act is not the appropriate route should lead to consideration of other available help, rather than automatic case closure.
 
+From 1 December 2026, section 109 of the Victims, Witnesses, and Justice Reform (Scotland) Act 2025 creates offences relating to breaches of specified protective orders made elsewhere in the UK, in the circumstances set out in that section. Check the exact order, offence conditions and advice from police or legal services. This is separate from the unimplemented Part 1 Domestic Abuse Protection (Scotland) Act 2021 scheme for notices and orders; do not describe that whole scheme as operational.
+
+The minister’s 3 November 2026 implementation letter distinguishes cross-border protective-order enforcement from further work needed on Domestic Abuse Protection Orders and Notices.
+
 
 - Refer concerns on the basis of the available evidence; a referrer need not prove that all criteria are met.
 - Consider each criterion explicitly in council inquiries and revisit it as circumstances change.
@@ -124,6 +128,8 @@ The 2022 Code explains participation, consent and the safeguards around investig
 
 - [Adult Support and Protection (Scotland) Act 2007](https://www.legislation.gov.uk/asp/2007/10/contents)
 - [2022 adult protection guidance](https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-guidance-general-practice/pages/2/)
+- [Commencement No. 3 Regulations 2026, SSI 2026/334](https://www.legislation.gov.uk/ssi/2026/334/contents/made)
+- [Ministerial update on domestic-abuse legislation, 3 November 2026](https://www.parliament.scot/-/media/files/committees/session-7/equalities-and-human-rights-committee/correspondence/2026/non-implementation-of-legislation-da-3-november-2026.pdf)
 
 
 ## Children, Families and Transitions — Scotland

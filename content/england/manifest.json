@@ -61,7 +61,8 @@
       "summary": "A guided pathway for students, newly qualified social workers, and practice educators.",
       "topicId": "student-pathway",
       "jurisdiction": "england",
-      "sourceCheckedAt": "2026-07-24"
+      "sourceCheckedAt": "2026-07-24",
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "glossary",
@@ -121,7 +122,8 @@
       "summary": "Values, standards, analysis, supervision, professional curiosity, and evidence.",
       "topicId": "foundations",
       "jurisdiction": "england",
-      "sourceCheckedAt": "2026-07-24"
+      "sourceCheckedAt": "2026-07-24",
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "care-act",
@@ -198,7 +200,7 @@
       "topicId": "children",
       "jurisdiction": "england",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "rights",
@@ -276,7 +278,7 @@
       "topicId": "sources",
       "jurisdiction": "england",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "about-us",
@@ -1718,7 +1720,7 @@
   ],
   "id": "england",
   "label": "England practice guide",
-  "version": "2026-10-22-legal-update",
+  "version": "2026-12-08-legal-update",
   "hero": "A practical learning hub for Care Act, MCA, DoLS, Mental Health Act, safeguarding, social work theory, children’s models, equality, human rights, and evidence-led recording.",
   "alerts": [
     "Targeted legal update: 22 October 2026; see the modules for scope and sources.",

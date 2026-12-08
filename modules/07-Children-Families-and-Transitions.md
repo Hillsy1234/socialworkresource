@@ -143,3 +143,15 @@ Targeted editorial update: 22 October 2026. New references and corrections are i
 From 1 September 2026 the supervision exemption from regulated activity with children was removed in England and Wales. Supervision alone no longer excludes a role where the other regulated-activity criteria are met. Recheck affected staff and volunteer roles, the required enhanced DBS and barred-list checks, and referral duties against current guidance.
 
 [DBS: September 2026 change](https://www.gov.uk/government/news/change-to-the-definition-of-regulated-activity-with-children-from-1-september-2026).
+
+
+## Targeted guidance update — 8 December 2026
+
+Working Together to Safeguard Children 2026 was updated on 13 November to include paragraphs 322–324 on multi-agency public protection arrangements (MAPPA). Use the current guidance when coordinating child safeguarding with offender risk management; this does not replace Children Act assessment or protection duties.
+
+Keeping Children Safe in Education 2026 was amended on 17 November: paragraph 406 links to work-experience placements for under-16s, DBS checks and regulated activity, and paragraph 407 was clarified. Check the current guidance for the actual placement and role rather than assuming all work-experience arrangements have identical checking requirements.
+
+- [Working Together: publication and change history](https://www.gov.uk/government/publications/working-together-to-safeguard-children--2)
+- [Keeping Children Safe in Education: publication and change history](https://www.gov.uk/government/publications/keeping-children-safe-in-education--2)
+
+These are targeted amendments to existing 2026 guidance, not wholly new November editions. This update is not a full independent practitioner review.

@@ -93,7 +93,7 @@
       "jurisdiction": "scotland",
       "topic": "safeguarding",
       "path": "content/scotland/resources/safeguarding.md",
-      "words": 759,
+      "words": 930,
       "localFramework": true,
       "localActions": true,
       "challengeRoute": true,
@@ -101,7 +101,9 @@
       "recordingExercise": true,
       "sourceUrls": [
         "https://www.legislation.gov.uk/asp/2007/10/contents",
-        "https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-guidance-general-practice/pages/2/"
+        "https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-guidance-general-practice/pages/2/",
+        "https://www.legislation.gov.uk/ssi/2026/334/contents/made",
+        "https://www.parliament.scot/-/media/files/committees/session-7/equalities-and-human-rights-committee/correspondence/2026/non-implementation-of-legislation-da-3-november-2026.pdf"
       ],
       "editorialExpandedAt": "2026-09-08",
       "practiceReviewedAt": null
@@ -217,7 +219,7 @@
       "jurisdiction": "northern-ireland",
       "topic": "mha",
       "path": "content/northern-ireland/resources/mha.md",
-      "words": 726,
+      "words": 894,
       "localFramework": true,
       "localActions": true,
       "challengeRoute": true,
@@ -225,7 +227,9 @@
       "recordingExercise": true,
       "sourceUrls": [
         "https://www.legislation.gov.uk/nisi/1986/595/contents",
-        "https://www.nidirect.gov.uk/articles/mental-health-services-and-support"
+        "https://www.nidirect.gov.uk/articles/mental-health-services-and-support",
+        "https://www.health-ni.gov.uk/news/department-health-launches-revised-mental-health-order-code-practice",
+        "https://www.psni.police.uk/latest-news/launch-phase-two-right-care-right-person"
       ],
       "editorialExpandedAt": "2026-09-08",
       "practiceReviewedAt": null
@@ -357,7 +361,7 @@
       "jurisdiction": "ireland",
       "topic": "mha",
       "path": "content/ireland/resources/mha.md",
-      "words": 771,
+      "words": 874,
       "localFramework": true,
       "localActions": true,
       "challengeRoute": true,
@@ -367,7 +371,8 @@
         "https://www.irishstatutebook.ie/eli/2026/act/11/section/1/enacted/en/html",
         "https://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/",
         "https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html",
-        "https://www.mhcirl.ie/"
+        "https://www.mhcirl.ie/",
+        "https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres"
       ],
       "editorialExpandedAt": "2026-09-08",
       "practiceReviewedAt": null
@@ -537,7 +542,7 @@
       "jurisdiction": "new-zealand",
       "topic": "children",
       "path": "content/new-zealand/resources/children.md",
-      "words": 990,
+      "words": 1101,
       "localFramework": true,
       "localActions": true,
       "challengeRoute": true,
@@ -548,7 +553,8 @@
         "https://practice.orangatamariki.govt.nz/policy/family-group-conferences-for-care-andor-protection-concerns",
         "https://practice.orangatamariki.govt.nz/policy/allocation-of-key-social-workers-co-social-workers-and-support-roles",
         "https://practice.orangatamariki.govt.nz/our-work/intake/intake-pathways/ncc-support-workers",
-        "https://practice.orangatamariki.govt.nz/policy/overseas-care-arrangements"
+        "https://practice.orangatamariki.govt.nz/policy/overseas-care-arrangements",
+        "https://practice.orangatamariki.govt.nz/policy/section-132-reports-to-the-family-court"
       ],
       "editorialExpandedAt": "2026-09-08",
       "practiceReviewedAt": null
@@ -630,7 +636,7 @@
       "jurisdiction": "australia-nsw",
       "topic": "dols",
       "path": "content/australia-nsw/resources/dols.md",
-      "words": 746,
+      "words": 864,
       "localFramework": true,
       "localActions": true,
       "challengeRoute": true,
@@ -638,7 +644,8 @@
       "recordingExercise": true,
       "sourceUrls": [
         "https://dcj.nsw.gov.au/service-providers/deliver-disability-services/restrictive-practices-authorisation-portal/policy.html",
-        "https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers"
+        "https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers",
+        "https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026"
       ],
       "editorialExpandedAt": "2026-09-08",
       "practiceReviewedAt": null
@@ -773,7 +780,7 @@
       "jurisdiction": "australia-victoria",
       "topic": "dols",
       "path": "content/australia-victoria/resources/dols.md",
-      "words": 769,
+      "words": 887,
       "localFramework": true,
       "localActions": true,
       "challengeRoute": true,
@@ -783,7 +790,8 @@
         "https://www.dffh.vic.gov.au/about-victorian-senior-practitioner",
         "https://www.dffh.vic.gov.au/victorian-senior-practitioners-directions-and-prohibitions",
         "https://www.legislation.vic.gov.au/in-force/acts/disability-act-2006",
-        "https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers"
+        "https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers",
+        "https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026"
       ],
       "editorialExpandedAt": "2026-09-08",
       "practiceReviewedAt": null

@@ -1,7 +1,7 @@
 {
   "id": "australia-victoria",
   "label": "Victoria practice guide",
-  "version": "2026-10-22-legal-update",
+  "version": "2026-12-08-legal-update",
   "hero": "Explore social work in Victoria: local legislation, professional standards, safeguarding, children and family practice, capacity and reflective learning.",
   "alerts": [
     "Use the Victoria sources and the procedures for the actual service and setting.",
@@ -53,7 +53,7 @@
       "path": "content/australia-victoria/resources/case-route-finder.md",
       "sourceCheckedAt": null,
       "slug": "case-route-finder-victoria",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "flashcards",
@@ -69,7 +69,7 @@
       "path": "content/australia-victoria/resources/flashcards.md",
       "sourceCheckedAt": null,
       "slug": "learning-flashcards-victoria",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "student-pathway",
@@ -85,7 +85,7 @@
       "path": "content/australia-victoria/resources/student-pathway.md",
       "sourceCheckedAt": null,
       "slug": "student-and-newly-qualified-pathway-victoria-victoria",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "glossary",
@@ -101,7 +101,7 @@
       "path": "content/australia-victoria/resources/glossary.md",
       "sourceCheckedAt": null,
       "slug": "practice-glossary-victoria",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "theory-practice",
@@ -211,7 +211,8 @@
       "path": "content/australia-victoria/resources/dols.md",
       "sourceCheckedAt": null,
       "slug": "restrictions-and-liberty-victoria-victoria",
-      "editorialExpandedAt": "2026-09-08"
+      "editorialExpandedAt": "2026-09-08",
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "mha",
@@ -291,7 +292,7 @@
       "path": "content/australia-victoria/resources/quick-reference.md",
       "sourceCheckedAt": null,
       "slug": "quick-reference-victoria",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "templates",
@@ -322,7 +323,7 @@
       "path": "content/australia-victoria/resources/printable-tools.md",
       "sourceCheckedAt": null,
       "slug": "printable-tools-victoria",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "scenarios",
@@ -338,7 +339,7 @@
       "path": "content/australia-victoria/resources/scenarios.md",
       "sourceCheckedAt": null,
       "slug": "practice-scenarios-victoria",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "sources",
@@ -354,7 +355,7 @@
       "path": "content/australia-victoria/resources/sources.md",
       "sourceCheckedAt": null,
       "slug": "source-library-victoria",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "about-us",
@@ -637,7 +638,7 @@
         },
         {
           "prompt": "Which distinction must be kept clear?",
-          "answer": "The Senior Practitioner publishes directions and prohibitions, including a permanent-prohibition notice dated September 2025. Check the current rules for the particular practice and cohort before considering an application. A prohibited practice is not made permissible by including it in a behaviour support plan."
+          "answer": "Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset."
         },
         {
           "prompt": "What are the key local actions?",
@@ -1634,7 +1635,7 @@
       "title": "Restrictions and Liberty",
       "fileName": "australia-victoria-dols-prompt.txt",
       "summary": "Describe actual restrictions, identify the setting-specific legal authority, test alternatives and make representation and review practical.",
-      "body": "Restrictions and Liberty\nVictoria practice guide practice guide\nLearning prompt, not an official statutory form. Use fictional or anonymised information.\n\nLocal framework:\nThe Disability Act 2006 and Victorian Senior Practitioner arrangements operate alongside the NDIS restrictive-practices framework where applicable. Authorised Program Officers, the Senior Practitioner, behaviour support practitioners and implementing providers have different responsibilities. A plan is not proof that every necessary authorisation or approval exists.\n\nThe Senior Practitioner publishes directions and prohibitions, including a permanent-prohibition notice dated September 2025. Check the current rules for the particular practice and cohort before considering an application. A prohibited practice is not made permissible by including it in a behaviour support plan.\n\nLocal pathway:\nIdentify the actual restriction, setting and whether the disability, mental-health or aged-care framework applies.\nFor the disability route, check the Authorised Program Officer and Senior Practitioner requirements and current prohibitions.\nCheck NDIS plan, authorisation and incident-reporting requirements separately where they apply.\nRecord participation, alternatives, conditions, review and the strategy for reducing the restriction.\n\nRecording prompts:\n1. Each restriction, setting, duration and actual effect\nNotes:\n\n2. The person’s wishes, understanding and objections\nNotes:\n\n3. Legal authority, decision-maker, limits and conditions\nNotes:\n\n4. Alternatives tried and the evidence about necessity\nNotes:\n\n5. Representation, review date, expiry and challenge\nNotes:\n\nChallenge and review:\nOPA, advocacy services and the relevant regulator can assist with concerns within their remits. The person needs a usable way to object and seek the applicable legal or administrative review. A guardian’s agreement does not remove the statutory restrictions on restraint.\n\nSources:\nhttps://www.dffh.vic.gov.au/about-victorian-senior-practitioner\nhttps://www.dffh.vic.gov.au/victorian-senior-practitioners-directions-and-prohibitions\nhttps://www.legislation.vic.gov.au/in-force/acts/disability-act-2006\nhttps://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers\n"
+      "body": "Restrictions and Liberty\nVictoria practice guide practice guide\nLearning prompt, not an official statutory form. Use fictional or anonymised information.\n\nLocal framework:\nThe Disability Act 2006 and Victorian Senior Practitioner arrangements operate alongside the NDIS restrictive-practices framework where applicable. Authorised Program Officers, the Senior Practitioner, behaviour support practitioners and implementing providers have different responsibilities. A plan is not proof that every necessary authorisation or approval exists.\n\nThe Senior Practitioner publishes directions and prohibitions, including a permanent-prohibition notice dated September 2025. Check the current rules for the particular practice and cohort before considering an application. A prohibited practice is not made permissible by including it in a behaviour support plan.\n\nAged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.\n\nLocal pathway:\nIdentify the actual restriction, setting and whether the disability, mental-health or aged-care framework applies.\nFor the disability route, check the Authorised Program Officer and Senior Practitioner requirements and current prohibitions.\nCheck NDIS plan, authorisation and incident-reporting requirements separately where they apply.\nRecord participation, alternatives, conditions, review and the strategy for reducing the restriction.\n\nRecording prompts:\n1. Each restriction, setting, duration and actual effect\nNotes:\n\n2. The person’s wishes, understanding and objections\nNotes:\n\n3. Legal authority, decision-maker, limits and conditions\nNotes:\n\n4. Alternatives tried and the evidence about necessity\nNotes:\n\n5. Representation, review date, expiry and challenge\nNotes:\n\nChallenge and review:\nOPA, advocacy services and the relevant regulator can assist with concerns within their remits. The person needs a usable way to object and seek the applicable legal or administrative review. A guardian’s agreement does not remove the statutory restrictions on restraint.\n\nSources:\nhttps://www.dffh.vic.gov.au/about-victorian-senior-practitioner\nhttps://www.dffh.vic.gov.au/victorian-senior-practitioners-directions-and-prohibitions\nhttps://www.legislation.vic.gov.au/in-force/acts/disability-act-2006\nhttps://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers\nhttps://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026\n"
     },
     {
       "id": "mha",

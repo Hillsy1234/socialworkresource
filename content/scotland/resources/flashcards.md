@@ -154,7 +154,7 @@ The Adult Support and Protection (Scotland) Act 2007 concerns adults aged 16 or 
 
 ### Which distinction must be kept clear?
 
-The council’s inquiry duty, investigative powers and protection orders are distinct. The three criteria are not an eligibility test for ordinary support. A finding that this Act is not the appropriate route should lead to consideration of other available help, rather than automatic case closure.
+The minister’s 3 November 2026 implementation letter distinguishes cross-border protective-order enforcement from further work needed on Domestic Abuse Protection Orders and Notices.
 
 
 ### What are the key local actions?

@@ -1,7 +1,7 @@
 {
   "id": "ireland",
   "label": "Ireland practice guide",
-  "version": "2026-10-22-legal-update",
+  "version": "2026-12-08-legal-update",
   "hero": "Explore social work in Ireland: CORU professional standards, HSE and Tusla pathways, assisted decision-making, safeguarding, mental health and children’s welfare.",
   "alerts": [
     "The Mental Health Act 2026 has been enacted. Check commencement for each provision before changing the operative pathway.",
@@ -53,7 +53,7 @@
       "path": "content/ireland/resources/case-route-finder.md",
       "sourceCheckedAt": null,
       "slug": "case-route-finder",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "flashcards",
@@ -69,7 +69,7 @@
       "path": "content/ireland/resources/flashcards.md",
       "sourceCheckedAt": null,
       "slug": "learning-flashcards",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "student-pathway",
@@ -85,7 +85,7 @@
       "path": "content/ireland/resources/student-pathway.md",
       "sourceCheckedAt": null,
       "slug": "student-and-newly-qualified-pathway-ireland",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "glossary",
@@ -101,7 +101,7 @@
       "path": "content/ireland/resources/glossary.md",
       "sourceCheckedAt": null,
       "slug": "practice-glossary",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "theory-practice",
@@ -227,7 +227,8 @@
       "path": "content/ireland/resources/mha.md",
       "sourceCheckedAt": null,
       "slug": "mental-health-ireland",
-      "editorialExpandedAt": "2026-09-08"
+      "editorialExpandedAt": "2026-09-08",
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "safeguarding",
@@ -291,7 +292,7 @@
       "path": "content/ireland/resources/quick-reference.md",
       "sourceCheckedAt": null,
       "slug": "quick-reference",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "templates",
@@ -322,7 +323,7 @@
       "path": "content/ireland/resources/printable-tools.md",
       "sourceCheckedAt": null,
       "slug": "printable-tools",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "scenarios",
@@ -338,7 +339,7 @@
       "path": "content/ireland/resources/scenarios.md",
       "sourceCheckedAt": null,
       "slug": "practice-scenarios",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "sources",
@@ -354,7 +355,7 @@
       "path": "content/ireland/resources/sources.md",
       "sourceCheckedAt": null,
       "slug": "source-library",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-08"
     },
     {
       "id": "about-us",
@@ -663,7 +664,7 @@
         },
         {
           "prompt": "Which distinction must be kept clear?",
-          "answer": "For a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation."
+          "answer": "On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational."
         },
         {
           "prompt": "What are the key local actions?",
@@ -1641,7 +1642,7 @@
       "title": "Mental Health",
       "fileName": "ireland-mha-prompt.txt",
       "summary": "Distinguish voluntary care, compulsory assessment, detention and treatment; connect the local criteria to evidence and explain the person’s review rights.",
-      "body": "Mental Health\nIreland practice guide practice guide\nLearning prompt, not an official statutory form. Use fictional or anonymised information.\n\nLocal framework:\nThe Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides for commencement by ministerial order, potentially on different dates for different provisions. Enactment must not be treated as evidence that all new admission, treatment or review rules have replaced the 2001 framework.\n\nFor a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.\n\nLocal pathway:\nCheck the commencement record and current MHC operational guidance before choosing forms, criteria or time limits.\nIdentify voluntary alternatives and the purpose of the proposed assessment, admission or treatment.\nVerify the authorised professionals and evidence required by the operative route.\nArrange the applicable legal representation, independent review and treatment safeguards, and record which legal version was used.\n\nRecording prompts:\n1. Mental and physical health evidence and the person’s account\nNotes:\n\n2. The local criteria and voluntary alternatives considered\nNotes:\n\n3. Separate authority for transport, admission and treatment\nNotes:\n\n4. Required notices, advocacy, representation and review\nNotes:\n\n5. Continuity, discharge responsibilities and crisis plan\nNotes:\n\nChallenge and review:\nThe person needs an accessible explanation of their status, legal support and the applicable tribunal or court process. A mental-health admission does not resolve every physical-health consent or accommodation decision. Check each intervention separately.\n\nSources:\nhttps://www.irishstatutebook.ie/eli/2026/act/11/section/1/enacted/en/html\nhttps://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/\nhttps://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html\nhttps://www.mhcirl.ie/\n"
+      "body": "Mental Health\nIreland practice guide practice guide\nLearning prompt, not an official statutory form. Use fictional or anonymised information.\n\nLocal framework:\nThe Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides for commencement by ministerial order, potentially on different dates for different provisions. Enactment must not be treated as evidence that all new admission, treatment or review rules have replaced the 2001 framework.\n\nFor a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.\n\nOn 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.\n\nLocal pathway:\nCheck the commencement record and current MHC operational guidance before choosing forms, criteria or time limits.\nIdentify voluntary alternatives and the purpose of the proposed assessment, admission or treatment.\nVerify the authorised professionals and evidence required by the operative route.\nArrange the applicable legal representation, independent review and treatment safeguards, and record which legal version was used.\n\nRecording prompts:\n1. Mental and physical health evidence and the person’s account\nNotes:\n\n2. The local criteria and voluntary alternatives considered\nNotes:\n\n3. Separate authority for transport, admission and treatment\nNotes:\n\n4. Required notices, advocacy, representation and review\nNotes:\n\n5. Continuity, discharge responsibilities and crisis plan\nNotes:\n\nChallenge and review:\nThe person needs an accessible explanation of their status, legal support and the applicable tribunal or court process. A mental-health admission does not resolve every physical-health consent or accommodation decision. Check each intervention separately.\n\nSources:\nhttps://www.irishstatutebook.ie/eli/2026/act/11/section/1/enacted/en/html\nhttps://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/\nhttps://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html\nhttps://www.mhcirl.ie/\nhttps://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres\n"
     },
     {
       "id": "safeguarding",

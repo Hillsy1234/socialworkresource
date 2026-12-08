@@ -208,7 +208,8 @@ Editorial expansion: 8 September 2026. Check current law, commencement and local
         m['alerts'][0] = currency_alerts[jurisdiction]
     m['flashcardDecks'] = cards
     m['scenarioWorkouts'] = scenarios
-    m['version'] = '2026-10-22-legal-update' if any(d.get('editorialUpdatedAt') for d in data.values()) else '2026-09-08-curriculum-2'
+    latest_update = max((d.get('editorialUpdatedAt', '') for d in data.values()), default='')
+    m['version'] = latest_update + '-legal-update' if latest_update else '2026-09-08-curriculum-2'
     library.extend(['\n## How to verify a rule', 'Identify territorial scope, current consolidated text, amendments and commencement, then the applicable statutory guidance and service procedure. An enactment announcement or portal is not proof that every provision is in force.', '\n## Editorial status', 'Final learning-guide release. Core lessons and linked learning tools were expanded on 8 September 2026. Independent practitioner review has not been recorded. Monthly monitoring flags source changes for editorial assessment and does not automatically rewrite legal guidance.'])
     follow_up_flags = {
         'canada-british-columbia': '2026 BCSC 1416: paragraphs 1115–1127 of the supplied reasons verify the declarations and their six-month suspension. No verified later appeal decision, stay or extension was located in the 22 October published-source search. The CSO register search required a CAPTCHA and was not completed. A separately entered order, later filings/orders, variation and legislative response remain unverified; absence of a located result does not establish that none exists.',
@@ -220,13 +221,24 @@ Editorial expansion: 8 September 2026. Check current law, commencement and local
         'canada-ontario': 'The identified AI and older-adult articles and planned exam rollout have been reviewed. Exact exam dates and individual applicability remain to be confirmed; the draft-policy consultation is not an operative requirement.'
     }
     library.append('\n## Outstanding source checks\n\nThe further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.')
+    library.append('\nDecember review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.')
+    december_flags = {
+        'canada-british-columbia': 'The 8 December published-source search did not locate a verified later appeal, stay or extension order. No completed court-register search was obtained; later filings and orders remain unverified. Do not infer that none exists.',
+        'scotland': 'Children (Care and Justice) commencement instrument SSI 2026/335 and the 1 December scrutiny committee report require detailed follow-up, including purpose limits and drafting concerns. No blanket commencement claim is made here.',
+        'australia-nsw': 'December amendment F2026L01650 still needs full schedule and commencement verification before detailed changes are taught.',
+        'australia-victoria': 'December amendment F2026L01650 still needs full schedule and commencement verification before detailed changes are taught.',
+        'ireland': 'The full community residential standards and newly linked DSS reporting/register guidance need document-level review before detailed compliance additions.',
+        'united-states-new-york': 'The November 2026 SCN operations manual remains a document-level review lead.'
+    }
+    if jurisdiction in december_flags:
+        library.append(december_flags[jurisdiction])
     if jurisdiction in follow_up_flags:
         library.append(follow_up_flags[jurisdiction])
     updated_topics = [topic for topic, d in data.items() if d.get('editorialUpdatedAt')]
     if updated_topics:
-        library.append('\nTargeted editorial corrections on 22 October 2026: ' + ', '.join(updated_topics) + '. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.')
+        library.append('\nTargeted editorial corrections through ' + latest_update + ': ' + ', '.join(updated_topics) + '. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.')
         for companion in ['quick-reference', 'sources', 'flashcards', 'scenarios', 'student-pathway', 'printable-tools', 'case-route-finder', 'glossary']:
-            resources[companion]['editorialUpdatedAt'] = '2026-10-22'
+            resources[companion]['editorialUpdatedAt'] = latest_update
     if jurisdiction == 'canada-british-columbia':
         library = [s.replace('## Official sources by topic', '## Sources by topic, including judgment and outstanding subsequent checks') for s in library]
     write(manifest_path, json.dumps(m, ensure_ascii=False, indent=2))

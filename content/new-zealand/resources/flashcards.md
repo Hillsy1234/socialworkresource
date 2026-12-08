@@ -182,7 +182,7 @@ The Oranga Tamariki Act 1989 provides the care-and-protection framework, includi
 
 ### Which distinction must be kept clear?
 
-The overseas care policy reviewed 8 October 2026 concerns arrangements outside New Zealand and Australia; Australian arrangements and short-term travel have separate policies. Seek early International Child Protection Unit advice and address best interests, assessment, guardians’ consent, the child’s voice, service access, transition support and recording. Do not treat an overseas family placement as an ordinary travel decision.
+Oranga Tamariki’s section 132 Family Court reporting policy, reviewed 30 November 2026, applies to reports requested under the Care of Children Act 2004. Confirm the court brief, report type, scope and due date; seek clarification from Legal Services or the registrar where needed. Acknowledge requests promptly and seek any extension early with reasons and a proposed date. The policy changes report-writing and role responsibilities; training is planned for early 2027. Use the current policy and templates rather than treating this as a general authority for every court report.
 
 
 ### What are the key local actions?

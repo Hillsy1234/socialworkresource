@@ -126,7 +126,7 @@ The Mental Health (Northern Ireland) Order 1986 remains relevant alongside the p
 
 ### Which distinction must be kept clear?
 
-An approved social worker has specific training and functions. The medical recommendation, application and hospital processes should be distinguished. A general referral to mental-health services is not a compulsory admission application.
+Right Care Right Person phase 2 began on 1 November 2026 for concern-for-welfare calls. Health or social care services may be the appropriate responders where police thresholds are not met. Police continue to respond where appropriate, including crime or real and immediate risk to life or serious harm. Agree the receiving service, escalation and contingency arrangements; do not interpret the programme as removing emergency police involvement.
 
 
 ### What are the key local actions?

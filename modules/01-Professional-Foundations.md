@@ -127,3 +127,10 @@ Take a case you know well and write a 10-line analysis:
 9. Contingency.
 10. Review date.
 
+
+
+## Education standards: future change reviewed 8 December 2026
+
+Social Work England published revised education and training standards and readiness-for-professional-practice guidance on 16 November 2026. The new standards take effect for course approval from autumn 2027. They include an expectation that a minimum 60% of placements is face to face and clarify statutory placement expectations, including NHS mental health trusts. Confirm the standards and transition arrangements applicable to the course; do not treat these as immediate requirements for every current student.
+
+[Social Work England announcement and linked standards](https://www.socialworkengland.org.uk/news/strengthened-education-standards-to-better-prepare-social-work-students-for-practice/)

@@ -98,7 +98,7 @@ The Disability Act 2006 and Victorian Senior Practitioner arrangements operate a
 
 ### Which distinction must be kept clear?
 
-The Senior Practitioner publishes directions and prohibitions, including a permanent-prohibition notice dated September 2025. Check the current rules for the particular practice and cohort before considering an application. A prohibited practice is not made permissible by including it in a behaviour support plan.
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
 
 
 ### What are the key local actions?

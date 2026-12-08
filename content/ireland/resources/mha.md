@@ -10,6 +10,8 @@ The Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides
 
 For a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.
 
+On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
+
 ## Assess the crisis in context
 
 Attend to urgent physical health and immediate safety while creating space for the person's account. Explore sleep, medication, substance use, pain, relationships, housing, financial pressure and previous helpful or harmful experiences of services. Cultural or spiritual expression should be understood in context. Use an appropriate interpreter and ask which supporters the person wants involved.
@@ -65,5 +67,8 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [Department of Health enactment announcement](https://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/)
 - [Mental Health Act 2001](https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html)
 - [Mental Health Commission](https://www.mhcirl.ie/)
+- [MHC: community residential mental-health standards](https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
+
+Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.

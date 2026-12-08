@@ -164,3 +164,15 @@ Tier 2 judgments are fact-specific learning illustrations, not binding appellate
 ## Outstanding source checks
 
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged. The BC declarations and six-month suspension remain verified from supplied reasons. No verified later appeal decision, stay or extension was located; the CAPTCHA-blocked register search was not completed, so later proceedings remain unverified.
+
+
+## December 2026 targeted follow-up
+
+Selected guidance and commencement updates were reviewed on 8 December 2026. See the children and student modules and jurisdiction source libraries for their scope. Historical comprehensive review dates remain unchanged.
+
+Outstanding: the full judgment in Sheffield Teaching Hospitals NHS Foundation Trust v AB & Anor [2026] EWCOP 66 (T3) was not retrieved, so no detailed holding is added. The DHSC letter of 13 November describes further AGNI interim guidance as in development; the public guidance page still lists 22 September. BC subsequent appeals/orders remain unverified. Detailed Scottish children commencement, Australian December amendment, Irish standards/DSS documents and New York SCN manual checks remain open.
+
+- [DHSC letter, 13 November 2026](https://committees.parliament.uk/publications/55902/documents/315321/default/)
+- [Current published deprivation-of-liberty guidance](https://www.gov.uk/government/publications/changes-to-the-definition-of-deprivation-of-liberty)
+
+This is not a full independent practitioner review.

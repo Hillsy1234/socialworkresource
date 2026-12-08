@@ -59,6 +59,7 @@ Social Workers Registration Board (SWRB)
 - [Allocation of key social workers, co-social workers and support roles](https://practice.orangatamariki.govt.nz/policy/allocation-of-key-social-workers-co-social-workers-and-support-roles)
 - [NCC support workers](https://practice.orangatamariki.govt.nz/our-work/intake/intake-pathways/ncc-support-workers)
 - [Overseas care arrangements](https://practice.orangatamariki.govt.nz/policy/overseas-care-arrangements)
+- [Section 132 reports to the Family Court, November 2026](https://practice.orangatamariki.govt.nz/policy/section-132-reports-to-the-family-court)
 
 
 ### Rights, Culture and Recording — Aotearoa New Zealand
@@ -82,7 +83,10 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
+
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
 The SWRB practical-experience policy and identified October Oranga Tamariki policies have been reviewed for the stated teaching points. Individual registration eligibility, role-specific implementation and inaccessible consolidated statutory texts remain to be checked.
 
 
-Targeted editorial corrections on 22 October 2026: foundations, mha, children. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-12-08: foundations, mha, children. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.

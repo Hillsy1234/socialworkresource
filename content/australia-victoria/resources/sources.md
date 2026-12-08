@@ -40,6 +40,7 @@ Australian Association of Social Workers (AASW)
 - [Current directions and prohibitions](https://www.dffh.vic.gov.au/victorian-senior-practitioners-directions-and-prohibitions)
 - [Disability Act 2006](https://www.legislation.vic.gov.au/in-force/acts/disability-act-2006)
 - [NDIS implementing-provider rules](https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers)
+- [Aged Care Quality Bulletin November 2026: restrictive practices](https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026)
 
 
 ### Mental Health — Victoria
@@ -83,7 +84,12 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
+
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+December amendment F2026L01650 still needs full schedule and commencement verification before detailed changes are taught.
+
 The aged-care definition amendment is verified. Equivalence of the newly hosted AASW Code of Ethics 2020 remains unverified; current consolidated statutory texts and detailed amendment comparisons remain outstanding.
 
 
-Targeted editorial corrections on 22 October 2026: care-support. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-12-08: care-support, dols. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.

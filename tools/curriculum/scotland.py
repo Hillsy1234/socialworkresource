@@ -93,3 +93,13 @@ DATA['children']['steps'].append('For 2026 reforms, record the section, commence
 DATA['rights']['legal'] += '\n\nFrom 30 September 2026, the Information Commissioner’s functions transferred to the Information Commission under SI 2026/1015. The regulations preserve continuity for earlier acts and ongoing proceedings. This institutional change does not itself supply a legal basis for disclosing personal information; identify the applicable duty or power and data-protection conditions for the particular disclosure.'
 DATA['rights']['editorialUpdatedAt'] = '2026-10-22'
 DATA['rights']['sources'].append(S('Information Commission: transfer and continuity, SI 2026/1015', 'https://www.legislation.gov.uk/uksi/2026/1015/pdfs/uksi_20261015_en.pdf'))
+
+# Verified December follow-up.
+DATA['safeguarding']['legal'] += '\n\nFrom 1 December 2026, section 109 of the Victims, Witnesses, and Justice Reform (Scotland) Act 2025 creates offences relating to breaches of specified protective orders made elsewhere in the UK, in the circumstances set out in that section. Check the exact order, offence conditions and advice from police or legal services. This is separate from the unimplemented Part 1 Domestic Abuse Protection (Scotland) Act 2021 scheme for notices and orders; do not describe that whole scheme as operational.'
+DATA['safeguarding']['sources'].append({'title': 'Commencement No. 3 Regulations 2026, SSI 2026/334', 'url': 'https://www.legislation.gov.uk/ssi/2026/334/contents/made', 'category': 'legislation'})
+DATA['safeguarding']['editorialUpdatedAt'] = '2026-12-08'
+
+# Verified December follow-up.
+DATA['safeguarding']['legal'] += '\n\nThe minister’s 3 November 2026 implementation letter distinguishes cross-border protective-order enforcement from further work needed on Domestic Abuse Protection Orders and Notices.'
+DATA['safeguarding']['sources'].append({'title': 'Ministerial update on domestic-abuse legislation, 3 November 2026', 'url': 'https://www.parliament.scot/-/media/files/committees/session-7/equalities-and-human-rights-committee/correspondence/2026/non-implementation-of-legislation-da-3-november-2026.pdf', 'category': 'policy'})
+DATA['safeguarding']['editorialUpdatedAt'] = '2026-12-08'

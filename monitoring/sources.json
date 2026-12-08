@@ -922,6 +922,26 @@
       "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
     },
     {
+      "id": "1a08fa38433e3977",
+      "url": "https://www.parliament.scot/-/media/files/committees/session-7/equalities-and-human-rights-committee/correspondence/2026/non-implementation-of-legislation-da-3-november-2026.pdf",
+      "title": "Ministerial update on domestic-abuse legislation, 3 November 2026",
+      "publisher": "www.parliament.scot",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "scotland"
+      ],
+      "references": [
+        {
+          "jurisdiction": "scotland",
+          "id": "safeguarding",
+          "title": "Adult Safeguarding — Scotland",
+          "path": "content/scotland/resources/safeguarding.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
+    },
+    {
       "id": "1b559d6b11b01391",
       "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=PROB&sectionNum=4712.",
       "title": "Probate Code, healthcare decision-makers",
@@ -1269,6 +1289,26 @@
           "id": "safeguarding",
           "title": "Adult Safeguarding — California",
           "path": "content/united-states-california/resources/safeguarding.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
+    },
+    {
+      "id": "27162759a7323598",
+      "url": "https://www.legislation.gov.uk/ssi/2026/334/contents/made",
+      "title": "Commencement No. 3 Regulations 2026, SSI 2026/334",
+      "publisher": "www.legislation.gov.uk",
+      "category": "legislation",
+      "kind": "document",
+      "jurisdictions": [
+        "scotland"
+      ],
+      "references": [
+        {
+          "jurisdiction": "scotland",
+          "id": "safeguarding",
+          "title": "Adult Safeguarding — Scotland",
+          "path": "content/scotland/resources/safeguarding.md"
         }
       ],
       "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
@@ -2423,6 +2463,46 @@
           "id": "rights",
           "title": "Rights, Culture and Recording — Aotearoa New Zealand",
           "path": "content/new-zealand/resources/rights.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
+    },
+    {
+      "id": "4d6afa806d5b376c",
+      "url": "https://practice.orangatamariki.govt.nz/policy/section-132-reports-to-the-family-court",
+      "title": "Section 132 reports to the Family Court, November 2026",
+      "publisher": "practice.orangatamariki.govt.nz",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "new-zealand"
+      ],
+      "references": [
+        {
+          "jurisdiction": "new-zealand",
+          "id": "children",
+          "title": "Children, Families and Transitions — Aotearoa New Zealand",
+          "path": "content/new-zealand/resources/children.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
+    },
+    {
+      "id": "4df2fc8e037d8c5e",
+      "url": "https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres",
+      "title": "MHC: community residential mental-health standards",
+      "publisher": "www.mhcirl.ie",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "ireland"
+      ],
+      "references": [
+        {
+          "jurisdiction": "ireland",
+          "id": "mha",
+          "title": "Mental Health — Ireland",
+          "path": "content/ireland/resources/mha.md"
         }
       ],
       "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
@@ -7565,6 +7645,26 @@
       "coverageNote": "Checks this URL only; a portal does not cover every linked law or document."
     },
     {
+      "id": "f55ec4041895d9a3",
+      "url": "https://www.health-ni.gov.uk/news/department-health-launches-revised-mental-health-order-code-practice",
+      "title": "Revised Mental Health Order Code of Practice",
+      "publisher": "www.health-ni.gov.uk",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "northern-ireland"
+      ],
+      "references": [
+        {
+          "jurisdiction": "northern-ireland",
+          "id": "mha",
+          "title": "Mental Health — Northern Ireland",
+          "path": "content/northern-ireland/resources/mha.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
+    },
+    {
       "id": "f5efdb1495ab0d5c",
       "url": "https://www.mwcscot.org.uk/looking-help/your-rights",
       "title": "Mental Welfare Commission: your rights",
@@ -7741,6 +7841,26 @@
       "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
     },
     {
+      "id": "f95f4f38cb55293f",
+      "url": "https://www.psni.police.uk/latest-news/launch-phase-two-right-care-right-person",
+      "title": "PSNI: Right Care Right Person phase 2",
+      "publisher": "www.psni.police.uk",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "northern-ireland"
+      ],
+      "references": [
+        {
+          "jurisdiction": "northern-ireland",
+          "id": "mha",
+          "title": "Mental Health — Northern Ireland",
+          "path": "content/northern-ireland/resources/mha.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
+    },
+    {
       "id": "f9e1e502ba85ace6",
       "url": "https://www.op.nysed.gov/professions/social-work/faqs/what-difference-between-lmsw-and-lcsw",
       "title": "NYSED: LMSW and LCSW distinction",
@@ -7851,6 +7971,33 @@
         }
       ],
       "coverageNote": "Checks this URL only; a portal does not cover every linked law or document."
+    },
+    {
+      "id": "fde699f9c716abf0",
+      "url": "https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026",
+      "title": "Aged Care Quality Bulletin November 2026: restrictive practices",
+      "publisher": "www.agedcarequality.gov.au",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "australia-nsw",
+        "australia-victoria"
+      ],
+      "references": [
+        {
+          "jurisdiction": "australia-nsw",
+          "id": "dols",
+          "title": "Restrictions and Liberty — New South Wales",
+          "path": "content/australia-nsw/resources/dols.md"
+        },
+        {
+          "jurisdiction": "australia-victoria",
+          "id": "dols",
+          "title": "Restrictions and Liberty — Victoria",
+          "path": "content/australia-victoria/resources/dols.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
     },
     {
       "id": "fdfede236e7998e0",

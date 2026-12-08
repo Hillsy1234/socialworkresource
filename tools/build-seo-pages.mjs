@@ -386,7 +386,7 @@ function main() {
     jurisdiction = pack.id;
     country = jurisdiction === "wales" ? "Wales" : jurisdiction === "scotland" ? "Scotland" : jurisdiction === "northern-ireland" ? "Northern Ireland" : jurisdiction === "ireland" ? "Ireland" : jurisdiction === "new-zealand" ? "Aotearoa New Zealand" : jurisdiction === "australia-nsw" ? "New South Wales" : jurisdiction === "canada-ontario" ? "Ontario" : jurisdiction === "united-states-california" ? "California" : jurisdiction === "australia-victoria" ? "Victoria" : jurisdiction === "canada-british-columbia" ? "British Columbia" : jurisdiction === "united-states-new-york" ? "New York" : "England";
     routePrefix = jurisdiction === "england" ? "" : `${jurisdiction}/`;
-    reviewNote = jurisdiction === "england" ? "Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review." : `Final learning guide. See the Source Library for references and review scope. Independent ${country} practitioner review is not recorded.`;
+    reviewNote = jurisdiction === "england" ? "Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review." : `Final learning guide. See the Source Library for references and review scope. Independent ${country} practitioner review is not recorded.`;
     const dir = join(learningDir, routePrefix);
     mkdirSync(dir, { recursive: true });
     const pageMeta = new Map();

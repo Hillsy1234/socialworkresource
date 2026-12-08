@@ -14,6 +14,8 @@ Oranga Tamariki’s allocation policy, reviewed 13 October 2026, requires a key 
 
 The overseas care policy reviewed 8 October 2026 concerns arrangements outside New Zealand and Australia; Australian arrangements and short-term travel have separate policies. Seek early International Child Protection Unit advice and address best interests, assessment, guardians’ consent, the child’s voice, service access, transition support and recording. Do not treat an overseas family placement as an ordinary travel decision.
 
+Oranga Tamariki’s section 132 Family Court reporting policy, reviewed 30 November 2026, applies to reports requested under the Care of Children Act 2004. Confirm the court brief, report type, scope and due date; seek clarification from Legal Services or the registrar where needed. Acknowledge requests promptly and seek any extension early with reasons and a proposed date. The policy changes report-writing and role responsibilities; training is planned for early 2027. Use the current policy and templates rather than treating this as a general authority for every court report.
+
 ## Understand the child’s daily experience
 
 Use age-appropriate communication, observation and accessible material. Ask about ordinary routines, trusted adults, worries, food, sleep, school and relationships. Record the child's words separately from adult interpretations. For a baby or a child who does not use speech, describe interactions and behaviour without claiming to know a view they have not expressed.
@@ -70,7 +72,8 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [Allocation of key social workers, co-social workers and support roles](https://practice.orangatamariki.govt.nz/policy/allocation-of-key-social-workers-co-social-workers-and-support-roles)
 - [NCC support workers](https://practice.orangatamariki.govt.nz/our-work/intake/intake-pathways/ncc-support-workers)
 - [Overseas care arrangements](https://practice.orangatamariki.govt.nz/policy/overseas-care-arrangements)
+- [Section 132 reports to the Family Court, November 2026](https://practice.orangatamariki.govt.nz/policy/section-132-reports-to-the-family-court)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
 
-Targeted editorial update: 2026-10-22. Limited to the identified corrections; other source-check dates are unchanged.
+Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.

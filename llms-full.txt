@@ -5,7 +5,7 @@ Keep country-specific material separate. Check current official sources for live
 # Start Here — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/start-here.html
 
 # Ultimate Social Worker Resource
@@ -86,7 +86,7 @@ Then review the generated `learning/` pages, `llms.txt`, `llms-full.txt`, `answe
 # Learning Map — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/learning-map.html
 
 # Learning Map
@@ -246,7 +246,7 @@ Use this when stuck:
 # Case Route Finder — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/case-route-finder.html
 
 # Case Route Finder
@@ -341,7 +341,7 @@ Use professional curiosity, supervision, evidence, strengths, anti-oppressive pr
 # Learning Flashcards — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/learning-flashcards.html
 
 # Learning Flashcards
@@ -532,7 +532,7 @@ It helps identify barriers, discrimination, communication needs, cultural contex
 # Student and ASYE Pathway — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/student-and-asye-pathway.html
 
 # Student and ASYE Pathway
@@ -553,6 +553,13 @@ Work through one step at a time. After each section, write a short reflection:
 ## October 2026 case-law exercise
 
 Compare TDB v Haringey with the two new scenarios. Explain when a capacity assessment is needed, why section 67 participation support is different, and why a deputy’s actual order matters. Then use Re BM and Re PK & MK to explain why contentment and absence of Article 5 do not end the safeguards analysis. Read the full case notes and their court-level limitations.
+
+
+## Education standards: future change reviewed 8 December 2026
+
+Social Work England published revised education and training standards and readiness-for-professional-practice guidance on 16 November 2026. The new standards take effect for course approval from autumn 2027. They include an expectation that a minimum 60% of placements is face to face and clarify statutory placement expectations, including NHS mental health trusts. Confirm the standards and transition arrangements applicable to the course; do not treat these as immediate requirements for every current student.
+
+[Social Work England announcement and linked standards](https://www.socialworkengland.org.uk/news/strengthened-education-standards-to-better-prepare-social-work-students-for-practice/)
 
 
 ## Pathway activities
@@ -594,7 +601,7 @@ Record equality, human rights, proportionality, rationale, and review.
 # Practice Glossary — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/practice-glossary.html
 
 # Practice Glossary
@@ -770,7 +777,7 @@ A broad Care Act concept covering dignity, physical and mental health, protectio
 # Theory Into Practice — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/theory-into-practice.html
 
 # Theory Into Practice
@@ -1060,7 +1067,7 @@ Hypothesis: The person may benefit from breaking an overwhelming issue into conc
 # Children and Family Practice Models — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/children-and-family-practice-models.html
 
 # Children and Family Practice Models
@@ -1355,7 +1362,7 @@ Repair, accountability, family meetings, school relationships, conflict, shame, 
 # CPD and Reflection Log — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/cpd-and-reflection-log.html
 
 # CPD and Reflection Log
@@ -1402,7 +1409,7 @@ Useful prompts:
 # Professional Foundations — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/professional-foundations.html
 
 # 01 - Professional Foundations
@@ -1536,12 +1543,19 @@ Take a case you know well and write a 10-line analysis:
 
 
 
+## Education standards: future change reviewed 8 December 2026
+
+Social Work England published revised education and training standards and readiness-for-professional-practice guidance on 16 November 2026. The new standards take effect for course approval from autumn 2027. They include an expectation that a minimum 60% of placements is face to face and clarify statutory placement expectations, including NHS mental health trusts. Confirm the standards and transition arrangements applicable to the course; do not treat these as immediate requirements for every current student.
+
+[Social Work England announcement and linked standards](https://www.socialworkengland.org.uk/news/strengthened-education-standards-to-better-prepare-social-work-students-for-practice/)
+
+
 ---
 
 # Care Act 2014 — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/care-act-2014.html
 
 # 02 - Care Act 2014
@@ -1762,7 +1776,7 @@ Targeted editorial update: 22 October 2026. New references and corrections are i
 # Mental Capacity Act 2005 — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/mental-capacity-act-2005.html
 
 # 03 - Mental Capacity Act 2005
@@ -1966,7 +1980,7 @@ Targeted editorial update: 22 October 2026. New references and corrections are i
 # DoLS and Deprivation of Liberty — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/dols-and-deprivation-of-liberty.html
 
 # 04 - DoLS and Deprivation of Liberty
@@ -2169,7 +2183,7 @@ Targeted editorial update: 22 October 2026. New references and corrections are i
 # Mental Health Act — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/mental-health-act.html
 
 # 05 - Mental Health Act
@@ -2390,7 +2404,7 @@ Targeted editorial update: 22 October 2026. New references and corrections are i
 # Safeguarding Adults — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/safeguarding-adults.html
 
 # 06 - Safeguarding Adults
@@ -2576,7 +2590,7 @@ Review:
 # Children, Families, and Transitions — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/children-families-and-transitions.html
 
 # 07 - Children, Families, and Transitions
@@ -2726,12 +2740,24 @@ From 1 September 2026 the supervision exemption from regulated activity with chi
 [DBS: September 2026 change](https://www.gov.uk/government/news/change-to-the-definition-of-regulated-activity-with-children-from-1-september-2026).
 
 
+## Targeted guidance update — 8 December 2026
+
+Working Together to Safeguard Children 2026 was updated on 13 November to include paragraphs 322–324 on multi-agency public protection arrangements (MAPPA). Use the current guidance when coordinating child safeguarding with offender risk management; this does not replace Children Act assessment or protection duties.
+
+Keeping Children Safe in Education 2026 was amended on 17 November: paragraph 406 links to work-experience placements for under-16s, DBS checks and regulated activity, and paragraph 407 was clarified. Check the current guidance for the actual placement and role rather than assuming all work-experience arrangements have identical checking requirements.
+
+- [Working Together: publication and change history](https://www.gov.uk/government/publications/working-together-to-safeguard-children--2)
+- [Keeping Children Safe in Education: publication and change history](https://www.gov.uk/government/publications/keeping-children-safe-in-education--2)
+
+These are targeted amendments to existing 2026 guidance, not wholly new November editions. This update is not a full independent practitioner review.
+
+
 ---
 
 # Equality, Human Rights, and Recording — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/equality-human-rights-and-recording.html
 
 # 08 - Equality, Human Rights, and Recording
@@ -2920,7 +2946,7 @@ From 30 September 2026, the Information Commissioner’s functions transferred t
 # Quick Reference — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/quick-reference.html
 
 # Quick Reference
@@ -3048,7 +3074,7 @@ See the relevant modules and Source Library for primary sources, jurisdiction, c
 # Templates and Checklists — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/templates-and-checklists.html
 
 # Templates and Checklists
@@ -3302,7 +3328,7 @@ Use the updated modules for TDB, Re Direct Payments and the October liberty case
 # Printable Tools — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/printable-tools.html
 
 # Printable Tools
@@ -3445,7 +3471,7 @@ Review point:
 # Practice Scenarios — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/practice-scenarios.html
 
 # Practice Scenarios
@@ -3699,7 +3725,7 @@ Discussion: Check specific authority rather than the deputy’s title. Re Direct
 # Source Library — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/source-library.html
 
 # Source Library
@@ -3870,12 +3896,24 @@ Tier 2 judgments are fact-specific learning illustrations, not binding appellate
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged. The BC declarations and six-month suspension remain verified from supplied reasons. No verified later appeal decision, stay or extension was located; the CAPTCHA-blocked register search was not completed, so later proceedings remain unverified.
 
 
+## December 2026 targeted follow-up
+
+Selected guidance and commencement updates were reviewed on 8 December 2026. See the children and student modules and jurisdiction source libraries for their scope. Historical comprehensive review dates remain unchanged.
+
+Outstanding: the full judgment in Sheffield Teaching Hospitals NHS Foundation Trust v AB & Anor [2026] EWCOP 66 (T3) was not retrieved, so no detailed holding is added. The DHSC letter of 13 November describes further AGNI interim guidance as in development; the public guidance page still lists 22 September. BC subsequent appeals/orders remain unverified. Detailed Scottish children commencement, Australian December amendment, Irish standards/DSS documents and New York SCN manual checks remain open.
+
+- [DHSC letter, 13 November 2026](https://committees.parliament.uk/publications/55902/documents/315321/default/)
+- [Current published deprivation-of-liberty guidance](https://www.gov.uk/government/publications/changes-to-the-definition-of-deprivation-of-liberty)
+
+This is not a full independent practitioner review.
+
+
 ---
 
 # About Us — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/about-us.html
 
 # About Us
@@ -3942,7 +3980,7 @@ The aim is to create tools that feel usable in real life: calm enough to learn f
 # Contact Us — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/contact-us.html
 
 # Contact Us
@@ -3973,7 +4011,7 @@ For live casework, use your employer's supervision, legal advice, safeguarding p
 # Privacy Policy — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/privacy-policy.html
 
 # Privacy Policy
@@ -4060,7 +4098,7 @@ For privacy-related questions, use the Contact Us page or visit [www.daily-minds
 # Terms of Service — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections and case-law additions: 22 October 2026; see each lesson for scope. This is not a complete re-review.
+Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
 Source: https://social-work-resource.netlify.app/learning/terms-of-service.html
 
 # Terms of Service
@@ -7847,7 +7885,10 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
 
-Targeted editorial corrections on 22 October 2026: dols, mha, safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+
+Targeted editorial corrections through 2026-10-22: dols, mha, safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -8404,7 +8445,7 @@ The Adult Support and Protection (Scotland) Act 2007 concerns adults aged 16 or 
 
 ### Which distinction must be kept clear?
 
-The council’s inquiry duty, investigative powers and protection orders are distinct. The three criteria are not an eligibility test for ordinary support. A finding that this Act is not the appropriate route should lead to consideration of other available help, rather than automatic case closure.
+The minister’s 3 November 2026 implementation letter distinguishes cross-border protective-order enforcement from further work needed on Domestic Abuse Protection Orders and Notices.
 
 
 ### What are the key local actions?
@@ -8586,7 +8627,7 @@ The Adult Support and Protection (Scotland) Act 2007 concerns adults aged 16 or 
 
 ### Adult Safeguarding — Scotland: Which distinction must be kept clear?
 
-The council’s inquiry duty, investigative powers and protection orders are distinct. The three criteria are not an eligibility test for ordinary support. A finding that this Act is not the appropriate route should lead to consideration of other available help, rather than automatic case closure.
+The minister’s 3 November 2026 implementation letter distinguishes cross-border protective-order enforcement from further work needed on Domestic Abuse Protection Orders and Notices.
 
 ### Adult Safeguarding — Scotland: What are the key local actions?
 
@@ -9597,6 +9638,10 @@ The Adult Support and Protection (Scotland) Act 2007 concerns adults aged 16 or 
 
 The council’s inquiry duty, investigative powers and protection orders are distinct. The three criteria are not an eligibility test for ordinary support. A finding that this Act is not the appropriate route should lead to consideration of other available help, rather than automatic case closure.
 
+From 1 December 2026, section 109 of the Victims, Witnesses, and Justice Reform (Scotland) Act 2025 creates offences relating to breaches of specified protective orders made elsewhere in the UK, in the circumstances set out in that section. Check the exact order, offence conditions and advice from police or legal services. This is separate from the unimplemented Part 1 Domestic Abuse Protection (Scotland) Act 2021 scheme for notices and orders; do not describe that whole scheme as operational.
+
+The minister’s 3 November 2026 implementation letter distinguishes cross-border protective-order enforcement from further work needed on Domestic Abuse Protection Orders and Notices.
+
 ## Enquire safely and proportionately
 
 Start with immediate danger and the safest way to communicate. A private conversation may reveal concerns that cannot be expressed in front of a relative, carer or staff member. Check whether telephone calls, letters or messages could expose the person to retaliation. Use independent communication support where a proposed interpreter may have a conflict of interest.
@@ -9650,8 +9695,12 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 
 - [Adult Support and Protection (Scotland) Act 2007](https://www.legislation.gov.uk/asp/2007/10/contents)
 - [2022 adult protection guidance](https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-guidance-general-practice/pages/2/)
+- [Commencement No. 3 Regulations 2026, SSI 2026/334](https://www.legislation.gov.uk/ssi/2026/334/contents/made)
+- [Ministerial update on domestic-abuse legislation, 3 November 2026](https://www.parliament.scot/-/media/files/committees/session-7/equalities-and-human-rights-committee/correspondence/2026/non-implementation-of-legislation-da-3-november-2026.pdf)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
+
+Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.
 
 
 ---
@@ -9943,6 +9992,10 @@ The Adult Support and Protection (Scotland) Act 2007 concerns adults aged 16 or 
 
 The council’s inquiry duty, investigative powers and protection orders are distinct. The three criteria are not an eligibility test for ordinary support. A finding that this Act is not the appropriate route should lead to consideration of other available help, rather than automatic case closure.
 
+From 1 December 2026, section 109 of the Victims, Witnesses, and Justice Reform (Scotland) Act 2025 creates offences relating to breaches of specified protective orders made elsewhere in the UK, in the circumstances set out in that section. Check the exact order, offence conditions and advice from police or legal services. This is separate from the unimplemented Part 1 Domestic Abuse Protection (Scotland) Act 2021 scheme for notices and orders; do not describe that whole scheme as operational.
+
+The minister’s 3 November 2026 implementation letter distinguishes cross-border protective-order enforcement from further work needed on Domestic Abuse Protection Orders and Notices.
+
 
 - Refer concerns on the basis of the available evidence; a referrer need not prove that all criteria are met.
 - Consider each criterion explicitly in council inquiries and revisit it as circumstances change.
@@ -9955,6 +10008,8 @@ The 2022 Code explains participation, consent and the safeguards around investig
 
 - [Adult Support and Protection (Scotland) Act 2007](https://www.legislation.gov.uk/asp/2007/10/contents)
 - [2022 adult protection guidance](https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-guidance-general-practice/pages/2/)
+- [Commencement No. 3 Regulations 2026, SSI 2026/334](https://www.legislation.gov.uk/ssi/2026/334/contents/made)
+- [Ministerial update on domestic-abuse legislation, 3 November 2026](https://www.parliament.scot/-/media/files/committees/session-7/equalities-and-human-rights-committee/correspondence/2026/non-implementation-of-legislation-da-3-november-2026.pdf)
 
 
 ## Children, Families and Transitions — Scotland
@@ -10275,6 +10330,10 @@ The Adult Support and Protection (Scotland) Act 2007 concerns adults aged 16 or 
 
 The council’s inquiry duty, investigative powers and protection orders are distinct. The three criteria are not an eligibility test for ordinary support. A finding that this Act is not the appropriate route should lead to consideration of other available help, rather than automatic case closure.
 
+From 1 December 2026, section 109 of the Victims, Witnesses, and Justice Reform (Scotland) Act 2025 creates offences relating to breaches of specified protective orders made elsewhere in the UK, in the circumstances set out in that section. Check the exact order, offence conditions and advice from police or legal services. This is separate from the unimplemented Part 1 Domestic Abuse Protection (Scotland) Act 2021 scheme for notices and orders; do not describe that whole scheme as operational.
+
+The minister’s 3 November 2026 implementation letter distinguishes cross-border protective-order enforcement from further work needed on Domestic Abuse Protection Orders and Notices.
+
 Local pathway:
 Refer concerns on the basis of the available evidence; a referrer need not prove that all criteria are met.
 Consider each criterion explicitly in council inquiries and revisit it as circumstances change.
@@ -10303,6 +10362,8 @@ The 2022 Code explains participation, consent and the safeguards around investig
 Sources:
 https://www.legislation.gov.uk/asp/2007/10/contents
 https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-guidance-general-practice/pages/2/
+https://www.legislation.gov.uk/ssi/2026/334/contents/made
+https://www.parliament.scot/-/media/files/committees/session-7/equalities-and-human-rights-committee/correspondence/2026/non-implementation-of-legislation-da-3-november-2026.pdf
 
 ```
 
@@ -10723,6 +10784,8 @@ Scottish Social Services Council (SSSC)
 
 - [Adult Support and Protection (Scotland) Act 2007](https://www.legislation.gov.uk/asp/2007/10/contents)
 - [2022 adult protection guidance](https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-guidance-general-practice/pages/2/)
+- [Commencement No. 3 Regulations 2026, SSI 2026/334](https://www.legislation.gov.uk/ssi/2026/334/contents/made)
+- [Ministerial update on domestic-abuse legislation, 3 November 2026](https://www.parliament.scot/-/media/files/committees/session-7/equalities-and-human-rights-committee/correspondence/2026/non-implementation-of-legislation-da-3-november-2026.pdf)
 
 
 ### Children, Families and Transitions — Scotland
@@ -10756,7 +10819,12 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
 
-Targeted editorial corrections on 22 October 2026: children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+Children (Care and Justice) commencement instrument SSI 2026/335 and the 1 December scrutiny committee report require detailed follow-up, including purpose limits and drafting concerns. No blanket commencement claim is made here.
+
+
+Targeted editorial corrections through 2026-12-08: safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -11097,7 +11165,7 @@ The Mental Health (Northern Ireland) Order 1986 remains relevant alongside the p
 
 ### Which distinction must be kept clear?
 
-An approved social worker has specific training and functions. The medical recommendation, application and hospital processes should be distinguished. A general referral to mental-health services is not a compulsory admission application.
+Right Care Right Person phase 2 began on 1 November 2026 for concern-for-welfare calls. Health or social care services may be the appropriate responders where police thresholds are not met. Police continue to respond where appropriate, including crime or real and immediate risk to life or serious harm. Agree the receiving service, escalation and contingency arrangements; do not interpret the programme as removing emergency police involvement.
 
 
 ### What are the key local actions?
@@ -11287,7 +11355,7 @@ The Mental Health (Northern Ireland) Order 1986 remains relevant alongside the p
 
 ### Mental Health — Northern Ireland: Which distinction must be kept clear?
 
-An approved social worker has specific training and functions. The medical recommendation, application and hospital processes should be distinguished. A general referral to mental-health services is not a compulsory admission application.
+Right Care Right Person phase 2 began on 1 November 2026 for concern-for-welfare calls. Health or social care services may be the appropriate responders where police thresholds are not met. Police continue to respond where appropriate, including crime or real and immediate risk to life or serious harm. Agree the receiving service, escalation and contingency arrangements; do not interpret the programme as removing emergency police involvement.
 
 ### Mental Health — Northern Ireland: What are the key local actions?
 
@@ -12240,6 +12308,10 @@ The Mental Health (Northern Ireland) Order 1986 remains relevant alongside the p
 
 An approved social worker has specific training and functions. The medical recommendation, application and hospital processes should be distinguished. A general referral to mental-health services is not a compulsory admission application.
 
+The revised Mental Health (Northern Ireland) Order Code of Practice became operational on 1 September 2026. Use the revised Code with the operative Order and local procedures; publication of the Code does not fully commence the Mental Capacity Act.
+
+Right Care Right Person phase 2 began on 1 November 2026 for concern-for-welfare calls. Health or social care services may be the appropriate responders where police thresholds are not met. Police continue to respond where appropriate, including crime or real and immediate risk to life or serious harm. Agree the receiving service, escalation and contingency arrangements; do not interpret the programme as removing emergency police involvement.
+
 ## Assess the crisis in context
 
 Attend to urgent physical health and immediate safety while creating space for the person's account. Explore sleep, medication, substance use, pain, relationships, housing, financial pressure and previous helpful or harmful experiences of services. Cultural or spiritual expression should be understood in context. Use an appropriate interpreter and ask which supporters the person wants involved.
@@ -12293,8 +12365,12 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 
 - [Mental Health (Northern Ireland) Order 1986](https://www.legislation.gov.uk/nisi/1986/595/contents)
 - [Mental health services and support](https://www.nidirect.gov.uk/articles/mental-health-services-and-support)
+- [Revised Mental Health Order Code of Practice](https://www.health-ni.gov.uk/news/department-health-launches-revised-mental-health-order-code-practice)
+- [PSNI: Right Care Right Person phase 2](https://www.psni.police.uk/latest-news/launch-phase-two-right-care-right-person)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
+
+Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.
 
 
 ---
@@ -12642,6 +12718,10 @@ The Mental Health (Northern Ireland) Order 1986 remains relevant alongside the p
 
 An approved social worker has specific training and functions. The medical recommendation, application and hospital processes should be distinguished. A general referral to mental-health services is not a compulsory admission application.
 
+The revised Mental Health (Northern Ireland) Order Code of Practice became operational on 1 September 2026. Use the revised Code with the operative Order and local procedures; publication of the Code does not fully commence the Mental Capacity Act.
+
+Right Care Right Person phase 2 began on 1 November 2026 for concern-for-welfare calls. Health or social care services may be the appropriate responders where police thresholds are not met. Police continue to respond where appropriate, including crime or real and immediate risk to life or serious harm. Agree the receiving service, escalation and contingency arrangements; do not interpret the programme as removing emergency police involvement.
+
 
 - Identify voluntary support and whether an assessment or treatment detention route is actually being considered.
 - Check the current Order, evidence for the particular criteria and the authorised professional’s role.
@@ -12654,6 +12734,8 @@ The Review Tribunal and the relevant hospital discharge or review processes addr
 
 - [Mental Health (Northern Ireland) Order 1986](https://www.legislation.gov.uk/nisi/1986/595/contents)
 - [Mental health services and support](https://www.nidirect.gov.uk/articles/mental-health-services-and-support)
+- [Revised Mental Health Order Code of Practice](https://www.health-ni.gov.uk/news/department-health-launches-revised-mental-health-order-code-practice)
+- [PSNI: Right Care Right Person phase 2](https://www.psni.police.uk/latest-news/launch-phase-two-right-care-right-person)
 
 
 ## Adult Safeguarding — Northern Ireland
@@ -12950,6 +13032,10 @@ The Mental Health (Northern Ireland) Order 1986 remains relevant alongside the p
 
 An approved social worker has specific training and functions. The medical recommendation, application and hospital processes should be distinguished. A general referral to mental-health services is not a compulsory admission application.
 
+The revised Mental Health (Northern Ireland) Order Code of Practice became operational on 1 September 2026. Use the revised Code with the operative Order and local procedures; publication of the Code does not fully commence the Mental Capacity Act.
+
+Right Care Right Person phase 2 began on 1 November 2026 for concern-for-welfare calls. Health or social care services may be the appropriate responders where police thresholds are not met. Police continue to respond where appropriate, including crime or real and immediate risk to life or serious harm. Agree the receiving service, escalation and contingency arrangements; do not interpret the programme as removing emergency police involvement.
+
 Local pathway:
 Identify voluntary support and whether an assessment or treatment detention route is actually being considered.
 Check the current Order, evidence for the particular criteria and the authorised professional’s role.
@@ -12978,6 +13064,8 @@ The Review Tribunal and the relevant hospital discharge or review processes addr
 Sources:
 https://www.legislation.gov.uk/nisi/1986/595/contents
 https://www.nidirect.gov.uk/articles/mental-health-services-and-support
+https://www.health-ni.gov.uk/news/department-health-launches-revised-mental-health-order-code-practice
+https://www.psni.police.uk/latest-news/launch-phase-two-right-care-right-person
 
 ```
 
@@ -13434,6 +13522,8 @@ Northern Ireland Social Care Council (NISCC)
 
 - [Mental Health (Northern Ireland) Order 1986](https://www.legislation.gov.uk/nisi/1986/595/contents)
 - [Mental health services and support](https://www.nidirect.gov.uk/articles/mental-health-services-and-support)
+- [Revised Mental Health Order Code of Practice](https://www.health-ni.gov.uk/news/department-health-launches-revised-mental-health-order-code-practice)
+- [PSNI: Right Care Right Person phase 2](https://www.psni.police.uk/latest-news/launch-phase-two-right-care-right-person)
 
 
 ### Adult Safeguarding — Northern Ireland
@@ -13472,7 +13562,10 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
 
-Targeted editorial corrections on 22 October 2026: children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+
+Targeted editorial corrections through 2026-12-08: mha, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -13813,7 +13906,7 @@ The Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides
 
 ### Which distinction must be kept clear?
 
-For a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.
+On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
 
 
 ### What are the key local actions?
@@ -14003,7 +14096,7 @@ The Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides
 
 ### Mental Health — Ireland: Which distinction must be kept clear?
 
-For a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.
+On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
 
 ### Mental Health — Ireland: What are the key local actions?
 
@@ -14960,6 +15053,8 @@ The Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides
 
 For a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.
 
+On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
+
 ## Assess the crisis in context
 
 Attend to urgent physical health and immediate safety while creating space for the person's account. Explore sleep, medication, substance use, pain, relationships, housing, financial pressure and previous helpful or harmful experiences of services. Cultural or spiritual expression should be understood in context. Use an appropriate interpreter and ask which supporters the person wants involved.
@@ -15015,8 +15110,11 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [Department of Health enactment announcement](https://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/)
 - [Mental Health Act 2001](https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html)
 - [Mental Health Commission](https://www.mhcirl.ie/)
+- [MHC: community residential mental-health standards](https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
+
+Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.
 
 
 ---
@@ -15355,6 +15453,8 @@ The Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides
 
 For a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.
 
+On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
+
 
 - Check the commencement record and current MHC operational guidance before choosing forms, criteria or time limits.
 - Identify voluntary alternatives and the purpose of the proposed assessment, admission or treatment.
@@ -15369,6 +15469,7 @@ The person needs an accessible explanation of their status, legal support and th
 - [Department of Health enactment announcement](https://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/)
 - [Mental Health Act 2001](https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html)
 - [Mental Health Commission](https://www.mhcirl.ie/)
+- [MHC: community residential mental-health standards](https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres)
 
 
 ## Adult Safeguarding — Ireland
@@ -15660,6 +15761,8 @@ The Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides
 
 For a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.
 
+On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
+
 Local pathway:
 Check the commencement record and current MHC operational guidance before choosing forms, criteria or time limits.
 Identify voluntary alternatives and the purpose of the proposed assessment, admission or treatment.
@@ -15690,6 +15793,7 @@ https://www.irishstatutebook.ie/eli/2026/act/11/section/1/enacted/en/html
 https://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/
 https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html
 https://www.mhcirl.ie/
+https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres
 
 ```
 
@@ -16141,6 +16245,7 @@ CORU Social Workers Registration Board
 - [Department of Health enactment announcement](https://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/)
 - [Mental Health Act 2001](https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html)
 - [Mental Health Commission](https://www.mhcirl.ie/)
+- [MHC: community residential mental-health standards](https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres)
 
 
 ### Adult Safeguarding — Ireland
@@ -16177,10 +16282,15 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
+
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+The full community residential standards and newly linked DSS reporting/register guidance need document-level review before detailed compliance additions.
+
 S.I. 50/2026 and its 17 February commencement are verified. Individual award and registration-route applicability still require CORU confirmation. Other enactment announcements do not establish provision-by-provision commencement.
 
 
-Targeted editorial corrections on 22 October 2026: foundations. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-12-08: foundations, mha. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -16577,7 +16687,7 @@ The Oranga Tamariki Act 1989 provides the care-and-protection framework, includi
 
 ### Which distinction must be kept clear?
 
-The overseas care policy reviewed 8 October 2026 concerns arrangements outside New Zealand and Australia; Australian arrangements and short-term travel have separate policies. Seek early International Child Protection Unit advice and address best interests, assessment, guardians’ consent, the child’s voice, service access, transition support and recording. Do not treat an overseas family placement as an ordinary travel decision.
+Oranga Tamariki’s section 132 Family Court reporting policy, reviewed 30 November 2026, applies to reports requested under the Care of Children Act 2004. Confirm the court brief, report type, scope and due date; seek clarification from Legal Services or the registrar where needed. Acknowledge requests promptly and seek any extension early with reasons and a proposed date. The policy changes report-writing and role responsibilities; training is planned for early 2027. Use the current policy and templates rather than treating this as a general authority for every court report.
 
 
 ### What are the key local actions?
@@ -16751,7 +16861,7 @@ The Oranga Tamariki Act 1989 provides the care-and-protection framework, includi
 
 ### Children, Families and Transitions — Aotearoa New Zealand: Which distinction must be kept clear?
 
-The overseas care policy reviewed 8 October 2026 concerns arrangements outside New Zealand and Australia; Australian arrangements and short-term travel have separate policies. Seek early International Child Protection Unit advice and address best interests, assessment, guardians’ consent, the child’s voice, service access, transition support and recording. Do not treat an overseas family placement as an ordinary travel decision.
+Oranga Tamariki’s section 132 Family Court reporting policy, reviewed 30 November 2026, applies to reports requested under the Care of Children Act 2004. Confirm the court brief, report type, scope and due date; seek clarification from Legal Services or the registrar where needed. Acknowledge requests promptly and seek any extension early with reasons and a proposed date. The policy changes report-writing and role responsibilities; training is planned for early 2027. Use the current policy and templates rather than treating this as a general authority for every court report.
 
 ### Children, Families and Transitions — Aotearoa New Zealand: What are the key local actions?
 
@@ -17837,6 +17947,8 @@ Oranga Tamariki’s allocation policy, reviewed 13 October 2026, requires a key 
 
 The overseas care policy reviewed 8 October 2026 concerns arrangements outside New Zealand and Australia; Australian arrangements and short-term travel have separate policies. Seek early International Child Protection Unit advice and address best interests, assessment, guardians’ consent, the child’s voice, service access, transition support and recording. Do not treat an overseas family placement as an ordinary travel decision.
 
+Oranga Tamariki’s section 132 Family Court reporting policy, reviewed 30 November 2026, applies to reports requested under the Care of Children Act 2004. Confirm the court brief, report type, scope and due date; seek clarification from Legal Services or the registrar where needed. Acknowledge requests promptly and seek any extension early with reasons and a proposed date. The policy changes report-writing and role responsibilities; training is planned for early 2027. Use the current policy and templates rather than treating this as a general authority for every court report.
+
 ## Understand the child’s daily experience
 
 Use age-appropriate communication, observation and accessible material. Ask about ordinary routines, trusted adults, worries, food, sleep, school and relationships. Record the child's words separately from adult interpretations. For a baby or a child who does not use speech, describe interactions and behaviour without claiming to know a view they have not expressed.
@@ -17893,10 +18005,11 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [Allocation of key social workers, co-social workers and support roles](https://practice.orangatamariki.govt.nz/policy/allocation-of-key-social-workers-co-social-workers-and-support-roles)
 - [NCC support workers](https://practice.orangatamariki.govt.nz/our-work/intake/intake-pathways/ncc-support-workers)
 - [Overseas care arrangements](https://practice.orangatamariki.govt.nz/policy/overseas-care-arrangements)
+- [Section 132 reports to the Family Court, November 2026](https://practice.orangatamariki.govt.nz/policy/section-132-reports-to-the-family-court)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
 
-Targeted editorial update: 2026-10-22. Limited to the identified corrections; other source-check dates are unchanged.
+Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.
 
 
 ---
@@ -18133,6 +18246,8 @@ Oranga Tamariki’s allocation policy, reviewed 13 October 2026, requires a key 
 
 The overseas care policy reviewed 8 October 2026 concerns arrangements outside New Zealand and Australia; Australian arrangements and short-term travel have separate policies. Seek early International Child Protection Unit advice and address best interests, assessment, guardians’ consent, the child’s voice, service access, transition support and recording. Do not treat an overseas family placement as an ordinary travel decision.
 
+Oranga Tamariki’s section 132 Family Court reporting policy, reviewed 30 November 2026, applies to reports requested under the Care of Children Act 2004. Confirm the court brief, report type, scope and due date; seek clarification from Legal Services or the registrar where needed. Acknowledge requests promptly and seek any extension early with reasons and a proposed date. The policy changes report-writing and role responsibilities; training is planned for early 2027. Use the current policy and templates rather than treating this as a general authority for every court report.
+
 
 - Record the concern and use the appropriate Oranga Tamariki or police route where needed.
 - Distinguish the assessment, the basis for believing care or protection is needed and any referral for a family group conference.
@@ -18148,6 +18263,7 @@ Explain participation, support and any applicable court or complaint route. A pl
 - [Allocation of key social workers, co-social workers and support roles](https://practice.orangatamariki.govt.nz/policy/allocation-of-key-social-workers-co-social-workers-and-support-roles)
 - [NCC support workers](https://practice.orangatamariki.govt.nz/our-work/intake/intake-pathways/ncc-support-workers)
 - [Overseas care arrangements](https://practice.orangatamariki.govt.nz/policy/overseas-care-arrangements)
+- [Section 132 reports to the Family Court, November 2026](https://practice.orangatamariki.govt.nz/policy/section-132-reports-to-the-family-court)
 
 
 ## Rights, Culture and Recording — Aotearoa New Zealand
@@ -18497,6 +18613,8 @@ Oranga Tamariki’s allocation policy, reviewed 13 October 2026, requires a key 
 
 The overseas care policy reviewed 8 October 2026 concerns arrangements outside New Zealand and Australia; Australian arrangements and short-term travel have separate policies. Seek early International Child Protection Unit advice and address best interests, assessment, guardians’ consent, the child’s voice, service access, transition support and recording. Do not treat an overseas family placement as an ordinary travel decision.
 
+Oranga Tamariki’s section 132 Family Court reporting policy, reviewed 30 November 2026, applies to reports requested under the Care of Children Act 2004. Confirm the court brief, report type, scope and due date; seek clarification from Legal Services or the registrar where needed. Acknowledge requests promptly and seek any extension early with reasons and a proposed date. The policy changes report-writing and role responsibilities; training is planned for early 2027. Use the current policy and templates rather than treating this as a general authority for every court report.
+
 Local pathway:
 Record the concern and use the appropriate Oranga Tamariki or police route where needed.
 Distinguish the assessment, the basis for believing care or protection is needed and any referral for a family group conference.
@@ -18528,6 +18646,7 @@ https://practice.orangatamariki.govt.nz/policy/family-group-conferences-for-care
 https://practice.orangatamariki.govt.nz/policy/allocation-of-key-social-workers-co-social-workers-and-support-roles
 https://practice.orangatamariki.govt.nz/our-work/intake/intake-pathways/ncc-support-workers
 https://practice.orangatamariki.govt.nz/policy/overseas-care-arrangements
+https://practice.orangatamariki.govt.nz/policy/section-132-reports-to-the-family-court
 
 ```
 
@@ -18910,6 +19029,7 @@ Social Workers Registration Board (SWRB)
 - [Allocation of key social workers, co-social workers and support roles](https://practice.orangatamariki.govt.nz/policy/allocation-of-key-social-workers-co-social-workers-and-support-roles)
 - [NCC support workers](https://practice.orangatamariki.govt.nz/our-work/intake/intake-pathways/ncc-support-workers)
 - [Overseas care arrangements](https://practice.orangatamariki.govt.nz/policy/overseas-care-arrangements)
+- [Section 132 reports to the Family Court, November 2026](https://practice.orangatamariki.govt.nz/policy/section-132-reports-to-the-family-court)
 
 
 ### Rights, Culture and Recording — Aotearoa New Zealand
@@ -18933,10 +19053,13 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
+
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
 The SWRB practical-experience policy and identified October Oranga Tamariki policies have been reviewed for the stated teaching points. Individual registration eligibility, role-specific implementation and inaccessible consolidated statutory texts remain to be checked.
 
 
-Targeted editorial corrections on 22 October 2026: foundations, mha, children. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-12-08: foundations, mha, children. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -19249,7 +19372,7 @@ For NDIS services, the Commonwealth behaviour-support and restrictive-practices 
 
 ### Which distinction must be kept clear?
 
-NSW DCJ publishes the Restrictive Practices Authorisation policy and procedural guide. Healthcare, aged care and mental-health settings have different rules. A person-responsible medical-consent role does not automatically authorise environmental restraint or confinement in a disability service.
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
 
 
 ### What are the key local actions?
@@ -19447,7 +19570,7 @@ For NDIS services, the Commonwealth behaviour-support and restrictive-practices 
 
 ### Restrictions and Liberty — New South Wales: Which distinction must be kept clear?
 
-NSW DCJ publishes the Restrictive Practices Authorisation policy and procedural guide. Healthcare, aged care and mental-health settings have different rules. A person-responsible medical-consent role does not automatically authorise environmental restraint or confinement in a disability service.
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
 
 ### Restrictions and Liberty — New South Wales: What are the key local actions?
 
@@ -20355,6 +20478,8 @@ For NDIS services, the Commonwealth behaviour-support and restrictive-practices 
 
 NSW DCJ publishes the Restrictive Practices Authorisation policy and procedural guide. Healthcare, aged care and mental-health settings have different rules. A person-responsible medical-consent role does not automatically authorise environmental restraint or confinement in a disability service.
 
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
+
 ## Describe what happens in everyday life
 
 Look beyond the label used by the service. Describe locked doors, staff responses to a request to leave, supervision, physical interventions, isolation, medication used to control behaviour and restrictions on visitors, money or communication. State when each measure operates, who applies it, its duration and its cumulative effect. Distinguish a person's preferred routine from a rule enforced by staff.
@@ -20408,8 +20533,11 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 
 - [NSW restrictive-practices authorisation policy](https://dcj.nsw.gov.au/service-providers/deliver-disability-services/restrictive-practices-authorisation-portal/policy.html)
 - [NDIS implementing-provider rules](https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers)
+- [Aged Care Quality Bulletin November 2026: restrictive practices](https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
+
+Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.
 
 
 ---
@@ -20812,6 +20940,8 @@ For NDIS services, the Commonwealth behaviour-support and restrictive-practices 
 
 NSW DCJ publishes the Restrictive Practices Authorisation policy and procedural guide. Healthcare, aged care and mental-health settings have different rules. A person-responsible medical-consent role does not automatically authorise environmental restraint or confinement in a disability service.
 
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
+
 
 - Identify the practice, its purpose and whether it is a regulated restrictive practice in the actual setting.
 - Check the NSW authorisation process alongside the NDIS plan, provider and reporting requirements.
@@ -20824,6 +20954,7 @@ The person should have accessible information, support to express objections and
 
 - [NSW restrictive-practices authorisation policy](https://dcj.nsw.gov.au/service-providers/deliver-disability-services/restrictive-practices-authorisation-portal/policy.html)
 - [NDIS implementing-provider rules](https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers)
+- [Aged Care Quality Bulletin November 2026: restrictive practices](https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026)
 
 
 ## Mental Health — New South Wales
@@ -21099,6 +21230,8 @@ For NDIS services, the Commonwealth behaviour-support and restrictive-practices 
 
 NSW DCJ publishes the Restrictive Practices Authorisation policy and procedural guide. Healthcare, aged care and mental-health settings have different rules. A person-responsible medical-consent role does not automatically authorise environmental restraint or confinement in a disability service.
 
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
+
 Local pathway:
 Identify the practice, its purpose and whether it is a regulated restrictive practice in the actual setting.
 Check the NSW authorisation process alongside the NDIS plan, provider and reporting requirements.
@@ -21127,6 +21260,7 @@ The person should have accessible information, support to express objections and
 Sources:
 https://dcj.nsw.gov.au/service-providers/deliver-disability-services/restrictive-practices-authorisation-portal/policy.html
 https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers
+https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026
 
 ```
 
@@ -21615,6 +21749,7 @@ Australian Association of Social Workers (AASW)
 
 - [NSW restrictive-practices authorisation policy](https://dcj.nsw.gov.au/service-providers/deliver-disability-services/restrictive-practices-authorisation-portal/policy.html)
 - [NDIS implementing-provider rules](https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers)
+- [Aged Care Quality Bulletin November 2026: restrictive practices](https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026)
 
 
 ### Mental Health — New South Wales
@@ -21656,10 +21791,15 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
+
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+December amendment F2026L01650 still needs full schedule and commencement verification before detailed changes are taught.
+
 The aged-care definition amendment is verified. Equivalence of the newly hosted AASW Code of Ethics 2020 remains unverified; current consolidated statutory texts and detailed amendment comparisons remain outstanding.
 
 
-Targeted editorial corrections on 22 October 2026: care-support. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-12-08: care-support, dols. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -24390,10 +24530,13 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
+
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
 The identified AI and older-adult articles and planned exam rollout have been reviewed. Exact exam dates and individual applicability remain to be confirmed; the draft-policy consultation is not an operative requirement.
 
 
-Targeted editorial corrections on 22 October 2026: foundations, care-support, mca, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-10-22: foundations, care-support, mca, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -27122,10 +27265,13 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
+
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
 The BBS 2026 legislative table is now verified, including its future effective dates. Detailed chapter text and application remain unverified; several current statutory section URLs remain inaccessible.
 
 
-Targeted editorial corrections on 22 October 2026: foundations, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-10-22: foundations, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -27438,7 +27584,7 @@ The Disability Act 2006 and Victorian Senior Practitioner arrangements operate a
 
 ### Which distinction must be kept clear?
 
-The Senior Practitioner publishes directions and prohibitions, including a permanent-prohibition notice dated September 2025. Check the current rules for the particular practice and cohort before considering an application. A prohibited practice is not made permissible by including it in a behaviour support plan.
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
 
 
 ### What are the key local actions?
@@ -27636,7 +27782,7 @@ The Disability Act 2006 and Victorian Senior Practitioner arrangements operate a
 
 ### Restrictions and Liberty — Victoria: Which distinction must be kept clear?
 
-The Senior Practitioner publishes directions and prohibitions, including a permanent-prohibition notice dated September 2025. Check the current rules for the particular practice and cohort before considering an application. A prohibited practice is not made permissible by including it in a behaviour support plan.
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
 
 ### Restrictions and Liberty — Victoria: What are the key local actions?
 
@@ -28546,6 +28692,8 @@ The Disability Act 2006 and Victorian Senior Practitioner arrangements operate a
 
 The Senior Practitioner publishes directions and prohibitions, including a permanent-prohibition notice dated September 2025. Check the current rules for the particular practice and cohort before considering an application. A prohibited practice is not made permissible by including it in a behaviour support plan.
 
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
+
 ## Describe what happens in everyday life
 
 Look beyond the label used by the service. Describe locked doors, staff responses to a request to leave, supervision, physical interventions, isolation, medication used to control behaviour and restrictions on visitors, money or communication. State when each measure operates, who applies it, its duration and its cumulative effect. Distinguish a person's preferred routine from a rule enforced by staff.
@@ -28601,8 +28749,11 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [Current directions and prohibitions](https://www.dffh.vic.gov.au/victorian-senior-practitioners-directions-and-prohibitions)
 - [Disability Act 2006](https://www.legislation.vic.gov.au/in-force/acts/disability-act-2006)
 - [NDIS implementing-provider rules](https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers)
+- [Aged Care Quality Bulletin November 2026: restrictive practices](https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
+
+Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.
 
 
 ---
@@ -29009,6 +29160,8 @@ The Disability Act 2006 and Victorian Senior Practitioner arrangements operate a
 
 The Senior Practitioner publishes directions and prohibitions, including a permanent-prohibition notice dated September 2025. Check the current rules for the particular practice and cohort before considering an application. A prohibited practice is not made permissible by including it in a behaviour support plan.
 
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
+
 
 - Identify the actual restriction, setting and whether the disability, mental-health or aged-care framework applies.
 - For the disability route, check the Authorised Program Officer and Senior Practitioner requirements and current prohibitions.
@@ -29023,6 +29176,7 @@ OPA, advocacy services and the relevant regulator can assist with concerns withi
 - [Current directions and prohibitions](https://www.dffh.vic.gov.au/victorian-senior-practitioners-directions-and-prohibitions)
 - [Disability Act 2006](https://www.legislation.vic.gov.au/in-force/acts/disability-act-2006)
 - [NDIS implementing-provider rules](https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers)
+- [Aged Care Quality Bulletin November 2026: restrictive practices](https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026)
 
 
 ## Mental Health — Victoria
@@ -29302,6 +29456,8 @@ The Disability Act 2006 and Victorian Senior Practitioner arrangements operate a
 
 The Senior Practitioner publishes directions and prohibitions, including a permanent-prohibition notice dated September 2025. Check the current rules for the particular practice and cohort before considering an application. A prohibited practice is not made permissible by including it in a behaviour support plan.
 
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
+
 Local pathway:
 Identify the actual restriction, setting and whether the disability, mental-health or aged-care framework applies.
 For the disability route, check the Authorised Program Officer and Senior Practitioner requirements and current prohibitions.
@@ -29332,6 +29488,7 @@ https://www.dffh.vic.gov.au/about-victorian-senior-practitioner
 https://www.dffh.vic.gov.au/victorian-senior-practitioners-directions-and-prohibitions
 https://www.legislation.vic.gov.au/in-force/acts/disability-act-2006
 https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers
+https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026
 
 ```
 
@@ -29826,6 +29983,7 @@ Australian Association of Social Workers (AASW)
 - [Current directions and prohibitions](https://www.dffh.vic.gov.au/victorian-senior-practitioners-directions-and-prohibitions)
 - [Disability Act 2006](https://www.legislation.vic.gov.au/in-force/acts/disability-act-2006)
 - [NDIS implementing-provider rules](https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers)
+- [Aged Care Quality Bulletin November 2026: restrictive practices](https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026)
 
 
 ### Mental Health — Victoria
@@ -29869,10 +30027,15 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
+
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+December amendment F2026L01650 still needs full schedule and commencement verification before detailed changes are taught.
+
 The aged-care definition amendment is verified. Equivalence of the newly hosted AASW Code of Ethics 2020 remains unverified; current consolidated statutory texts and detailed amendment comparisons remain outstanding.
 
 
-Targeted editorial corrections on 22 October 2026: care-support. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-12-08: care-support, dols. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -32604,10 +32767,15 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
+
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+The 8 December published-source search did not locate a verified later appeal, stay or extension order. No completed court-register search was obtained; later filings and orders remain unverified. Do not infer that none exists.
+
 2026 BCSC 1416: paragraphs 1115–1127 of the supplied reasons verify the declarations and their six-month suspension. No verified later appeal decision, stay or extension was located in the 22 October published-source search. The CSO register search required a CAPTCHA and was not completed. A separately entered order, later filings/orders, variation and legislative response remain unverified; absence of a located result does not establish that none exists.
 
 
-Targeted editorial corrections on 22 October 2026: foundations, mha. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-10-22: foundations, mha. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -35335,7 +35503,12 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
 
-Targeted editorial corrections on 22 October 2026: rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+The November 2026 SCN operations manual remains a document-level review lead.
+
+
+Targeted editorial corrections through 2026-10-22: rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---

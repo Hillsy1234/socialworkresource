@@ -10,6 +10,10 @@ The Mental Health (Northern Ireland) Order 1986 remains relevant alongside the p
 
 An approved social worker has specific training and functions. The medical recommendation, application and hospital processes should be distinguished. A general referral to mental-health services is not a compulsory admission application.
 
+The revised Mental Health (Northern Ireland) Order Code of Practice became operational on 1 September 2026. Use the revised Code with the operative Order and local procedures; publication of the Code does not fully commence the Mental Capacity Act.
+
+Right Care Right Person phase 2 began on 1 November 2026 for concern-for-welfare calls. Health or social care services may be the appropriate responders where police thresholds are not met. Police continue to respond where appropriate, including crime or real and immediate risk to life or serious harm. Agree the receiving service, escalation and contingency arrangements; do not interpret the programme as removing emergency police involvement.
+
 ## Assess the crisis in context
 
 Attend to urgent physical health and immediate safety while creating space for the person's account. Explore sleep, medication, substance use, pain, relationships, housing, financial pressure and previous helpful or harmful experiences of services. Cultural or spiritual expression should be understood in context. Use an appropriate interpreter and ask which supporters the person wants involved.
@@ -63,5 +67,9 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 
 - [Mental Health (Northern Ireland) Order 1986](https://www.legislation.gov.uk/nisi/1986/595/contents)
 - [Mental health services and support](https://www.nidirect.gov.uk/articles/mental-health-services-and-support)
+- [Revised Mental Health Order Code of Practice](https://www.health-ni.gov.uk/news/department-health-launches-revised-mental-health-order-code-practice)
+- [PSNI: Right Care Right Person phase 2](https://www.psni.police.uk/latest-news/launch-phase-two-right-care-right-person)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
+
+Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.

@@ -77,3 +77,8 @@ DATA['care-support']['steps'].append('Check current Support at Home contribution
 DATA['care-support']['legal'] += '\n\nFrom 20 September 2026, the relevant Aged Care Rules definition of social worker requires membership of the Australian Association of Social Workers (AASW), replacing the Accredited Social Worker certification wording. This amendment concerns the aged-care rules definition; it does not itself establish universal social-work registration or every employer’s eligibility requirements. Check the actual service, role and other applicable conditions.'
 DATA['care-support']['sources'].extend([{'title': 'Aged Care Rules amendment F2026L01252, Schedule 2 Part 1 Division 4 item 9', 'url': 'https://www.legislation.gov.au/F2026L01252/latest/text', 'category': 'legislation'}])
 DATA['care-support']['editorialUpdatedAt'] = '2026-10-22'
+
+# Verified December follow-up.
+DATA['dols']['legal'] += '\n\nAged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.'
+DATA['dols']['sources'].append({'title': 'Aged Care Quality Bulletin November 2026: restrictive practices', 'url': 'https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026', 'category': 'policy'})
+DATA['dols']['editorialUpdatedAt'] = '2026-12-08'

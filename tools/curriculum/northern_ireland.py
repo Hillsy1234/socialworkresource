@@ -95,3 +95,13 @@ DATA['rights']['sources'].append(S('Information Commission: transfer and continu
 
 DATA['children']['legal'] += '\n\nThe Department of Health’s current Co-operating to Safeguard Children and Young People publication page identifies a June 2026 refresh of the child criminal exploitation (CCE) definition and a reference to practitioner guidance in section 7.2.3. Use that section and the linked practitioner guidance when assessing exploitation concerns. The page also records an October update to regulated-activity references in section 1.4 and Appendix 1(A); its header still says 23 September 2026. Use the current linked document and the role-specific requirements rather than relying on the header date alone.'
 DATA['children']['editorialUpdatedAt'] = '2026-10-22'
+
+# Verified December follow-up.
+DATA['mha']['legal'] += '\n\nThe revised Mental Health (Northern Ireland) Order Code of Practice became operational on 1 September 2026. Use the revised Code with the operative Order and local procedures; publication of the Code does not fully commence the Mental Capacity Act.'
+DATA['mha']['sources'].append({'title': 'Revised Mental Health Order Code of Practice', 'url': 'https://www.health-ni.gov.uk/news/department-health-launches-revised-mental-health-order-code-practice', 'category': 'policy'})
+DATA['mha']['editorialUpdatedAt'] = '2026-12-08'
+
+# Verified December follow-up.
+DATA['mha']['legal'] += '\n\nRight Care Right Person phase 2 began on 1 November 2026 for concern-for-welfare calls. Health or social care services may be the appropriate responders where police thresholds are not met. Police continue to respond where appropriate, including crime or real and immediate risk to life or serious harm. Agree the receiving service, escalation and contingency arrangements; do not interpret the programme as removing emergency police involvement.'
+DATA['mha']['sources'].append({'title': 'PSNI: Right Care Right Person phase 2', 'url': 'https://www.psni.police.uk/latest-news/launch-phase-two-right-care-right-person', 'category': 'policy'})
+DATA['mha']['editorialUpdatedAt'] = '2026-12-08'

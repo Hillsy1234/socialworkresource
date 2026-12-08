@@ -39,6 +39,8 @@ Northern Ireland Social Care Council (NISCC)
 
 - [Mental Health (Northern Ireland) Order 1986](https://www.legislation.gov.uk/nisi/1986/595/contents)
 - [Mental health services and support](https://www.nidirect.gov.uk/articles/mental-health-services-and-support)
+- [Revised Mental Health Order Code of Practice](https://www.health-ni.gov.uk/news/department-health-launches-revised-mental-health-order-code-practice)
+- [PSNI: Right Care Right Person phase 2](https://www.psni.police.uk/latest-news/launch-phase-two-right-care-right-person)
 
 
 ### Adult Safeguarding — Northern Ireland
@@ -77,4 +79,7 @@ Final learning-guide release. Core lessons and linked learning tools were expand
 The further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.
 
 
-Targeted editorial corrections on 22 October 2026: children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+
+Targeted editorial corrections through 2026-12-08: mha, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.

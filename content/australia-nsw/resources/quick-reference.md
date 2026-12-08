@@ -81,6 +81,8 @@ For NDIS services, the Commonwealth behaviour-support and restrictive-practices 
 
 NSW DCJ publishes the Restrictive Practices Authorisation policy and procedural guide. Healthcare, aged care and mental-health settings have different rules. A person-responsible medical-consent role does not automatically authorise environmental restraint or confinement in a disability service.
 
+Aged-care update: the temporary civil/criminal liability immunity in section 163 of the Aged Care Act 2024 ended on 1 December 2026. This does not end restrictive-practice safeguards. Consent, assessment, less restrictive alternatives, behaviour-support planning, review and applicable reporting duties continue, alongside relevant state or territory law. The substitute-decision-maker hierarchy has a separate timetable: the regulator expects it to end by 1 December 2028; do not confuse that expectation with the immunity sunset.
+
 
 - Identify the practice, its purpose and whether it is a regulated restrictive practice in the actual setting.
 - Check the NSW authorisation process alongside the NDIS plan, provider and reporting requirements.
@@ -93,6 +95,7 @@ The person should have accessible information, support to express objections and
 
 - [NSW restrictive-practices authorisation policy](https://dcj.nsw.gov.au/service-providers/deliver-disability-services/restrictive-practices-authorisation-portal/policy.html)
 - [NDIS implementing-provider rules](https://www.ndiscommission.gov.au/rules-and-standards/behaviour-support-and-restrictive-practices/rules-implementing-providers)
+- [Aged Care Quality Bulletin November 2026: restrictive practices](https://www.agedcarequality.gov.au/news-publications/quality-bulletin/aged-care-quality-bulletin-11-2026)
 
 
 ## Mental Health — New South Wales
