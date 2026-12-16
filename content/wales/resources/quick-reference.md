@@ -158,6 +158,8 @@ On 6 October 2026, Welsh Government announced Stronger Safeguarding for a Safer 
 
 From 1 September 2026 the supervision exemption from regulated activity with children was removed in England and Wales. Supervision alone no longer excludes a role where the other regulated-activity criteria are met. Recheck affected staff and volunteer roles, the required enhanced DBS and barred-list checks, and referral duties against current guidance.
 
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions. Use Welsh care planning rules and the Welsh code. The English placement notification and transitional review regulations do not apply in Wales.
+
 
 - Identify the child’s support and protection needs and the relevant Welsh statutory route.
 - Hear the child and family with suitable language and communication support.
@@ -173,6 +175,8 @@ Disagreement about an ALN decision can involve the applicable reconsideration, d
 - [Example IDP standard form, June 2026](https://www.gov.wales/individual-development-plan-idp-example-standard-form)
 - [Stronger Safeguarding for a Safer Wales — 6 October 2026](https://www.gov.wales/written-statement-stronger-safeguarding-safer-wales)
 - [DBS: September 2026 regulated-activity change](https://www.gov.uk/government/news/change-to-the-definition-of-regulated-activity-with-children-from-1-september-2026)
+- [Children’s Wellbeing and Schools Act 2026, section 10](https://www.legislation.gov.uk/ukpga/2026/21/section/10)
+- [Commencement dates, SI 2026/1165, regulations 4–6](https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf)
 - [Welsh statutory guidance](https://socialcare.wales/resources-guidance/information-and-learning-hub/sswbact/statutory-guidance)
 - [Wales Safeguarding Procedures](https://safeguarding.wales/)
 - [ALN Code and official IDP examples](https://www.gov.wales/additional-learning-needs-code)

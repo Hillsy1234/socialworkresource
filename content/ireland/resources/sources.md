@@ -28,6 +28,7 @@ CORU Social Workers Registration Board
 - [DSS capacity and decision-support Code](https://www.decisionsupportservice.ie/resources/codes-practice/code-practice-supporting-decision-making-and-assessing-capacity)
 - [Assisted Decision-Making (Capacity) Act 2015](https://www.irishstatutebook.ie/eli/2015/act/64/enacted/en/html)
 - [DSS guidance materials](https://www.decisionsupportservice.ie/resources/guidance-materials)
+- [DSS annual report guidelines for decision-making representatives](https://decisionsupportservice.ie/sites/default/files/2025-08/Annual%20report%20guidelines%20for%20decision-making%20representatives.pdf)
 
 
 ### Restrictions and Liberty — Ireland
@@ -42,6 +43,7 @@ CORU Social Workers Registration Board
 - [Mental Health Act 2001](https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html)
 - [Mental Health Commission](https://www.mhcirl.ie/)
 - [MHC: community residential mental-health standards](https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres)
+- [MHC residential standards, 2.1.4–2.1.8](https://www.mhcirl.ie/sites/default/files/2026-10/MHC%20National%20Standards%20for%20Community%20%28Residential%29%20Mental%20Health%20Centres%20Oct%202026.pdf)
 
 
 ### Adult Safeguarding — Ireland
@@ -81,9 +83,12 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
-The full community residential standards and newly linked DSS reporting/register guidance need document-level review before detailed compliance additions.
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+The targeted check covers MHC Standard 2.1 and DSS annual reporting intervals for representatives. Other standards, register access and role-specific requirements remain open.
 
 S.I. 50/2026 and its 17 February commencement are verified. Individual award and registration-route applicability still require CORU confirmation. Other enactment announcements do not establish provision-by-provision commencement.
 
 
-Targeted editorial corrections through 2026-12-08: foundations, mha. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-12-16: foundations, mca, mha. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.

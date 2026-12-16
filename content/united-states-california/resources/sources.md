@@ -84,6 +84,9 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
 The BBS 2026 legislative table is now verified, including its future effective dates. Detailed chapter text and application remain unverified; several current statutory section URLs remain inaccessible.
 
 

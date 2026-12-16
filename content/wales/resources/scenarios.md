@@ -96,7 +96,7 @@ Consider the protection criteria, dependency and safe ways to hear the adult. Ar
 
 ## Children, Families and Transitions
 
-A young person has an IDP but no agreed adult support when leaving school, and each service assumes the plan guarantees the other’s provision.
+A young person has an IDP but no agreed adult support when leaving school, and each service assumes the plan guarantees the other’s provision. The young person is under a care order and wants to keep seeing a half-sister after moving.
 
 
 - Which local framework and decision-maker apply?
@@ -106,7 +106,7 @@ A young person has an IDP but no agreed adult support when leaving school, and e
 
 ### Discussion
 
-Separate education duties from adult care assessment and service eligibility. Identify the young person’s goals, obtain named decisions and arrange a coordinated transition. The existence of an IDP does not establish that adult social-care support has been agreed.
+Separate education duties from adult care assessment and service eligibility. Identify the young person’s goals, obtain named decisions and arrange a coordinated transition. The existence of an IDP does not establish that adult social-care support has been agreed. Ask both siblings what they want. Check welfare, orders and practical support for reasonable contact under section 34. Record who will organise and review it under Welsh arrangements.
 
 
 ## Rights, Language and Recording

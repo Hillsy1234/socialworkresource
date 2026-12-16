@@ -1,5 +1,27 @@
 # 07 - Children, Families, and Transitions
 
+## Sibling contact in England — 16 December 2026
+
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions.
+
+First establish the child’s legal status. A child accommodated voluntarily under section 20 is also looked after, but section 34 does not apply on that basis alone. Consider the wider duty to promote sibling contact for all looked after children. Ask each child what feels safe and important to them and what help they need to stay connected.
+
+- **Care plan.** Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review.
+- **Placement changes.** Check regulation 13 before placement. For a child in care, give the required written notice to siblings before placement or, for an emergency placement, within five working days of its start. If a child sibling’s age and understanding make direct notice inappropriate, notify someone with parental responsibility for them or an adult they live with. Check confidentiality and safety restrictions before disclosing details.
+- **Restrictions.** Check regulation 8 information duties if contact is refused. Seek legal advice promptly about orders, safeguards and any urgent limitation. Record the basis, duration and review arrangements.
+
+### Coming up in England
+
+- **31 January 2027** — Section 2 requires safeguarding partners to make arrangements for designated education and childcare agencies to work with safeguarding partners.
+- **1 April 2027** — Section 3 requires arrangements for one or more multi-agency child protection teams to support local authority section 47 enquiries.
+
+These are future commencement dates as of 16 December 2026. Check implementation guidance before changing local arrangements.
+
+- [Children’s Wellbeing and Schools Act 2026, section 10](https://www.legislation.gov.uk/ukpga/2026/21/section/10)
+- [Commencement dates, SI 2026/1165, regulations 4–6](https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf)
+- [Care planning in England, SI 2026/1232, regulations 2–3](https://www.legislation.gov.uk/uksi/2026/1232/pdfs/uksi_20261232_en.pdf)
+- [DfE supplementary statutory guidance on sibling contact](https://www.gov.uk/government/publications/sibling-contact-for-children-in-care)
+
 ## Purpose
 
 Adult social workers still need a working knowledge of children, family, transition, young carer, SEND, and child safeguarding frameworks. Whole-family practice matters because adults rarely exist in isolation.

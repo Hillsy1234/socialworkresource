@@ -182,7 +182,7 @@ The Children (Scotland) Act 1995 and Children’s Hearings (Scotland) Act 2011 p
 
 ### Which distinction must be kept clear?
 
-The Children (Care, Care Experience and Services Planning) (Scotland) Act 2026 has staged commencement. SSI 2026/258 brought specified provisions into force on 30 September 2026, including section 29 concerning services taking cross-border placements. Some listed provisions commence only for consultation or other specified purposes. Read the schedule and operative provision before asserting a new duty; this is not commencement of every advocacy or family group decision-making reform.
+SSI 2026/335 names 1 December 2026 for sections 2(3) (trauma in children’s hearings) and 6(3) (movement restrictions) of the Children (Care and Justice) (Scotland) Act 2024. The Government considers this effective. The scrutiny committee questioned the omission of sections 2(1) and 6(1). Check subsequent commencement and legal advice. Sections 3(1), 3(7) and 27(1)–(4) are commenced here only for specified regulation-making purposes concerning emergency secure placements and service approval. This instrument alone does not authorise a placement.
 
 
 ### What are the key local actions?

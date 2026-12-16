@@ -10,6 +10,8 @@ The Assisted Decision-Making (Capacity) Act 2015, as amended, uses a functional,
 
 Decision-making assistants, co-decision-makers and court-appointed decision-making representatives have different functions. Enduring powers of attorney and advance healthcare directives require their own checks. The Decision Support Service (DSS) registers or supervises relevant arrangements and provides Codes; it does not itself become the person’s decision-maker.
 
+For a court-appointed decision-making representative, DSS guidance sets the first annual report deadline within 12 months of the representation order. Submit each subsequent report within 12 months of the previous submission. Check the order and current DSS instructions. Other decision support roles have separate reporting rules.
+
 ## Start with the decision and the support
 
 Write the decision as a question the person could answer: accepting a particular treatment, choosing accommodation or authorising a financial transaction. These questions may engage different laws and decision-makers. A diagnosis, cognitive score or disagreement with professionals is not a complete capacity assessment. Describe the ability relevant to this decision and the evidence for any concern.
@@ -64,5 +66,8 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [DSS capacity and decision-support Code](https://www.decisionsupportservice.ie/resources/codes-practice/code-practice-supporting-decision-making-and-assessing-capacity)
 - [Assisted Decision-Making (Capacity) Act 2015](https://www.irishstatutebook.ie/eli/2015/act/64/enacted/en/html)
 - [DSS guidance materials](https://www.decisionsupportservice.ie/resources/guidance-materials)
+- [DSS annual report guidelines for decision-making representatives](https://decisionsupportservice.ie/sites/default/files/2025-08/Annual%20report%20guidelines%20for%20decision-making%20representatives.pdf)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
+
+Targeted editorial update: 2026-12-16. Limited to the identified corrections; other source-check dates are unchanged.

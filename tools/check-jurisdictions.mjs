@@ -20,7 +20,7 @@ for (const pack of packs) {
   }
   pack.featuredIds.forEach(target);
   for (const q of pack.routeQuestions) for (const id of q.routes) {target(id);assert(pack.routeDetails[id]);}
-  for (const deck of pack.flashcardDecks) {target(deck.id);assert.equal(deck.cards.length,5);for (const c of deck.cards) assert(c.prompt && c.answer);}
+  for (const deck of pack.flashcardDecks) {target(deck.id);assert.equal(deck.cards.length, pack.id === "england" && deck.id === "children" ? 6 : 5);for (const c of deck.cards) assert(c.prompt && c.answer);}
   for (const x of pack.glossaryTerms) target(x.link);
   for (const x of pack.theoryLenses) x.links.forEach(target);
   for (const x of pack.childPracticeModels) x.links.forEach(target);

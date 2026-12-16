@@ -56,6 +56,8 @@ Scottish Social Services Council (SSSC)
 - [Children (Scotland) Act 1995](https://www.legislation.gov.uk/ukpga/1995/36/contents)
 - [Children’s Hearings (Scotland) Act 2011](https://www.legislation.gov.uk/asp/2011/1/contents)
 - [Scottish children’s reform: first commencement schedule](https://www.legislation.gov.uk/ssi/2026/258/pdfs/ssi_20260258_en.pdf)
+- [Commencement No. 4, regulation 2](https://www.legislation.gov.uk/ssi/2026/335/pdfs/ssi_20260335_en.pdf)
+- [Scottish Parliament scrutiny report, paragraphs 5–11](https://www.parliament.scot/chamber-and-committees/committees/committee-reports/dplr/2026/12/1/dplrs072026r22)
 
 
 ### Rights, Culture and Recording — Scotland
@@ -83,7 +85,10 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
-Children (Care and Justice) commencement instrument SSI 2026/335 and the 1 December scrutiny committee report require detailed follow-up, including purpose limits and drafting concerns. No blanket commencement claim is made here.
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+SSI 2026/335 and the scrutiny report have been checked. Verify any subsequent commencement of sections 2(1) and 6(1) and implementing regulations before relying on the amendments.
 
 
-Targeted editorial corrections through 2026-12-08: safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-12-16: safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.

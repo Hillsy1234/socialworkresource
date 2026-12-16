@@ -71,6 +71,8 @@ Social Care Wales
 - [Example IDP standard form, June 2026](https://www.gov.wales/individual-development-plan-idp-example-standard-form)
 - [Stronger Safeguarding for a Safer Wales — 6 October 2026](https://www.gov.wales/written-statement-stronger-safeguarding-safer-wales)
 - [DBS: September 2026 regulated-activity change](https://www.gov.uk/government/news/change-to-the-definition-of-regulated-activity-with-children-from-1-september-2026)
+- [Children’s Wellbeing and Schools Act 2026, section 10](https://www.legislation.gov.uk/ukpga/2026/21/section/10)
+- [Commencement dates, SI 2026/1165, regulations 4–6](https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf)
 - [Welsh statutory guidance](https://socialcare.wales/resources-guidance/information-and-learning-hub/sswbact/statutory-guidance)
 - [Wales Safeguarding Procedures](https://safeguarding.wales/)
 - [ALN Code and official IDP examples](https://www.gov.wales/additional-learning-needs-code)
@@ -103,4 +105,7 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
 
-Targeted editorial corrections through 2026-10-22: dols, mha, safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+
+Targeted editorial corrections through 2026-12-16: dols, mha, safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.

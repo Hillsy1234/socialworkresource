@@ -13,7 +13,7 @@ let country = "England";
 let jurisdiction = "england";
 let routePrefix = "";
 let reviewNote = "";
-const dateModified = "2026-10-22";
+const baselineModified = "2026-10-22";
 const socialImage = `${siteUrl}/assets/social-share-card-universal.jpg`;
 const learningDir = join(rootDir, "learning");
 
@@ -228,7 +228,7 @@ function resourceStructuredData(resource, pageUrl, markdown) {
     abstract: textSummary(markdown, resource.summary),
     inLanguage: "en-GB",
     isAccessibleForFree: true,
-    dateModified,
+    dateModified: resource.editorialUpdatedAt || baselineModified,
     ...(jurisdiction === "england" ? { lastReviewed } : { practiceReviewedAt: null }),
     image: socialImage,
     learningResourceType: resource.group,
@@ -379,6 +379,7 @@ function main() {
   const packs = ["england", "wales", "scotland", "northern-ireland", "ireland", "new-zealand", "australia-nsw", "canada-ontario", "united-states-california", "australia-victoria", "canada-british-columbia", "united-states-new-york"].map(id => JSON.parse(readProjectFile(`content/${id}/manifest.json`)));
   const entries = [];
   const fullText = [];
+  const modifiedDates = new Map();
   const urls = [`${siteUrl}/`, ...packs.map(p => `${siteUrl}/learning/${p.id === 'england' ? '' : `${p.id}/`}`)];
   rmSync(learningDir, { recursive: true, force: true });
   mkdirSync(learningDir, { recursive: true });
@@ -386,12 +387,15 @@ function main() {
     jurisdiction = pack.id;
     country = jurisdiction === "wales" ? "Wales" : jurisdiction === "scotland" ? "Scotland" : jurisdiction === "northern-ireland" ? "Northern Ireland" : jurisdiction === "ireland" ? "Ireland" : jurisdiction === "new-zealand" ? "Aotearoa New Zealand" : jurisdiction === "australia-nsw" ? "New South Wales" : jurisdiction === "canada-ontario" ? "Ontario" : jurisdiction === "united-states-california" ? "California" : jurisdiction === "australia-victoria" ? "Victoria" : jurisdiction === "canada-british-columbia" ? "British Columbia" : jurisdiction === "united-states-new-york" ? "New York" : "England";
     routePrefix = jurisdiction === "england" ? "" : `${jurisdiction}/`;
-    reviewNote = jurisdiction === "england" ? "Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review." : `Final learning guide. See the Source Library for references and review scope. Independent ${country} practitioner review is not recorded.`;
+    const baseNote = jurisdiction === "england" ? "Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review." : `Final learning guide. See the Source Library for references and review scope. Independent ${country} practitioner review is not recorded.`;
     const dir = join(learningDir, routePrefix);
     mkdirSync(dir, { recursive: true });
     const pageMeta = new Map();
     const usedSlugs = new Set();
     for (const resource of pack.resources) {
+      reviewNote = resource.editorialUpdatedAt === "2026-12-16"
+        ? (resource.id === "sources" ? "Selected source checks" : "Selected teaching updates") + " on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review."
+        : baseNote;
       let slug = resource.slug || slugify(resource.title);
       if (usedSlugs.has(slug)) slug += `-${resource.id}`;
       usedSlugs.add(slug);
@@ -399,16 +403,18 @@ function main() {
       const markdown = (resource.markdown ?? readProjectFile(resource.path)) + toolSupplement(pack, resource);
       const htmlUrl = `${siteUrl}/learning/${routePrefix}${slug}.html`;
       writeFileSync(join(dir, `${slug}.html`), renderResourcePage(resource, markdown, htmlUrl, slug).replace(/[\t ]+$/gm, ''));
+      modifiedDates.set(htmlUrl, resource.editorialUpdatedAt || baselineModified);
       urls.push(htmlUrl);
       entries.push({ id: resource.id, jurisdiction, title: resource.title, group: resource.group, summary: resource.summary, htmlUrl, interactiveUrl: `${siteUrl}/?jurisdiction=${jurisdiction}&resource=${resource.id}`, markdownUrl: `${siteUrl}/${resource.path}`, sourceCheckedAt: resource.sourceCheckedAt || null, editorialUpdatedAt: resource.editorialUpdatedAt || null, releaseStatus: pack.releaseStatus, ...(jurisdiction !== "england" ? { practiceReviewedAt: resource.practiceReviewedAt || null } : {}) });
       fullText.push(`# ${resource.title} — ${country}\n\nJurisdiction: ${country}\n${reviewNote}\nSource: ${htmlUrl}\n\n${markdown}`);
     }
+    reviewNote = baseNote;
     writeFileSync(join(dir, "index.html"), renderLearningIndex(pack.resources, pageMeta));
   }
   writeProjectFile("llms.txt", `# ${siteName}\n\nTwelve practice locations have separate final learning guides. Preserve the jurisdiction and source/review status when summarising. Country selection does not determine cross-border legal responsibility. This is a learning aid, not legal advice.\n\n${entries.map(x => `- [${x.title} (${x.jurisdiction})](${x.htmlUrl}): ${x.summary}`).join("\n")}\n`);
   writeProjectFile("llms-full.txt", `# ${siteName} — full text\n\nKeep country-specific material separate. Check current official sources for live work.\n\n${fullText.join("\n\n---\n\n")}\n`);
   writeProjectFile("answer-engine-index.json", JSON.stringify({ name: siteName, url: `${siteUrl}/`, jurisdictions: ["england", "wales", "scotland", "northern-ireland", "ireland", "new-zealand", "australia-nsw", "canada-ontario", "united-states-california", "australia-victoria", "canada-british-columbia", "united-states-new-york"], notLegalAdvice: true, resources: entries }, null, 2) + "\n");
-  writeProjectFile("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(loc => `  <url><loc>${loc}</loc><lastmod>${dateModified}</lastmod></url>`).join("\n")}\n</urlset>\n`);
+  writeProjectFile("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(loc => `  <url><loc>${loc}</loc><lastmod>${modifiedDates.get(loc) || "2026-12-16"}</lastmod></url>`).join("\n")}\n</urlset>\n`);
   writeProjectFile("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${siteUrl}/sitemap.xml\n`);
   console.log(`Built ${entries.length} reading pages, ${packs.length} location indexes, sitemap and jurisdiction-aware text exports.`);
 }

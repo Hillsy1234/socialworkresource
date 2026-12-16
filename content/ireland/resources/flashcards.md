@@ -70,7 +70,7 @@ The Assisted Decision-Making (Capacity) Act 2015, as amended, uses a functional,
 
 ### Which distinction must be kept clear?
 
-Decision-making assistants, co-decision-makers and court-appointed decision-making representatives have different functions. Enduring powers of attorney and advance healthcare directives require their own checks. The Decision Support Service (DSS) registers or supervises relevant arrangements and provides Codes; it does not itself become the person’s decision-maker.
+For a court-appointed decision-making representative, DSS guidance sets the first annual report deadline within 12 months of the representation order. Submit each subsequent report within 12 months of the previous submission. Check the order and current DSS instructions. Other decision support roles have separate reporting rules.
 
 
 ### What are the key local actions?
@@ -126,7 +126,7 @@ The Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides
 
 ### Which distinction must be kept clear?
 
-On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
+For non-acute community residential mental health centres, MHC Standard 2.1 puts residents at the centre of planning. Record communication needs in the care plan, support access to advocates or peers, and revise the plan as the resident’s goals change. Check commencement and the centre’s regulatory status separately.
 
 
 ### What are the key local actions?

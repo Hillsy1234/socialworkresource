@@ -91,3 +91,11 @@ DATA['foundations']['editorialUpdatedAt'] = '2026-10-22'
 DATA['mha']['legal'] += '\n\nOn 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.'
 DATA['mha']['sources'].append({'title': 'MHC: community residential mental-health standards', 'url': 'https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres', 'category': 'policy'})
 DATA['mha']['editorialUpdatedAt'] = '2026-12-08'
+
+DATA['mha']['legal'] += '\n\nFor non-acute community residential mental health centres, MHC Standard 2.1 puts residents at the centre of planning. Record communication needs in the care plan, support access to advocates or peers, and revise the plan as the resident’s goals change. Check commencement and the centre’s regulatory status separately.'
+DATA['mha']['editorialUpdatedAt'] = '2026-12-16'
+DATA['mha']['sources'].extend([{'title': 'MHC residential standards, 2.1.4–2.1.8', 'url': 'https://www.mhcirl.ie/sites/default/files/2026-10/MHC%20National%20Standards%20for%20Community%20%28Residential%29%20Mental%20Health%20Centres%20Oct%202026.pdf', 'category': 'policy'}])
+
+DATA['mca']['legal'] += '\n\nFor a court-appointed decision-making representative, DSS guidance sets the first annual report deadline within 12 months of the representation order. Submit each subsequent report within 12 months of the previous submission. Check the order and current DSS instructions. Other decision support roles have separate reporting rules.'
+DATA['mca']['editorialUpdatedAt'] = '2026-12-16'
+DATA['mca']['sources'].extend([{'title': 'DSS annual report guidelines for decision-making representatives', 'url': 'https://decisionsupportservice.ie/sites/default/files/2025-08/Annual%20report%20guidelines%20for%20decision-making%20representatives.pdf', 'category': 'policy'}])

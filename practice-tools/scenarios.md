@@ -151,3 +151,15 @@ Fictional case: A financial deputy offers to arrange care using direct payments 
 - Which payment scheme and alternative lawful arrangements apply?
 
 Discussion: Check specific authority rather than the deputy’s title. Re Direct Payments [2026] EWCOP 42 (T2) identifies welfare decisions within management of direct payments. Obtain advice on authority and the scheme; it does not mean everyone managing payments must become a deputy.
+
+## Siblings living apart — England, 16 December 2026
+
+A child under a care order wants to see her half-brother. They live with different carers. Her plan says “family time as agreed”, but there have been no visits for six weeks.
+
+- What would you ask each child privately?
+- How would you check the legal position and safety of contact?
+- Who will arrange transport, and when will you check the plan is working?
+
+### Discussion
+
+Check the care order, any contact orders and each child’s wishes and welfare. Explore practical barriers and agree who will help. Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review.

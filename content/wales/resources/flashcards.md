@@ -182,7 +182,7 @@ Welsh care and support, child protection and education duties need to be mapped 
 
 ### Which distinction must be kept clear?
 
-From 1 September 2026 the supervision exemption from regulated activity with children was removed in England and Wales. Supervision alone no longer excludes a role where the other regulated-activity criteria are met. Recheck affected staff and volunteer roles, the required enhanced DBS and barred-list checks, and referral duties against current guidance.
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions. Use Welsh care planning rules and the Welsh code. The English placement notification and transitional review regulations do not apply in Wales.
 
 
 ### What are the key local actions?

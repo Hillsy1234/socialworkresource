@@ -12,6 +12,8 @@ For a real case, identify the operative provisions and current Mental Health Com
 
 On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
 
+For non-acute community residential mental health centres, MHC Standard 2.1 puts residents at the centre of planning. Record communication needs in the care plan, support access to advocates or peers, and revise the plan as the resident’s goals change. Check commencement and the centre’s regulatory status separately.
+
 ## Assess the crisis in context
 
 Attend to urgent physical health and immediate safety while creating space for the person's account. Explore sleep, medication, substance use, pain, relationships, housing, financial pressure and previous helpful or harmful experiences of services. Cultural or spiritual expression should be understood in context. Use an appropriate interpreter and ask which supporters the person wants involved.
@@ -68,7 +70,8 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [Mental Health Act 2001](https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html)
 - [Mental Health Commission](https://www.mhcirl.ie/)
 - [MHC: community residential mental-health standards](https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres)
+- [MHC residential standards, 2.1.4–2.1.8](https://www.mhcirl.ie/sites/default/files/2026-10/MHC%20National%20Standards%20for%20Community%20%28Residential%29%20Mental%20Health%20Centres%20Oct%202026.pdf)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
 
-Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.
+Targeted editorial update: 2026-12-16. Limited to the identified corrections; other source-check dates are unchanged.

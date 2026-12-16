@@ -112,7 +112,7 @@
       "jurisdiction": "scotland",
       "topic": "children",
       "path": "content/scotland/resources/children.md",
-      "words": 874,
+      "words": 998,
       "localFramework": true,
       "localActions": true,
       "challengeRoute": true,
@@ -122,7 +122,9 @@
         "https://www.gov.scot/policies/girfec/",
         "https://www.legislation.gov.uk/ukpga/1995/36/contents",
         "https://www.legislation.gov.uk/asp/2011/1/contents",
-        "https://www.legislation.gov.uk/ssi/2026/258/pdfs/ssi_20260258_en.pdf"
+        "https://www.legislation.gov.uk/ssi/2026/258/pdfs/ssi_20260258_en.pdf",
+        "https://www.legislation.gov.uk/ssi/2026/335/pdfs/ssi_20260335_en.pdf",
+        "https://www.parliament.scot/chamber-and-committees/committees/committee-reports/dplr/2026/12/1/dplrs072026r22"
       ],
       "editorialExpandedAt": "2026-09-08",
       "practiceReviewedAt": null
@@ -327,7 +329,7 @@
       "jurisdiction": "ireland",
       "topic": "mca",
       "path": "content/ireland/resources/mca.md",
-      "words": 767,
+      "words": 856,
       "localFramework": true,
       "localActions": true,
       "challengeRoute": true,
@@ -336,7 +338,8 @@
       "sourceUrls": [
         "https://www.decisionsupportservice.ie/resources/codes-practice/code-practice-supporting-decision-making-and-assessing-capacity",
         "https://www.irishstatutebook.ie/eli/2015/act/64/enacted/en/html",
-        "https://www.decisionsupportservice.ie/resources/guidance-materials"
+        "https://www.decisionsupportservice.ie/resources/guidance-materials",
+        "https://decisionsupportservice.ie/sites/default/files/2025-08/Annual%20report%20guidelines%20for%20decision-making%20representatives.pdf"
       ],
       "editorialExpandedAt": "2026-09-08",
       "practiceReviewedAt": null
@@ -361,7 +364,7 @@
       "jurisdiction": "ireland",
       "topic": "mha",
       "path": "content/ireland/resources/mha.md",
-      "words": 874,
+      "words": 955,
       "localFramework": true,
       "localActions": true,
       "challengeRoute": true,
@@ -372,7 +375,8 @@
         "https://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/",
         "https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html",
         "https://www.mhcirl.ie/",
-        "https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres"
+        "https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres",
+        "https://www.mhcirl.ie/sites/default/files/2026-10/MHC%20National%20Standards%20for%20Community%20%28Residential%29%20Mental%20Health%20Centres%20Oct%202026.pdf"
       ],
       "editorialExpandedAt": "2026-09-08",
       "practiceReviewedAt": null
@@ -1566,7 +1570,7 @@
       "jurisdiction": "wales",
       "topic": "children",
       "path": "content/wales/resources/children.md",
-      "words": 1179,
+      "words": 1334,
       "localFramework": true,
       "localActions": true,
       "challengeRoute": true,
@@ -1578,6 +1582,8 @@
         "https://www.gov.wales/individual-development-plan-idp-example-standard-form",
         "https://www.gov.wales/written-statement-stronger-safeguarding-safer-wales",
         "https://www.gov.uk/government/news/change-to-the-definition-of-regulated-activity-with-children-from-1-september-2026",
+        "https://www.legislation.gov.uk/ukpga/2026/21/section/10",
+        "https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf",
         "https://socialcare.wales/resources-guidance/information-and-learning-hub/sswbact/statutory-guidance",
         "https://safeguarding.wales/",
         "https://www.gov.wales/additional-learning-needs-code"

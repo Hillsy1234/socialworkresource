@@ -1,6 +1,6 @@
 // Country content and tool data are loaded from the same manifests used by static pages.
 const resources = [];
-const contentVersion = "40";
+const contentVersion = "41";
 let featuredIds = [], routeQuestions = [], routeDetails = {}, flashcardDecks = [], glossaryTerms = [];
 let theoryLenses = [], hypothesisSignals = [], childPracticeModels = [], childModelSignals = [];
 let scenarioWorkouts = [], printableTemplates = [], studentPathwaySteps = [];
@@ -394,6 +394,13 @@ function renderActiveResource(documentData) {
 }
 
 function sourceStatusFor(documentData) {
+  if (documentData.editorialUpdatedAt === "2026-12-16") {
+    const sources = documentData.id === "sources";
+    return {
+      label: sources ? "Source follow-up" : "Targeted December update",
+      text: (sources ? "Selected source checks" : "Selected teaching updates") + " on 16 December 2026. See the Source Library for scope and outstanding checks. No full independent practitioner review is recorded."
+    };
+  }
   if (documentData.editorialUpdatedAt === "2026-12-08") return { label: "Targeted December update", text: "Selected verified updates: 8 December 2026. See the lesson and Source Library for scope, sources and outstanding verification. Future requirements are labelled. This is not a full independent practitioner review." };
   if (documentData.editorialUpdatedAt === "2026-10-22") return { label: "Targeted legal update", text: "Selected corrections and case-law additions: 22 October 2026. See the lesson and Source Library for scope, sources and outstanding verification. This is not a full independent practitioner review." };
   const names = { wales: "Wales", scotland: "Scotland", "northern-ireland": "Northern Ireland", ireland: "Ireland", "new-zealand": "Aotearoa New Zealand", "australia-nsw": "New South Wales", "australia-victoria": "Victoria", "canada-ontario": "Ontario", "canada-british-columbia": "British Columbia", "united-states-california": "California", "united-states-new-york": "New York" };
@@ -414,7 +421,7 @@ function sourceStatusFor(documentData) {
 
   return {
     label: "Practice source check",
-    text: "England focus. Last reviewed 24 July 2026. Check current law, statutory guidance, local policy, supervision, and legal advice for live cases."
+    text: "England focus. Baseline content check on 24 July 2026. Check current law, statutory guidance, local policy, supervision, and legal advice for live cases."
   };
 }
 

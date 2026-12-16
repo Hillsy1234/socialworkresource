@@ -1,7 +1,7 @@
 {
   "id": "ireland",
   "label": "Ireland practice guide",
-  "version": "2026-12-08-legal-update",
+  "version": "2026-12-16-legal-update",
   "hero": "Explore social work in Ireland: CORU professional standards, HSE and Tusla pathways, assisted decision-making, safeguarding, mental health and children’s welfare.",
   "alerts": [
     "The Mental Health Act 2026 has been enacted. Check commencement for each provision before changing the operative pathway.",
@@ -69,7 +69,7 @@
       "path": "content/ireland/resources/flashcards.md",
       "sourceCheckedAt": null,
       "slug": "learning-flashcards",
-      "editorialUpdatedAt": "2026-12-08"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "student-pathway",
@@ -195,7 +195,8 @@
       "path": "content/ireland/resources/mca.md",
       "sourceCheckedAt": null,
       "slug": "assisted-decision-making-and-capacity-ireland",
-      "editorialExpandedAt": "2026-09-08"
+      "editorialExpandedAt": "2026-09-08",
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "dols",
@@ -228,7 +229,7 @@
       "sourceCheckedAt": null,
       "slug": "mental-health-ireland",
       "editorialExpandedAt": "2026-09-08",
-      "editorialUpdatedAt": "2026-12-08"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "safeguarding",
@@ -292,7 +293,7 @@
       "path": "content/ireland/resources/quick-reference.md",
       "sourceCheckedAt": null,
       "slug": "quick-reference",
-      "editorialUpdatedAt": "2026-12-08"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "templates",
@@ -323,7 +324,7 @@
       "path": "content/ireland/resources/printable-tools.md",
       "sourceCheckedAt": null,
       "slug": "printable-tools",
-      "editorialUpdatedAt": "2026-12-08"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "scenarios",
@@ -355,7 +356,7 @@
       "path": "content/ireland/resources/sources.md",
       "sourceCheckedAt": null,
       "slug": "source-library",
-      "editorialUpdatedAt": "2026-12-08"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "about-us",
@@ -612,7 +613,7 @@
         },
         {
           "prompt": "Which distinction must be kept clear?",
-          "answer": "Decision-making assistants, co-decision-makers and court-appointed decision-making representatives have different functions. Enduring powers of attorney and advance healthcare directives require their own checks. The Decision Support Service (DSS) registers or supervises relevant arrangements and provides Codes; it does not itself become the person’s decision-maker."
+          "answer": "For a court-appointed decision-making representative, DSS guidance sets the first annual report deadline within 12 months of the representation order. Submit each subsequent report within 12 months of the previous submission. Check the order and current DSS instructions. Other decision support roles have separate reporting rules."
         },
         {
           "prompt": "What are the key local actions?",
@@ -664,7 +665,7 @@
         },
         {
           "prompt": "Which distinction must be kept clear?",
-          "answer": "On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational."
+          "answer": "For non-acute community residential mental health centres, MHC Standard 2.1 puts residents at the centre of planning. Record communication needs in the care plan, support access to advocates or peers, and revise the plan as the resident’s goals change. Check commencement and the centre’s regulatory status separately."
         },
         {
           "prompt": "What are the key local actions?",
@@ -1628,7 +1629,7 @@
       "title": "Decision-Making and Capacity",
       "fileName": "ireland-mca-prompt.txt",
       "summary": "Identify the precise decision, provide practical decision support, apply the local capacity or consent framework and verify a representative’s authority.",
-      "body": "Decision-Making and Capacity\nIreland practice guide practice guide\nLearning prompt, not an official statutory form. Use fictional or anonymised information.\n\nLocal framework:\nThe Assisted Decision-Making (Capacity) Act 2015, as amended, uses a functional, decision- and time-specific approach. Presume capacity, provide support and consider understanding, retention, use or weighing of relevant information, and communication. The person’s will and preferences are central to the statutory approach.\n\nDecision-making assistants, co-decision-makers and court-appointed decision-making representatives have different functions. Enduring powers of attorney and advance healthcare directives require their own checks. The Decision Support Service (DSS) registers or supervises relevant arrangements and provides Codes; it does not itself become the person’s decision-maker.\n\nLocal pathway:\nState the precise decision and provide accessible information and communication support.\nUse the DSS capacity-assessment Code and record evidence against the relevant functional abilities.\nRead the actual agreement, registration or court order and verify what the supporter or representative can do.\nCheck whether an applicable advance healthcare directive or other arrangement governs the healthcare decision.\n\nRecording prompts:\n1. Decision, options and time at which it is needed\nNotes:\n\n2. Communication support and observed responses\nNotes:\n\n3. Applicable legal test and evidence for each element\nNotes:\n\n4. Representative’s document, scope and decision standard\nNotes:\n\n5. Wishes, disagreement, review and any urgent action\nNotes:\n\nChallenge and review:\nUse the appropriate DSS complaint or court route for concerns about arrangements or representatives. A disagreement about treatment may require clinical and legal advice under the HSE Consent Policy. Distinguish support to decide from authority to decide for someone.\n\nSources:\nhttps://www.decisionsupportservice.ie/resources/codes-practice/code-practice-supporting-decision-making-and-assessing-capacity\nhttps://www.irishstatutebook.ie/eli/2015/act/64/enacted/en/html\nhttps://www.decisionsupportservice.ie/resources/guidance-materials\n"
+      "body": "Decision-Making and Capacity\nIreland practice guide practice guide\nLearning prompt, not an official statutory form. Use fictional or anonymised information.\n\nLocal framework:\nThe Assisted Decision-Making (Capacity) Act 2015, as amended, uses a functional, decision- and time-specific approach. Presume capacity, provide support and consider understanding, retention, use or weighing of relevant information, and communication. The person’s will and preferences are central to the statutory approach.\n\nDecision-making assistants, co-decision-makers and court-appointed decision-making representatives have different functions. Enduring powers of attorney and advance healthcare directives require their own checks. The Decision Support Service (DSS) registers or supervises relevant arrangements and provides Codes; it does not itself become the person’s decision-maker.\n\nFor a court-appointed decision-making representative, DSS guidance sets the first annual report deadline within 12 months of the representation order. Submit each subsequent report within 12 months of the previous submission. Check the order and current DSS instructions. Other decision support roles have separate reporting rules.\n\nLocal pathway:\nState the precise decision and provide accessible information and communication support.\nUse the DSS capacity-assessment Code and record evidence against the relevant functional abilities.\nRead the actual agreement, registration or court order and verify what the supporter or representative can do.\nCheck whether an applicable advance healthcare directive or other arrangement governs the healthcare decision.\n\nRecording prompts:\n1. Decision, options and time at which it is needed\nNotes:\n\n2. Communication support and observed responses\nNotes:\n\n3. Applicable legal test and evidence for each element\nNotes:\n\n4. Representative’s document, scope and decision standard\nNotes:\n\n5. Wishes, disagreement, review and any urgent action\nNotes:\n\nChallenge and review:\nUse the appropriate DSS complaint or court route for concerns about arrangements or representatives. A disagreement about treatment may require clinical and legal advice under the HSE Consent Policy. Distinguish support to decide from authority to decide for someone.\n\nSources:\nhttps://www.decisionsupportservice.ie/resources/codes-practice/code-practice-supporting-decision-making-and-assessing-capacity\nhttps://www.irishstatutebook.ie/eli/2015/act/64/enacted/en/html\nhttps://www.decisionsupportservice.ie/resources/guidance-materials\nhttps://decisionsupportservice.ie/sites/default/files/2025-08/Annual%20report%20guidelines%20for%20decision-making%20representatives.pdf\n"
     },
     {
       "id": "dols",
@@ -1642,7 +1643,7 @@
       "title": "Mental Health",
       "fileName": "ireland-mha-prompt.txt",
       "summary": "Distinguish voluntary care, compulsory assessment, detention and treatment; connect the local criteria to evidence and explain the person’s review rights.",
-      "body": "Mental Health\nIreland practice guide practice guide\nLearning prompt, not an official statutory form. Use fictional or anonymised information.\n\nLocal framework:\nThe Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides for commencement by ministerial order, potentially on different dates for different provisions. Enactment must not be treated as evidence that all new admission, treatment or review rules have replaced the 2001 framework.\n\nFor a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.\n\nOn 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.\n\nLocal pathway:\nCheck the commencement record and current MHC operational guidance before choosing forms, criteria or time limits.\nIdentify voluntary alternatives and the purpose of the proposed assessment, admission or treatment.\nVerify the authorised professionals and evidence required by the operative route.\nArrange the applicable legal representation, independent review and treatment safeguards, and record which legal version was used.\n\nRecording prompts:\n1. Mental and physical health evidence and the person’s account\nNotes:\n\n2. The local criteria and voluntary alternatives considered\nNotes:\n\n3. Separate authority for transport, admission and treatment\nNotes:\n\n4. Required notices, advocacy, representation and review\nNotes:\n\n5. Continuity, discharge responsibilities and crisis plan\nNotes:\n\nChallenge and review:\nThe person needs an accessible explanation of their status, legal support and the applicable tribunal or court process. A mental-health admission does not resolve every physical-health consent or accommodation decision. Check each intervention separately.\n\nSources:\nhttps://www.irishstatutebook.ie/eli/2026/act/11/section/1/enacted/en/html\nhttps://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/\nhttps://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html\nhttps://www.mhcirl.ie/\nhttps://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres\n"
+      "body": "Mental Health\nIreland practice guide practice guide\nLearning prompt, not an official statutory form. Use fictional or anonymised information.\n\nLocal framework:\nThe Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides for commencement by ministerial order, potentially on different dates for different provisions. Enactment must not be treated as evidence that all new admission, treatment or review rules have replaced the 2001 framework.\n\nFor a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.\n\nOn 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.\n\nFor non-acute community residential mental health centres, MHC Standard 2.1 puts residents at the centre of planning. Record communication needs in the care plan, support access to advocates or peers, and revise the plan as the resident’s goals change. Check commencement and the centre’s regulatory status separately.\n\nLocal pathway:\nCheck the commencement record and current MHC operational guidance before choosing forms, criteria or time limits.\nIdentify voluntary alternatives and the purpose of the proposed assessment, admission or treatment.\nVerify the authorised professionals and evidence required by the operative route.\nArrange the applicable legal representation, independent review and treatment safeguards, and record which legal version was used.\n\nRecording prompts:\n1. Mental and physical health evidence and the person’s account\nNotes:\n\n2. The local criteria and voluntary alternatives considered\nNotes:\n\n3. Separate authority for transport, admission and treatment\nNotes:\n\n4. Required notices, advocacy, representation and review\nNotes:\n\n5. Continuity, discharge responsibilities and crisis plan\nNotes:\n\nChallenge and review:\nThe person needs an accessible explanation of their status, legal support and the applicable tribunal or court process. A mental-health admission does not resolve every physical-health consent or accommodation decision. Check each intervention separately.\n\nSources:\nhttps://www.irishstatutebook.ie/eli/2026/act/11/section/1/enacted/en/html\nhttps://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026-signed-into-law-by-president-connolly/\nhttps://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html\nhttps://www.mhcirl.ie/\nhttps://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres\nhttps://www.mhcirl.ie/sites/default/files/2026-10/MHC%20National%20Standards%20for%20Community%20%28Residential%29%20Mental%20Health%20Centres%20Oct%202026.pdf\n"
     },
     {
       "id": "safeguarding",

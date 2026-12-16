@@ -116,3 +116,9 @@ Ask:
 - England children: KCSIE 2026 applies from 1 September; section 16LA information-sharing duty from 30 September. Check the duty’s scope and safeguards.
 
 See the relevant modules and Source Library for primary sources, jurisdiction, court level and limits. These are targeted updates, not a complete re-review.
+
+## Sibling contact in England — 16 December 2026
+
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions.
+
+Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review. See the [DfE guidance](https://www.gov.uk/government/publications/sibling-contact-for-children-in-care) for the wider duty to promote contact for looked after children.

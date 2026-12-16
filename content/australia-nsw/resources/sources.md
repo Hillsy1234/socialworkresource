@@ -81,7 +81,10 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
-December amendment F2026L01650 still needs full schedule and commencement verification before detailed changes are taught.
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+The 1 December Aged Care Rules compilation identifies F2026L01650. Its individual schedules and commencement still require verification before detailed changes are taught.
 
 The aged-care definition amendment is verified. Equivalence of the newly hosted AASW Code of Ethics 2020 remains unverified; current consolidated statutory texts and detailed amendment comparisons remain outstanding.
 

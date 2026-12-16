@@ -1,6 +1,6 @@
 # Source Library
 
-Baseline source check: 24 July 2026. Targeted additions: 22 October 2026. This date does not certify that all listed sources or every provision have been rechecked.
+Baseline source check: 24 July 2026. Selected additions on 22 October, 8 December and 16 December 2026. This date does not certify that all listed sources or every provision have been rechecked.
 
 Use this page to go back to primary or authoritative sources. For live cases, check current local policy and legal advice.
 
@@ -170,9 +170,24 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 Selected guidance and commencement updates were reviewed on 8 December 2026. See the children and student modules and jurisdiction source libraries for their scope. Historical comprehensive review dates remain unchanged.
 
-Outstanding: the full judgment in Sheffield Teaching Hospitals NHS Foundation Trust v AB & Anor [2026] EWCOP 66 (T3) was not retrieved, so no detailed holding is added. The DHSC letter of 13 November describes further AGNI interim guidance as in development; the public guidance page still lists 22 September. BC subsequent appeals/orders remain unverified. Detailed Scottish children commencement, Australian December amendment, Irish standards/DSS documents and New York SCN manual checks remain open.
+The Sheffield judgment was verified on 16 December. The DHSC letter of 13 November describes further AGNI interim guidance as in development; the public guidance page still lists 22 September. BC subsequent appeals/orders remain unverified. See the 16 December follow-up below for later checks.
 
 - [DHSC letter, 13 November 2026](https://committees.parliament.uk/publications/55902/documents/315321/default/)
 - [Current published deprivation-of-liberty guidance](https://www.gov.uk/government/publications/changes-to-the-definition-of-deprivation-of-liberty)
 
 This is not a full independent practitioner review.
+
+## Targeted follow-up — 16 December 2026
+
+The children module covers sibling contact, England’s care planning changes and the two forthcoming safeguarding duties. The Welsh lesson covers section 34 separately.
+
+- [Children’s Wellbeing and Schools Act 2026, section 10](https://www.legislation.gov.uk/ukpga/2026/21/section/10)
+- [Commencement dates, SI 2026/1165, regulations 4–6](https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf)
+- [Care planning in England, SI 2026/1232, regulations 2–3](https://www.legislation.gov.uk/uksi/2026/1232/pdfs/uksi_20261232_en.pdf)
+- [DfE supplementary statutory guidance on sibling contact](https://www.gov.uk/government/publications/sibling-contact-for-children-in-care)
+
+The Scottish commencement instrument and scrutiny report, Irish residential standard 2.1 and Irish representative reporting intervals have been checked for the points taught. See the relevant location libraries for the limits of these checks.
+
+[Sheffield Teaching Hospitals NHS Foundation Trust v AB & Anor](https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/66) [2026] EWCOP 66 (T3), paragraphs 19–29 — hospital restrictions, objection and the individual circumstances of care. See the deprivation of liberty lesson.
+
+Check for later DHSC guidance, Mental Health Act commencement orders and subsequent British Columbia proceedings. Australian schedules, Irish register guidance, New York manual details, California chapter text and individual Ontario exam dates remain open. A successful link check alone does not verify the content.

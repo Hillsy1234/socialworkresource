@@ -341,7 +341,7 @@ Use professional curiosity, supervision, evidence, strengths, anti-oppressive pr
 # Learning Flashcards — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/learning-flashcards.html
 
 # Learning Flashcards
@@ -363,6 +363,12 @@ These flashcards summarise learning points from the resource. For live cases, al
 ## Targeted revision — 22 October 2026
 
 The interactive decks now include the September safeguarding changes, MHA commencement, capacity concerns in TDB, direct-payment deputy authority and the October liberty cases. Read the linked modules and Source Library for judgment status and limits.
+
+## Sibling contact in England — 16 December 2026
+
+What must an English care plan say about sibling contact for a child in care from 16 December 2026?
+
+Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review.
 
 
 ## Revision cards
@@ -506,6 +512,10 @@ The young person falling between services because eligibility, responsibility, t
 ### Children, Families, and Transitions: Which September 2026 safeguarding changes are now operative in England?
 
 KCSIE 2026 replaced the previous edition on 1 September. The section 16LA children’s information-sharing duty took effect on 30 September: use the final DfE guidance and check its scope, conditions and data-protection safeguards.
+
+### Children, Families, and Transitions: What must an English care plan say about sibling contact for a child in care from 16 December 2026?
+
+Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review.
 
 ### Equality, Human Rights, and Recording: What is the purpose of reasonable adjustments?
 
@@ -1980,7 +1990,7 @@ Targeted editorial update: 22 October 2026. New references and corrections are i
 # DoLS and Deprivation of Liberty — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/dols-and-deprivation-of-liberty.html
 
 # 04 - DoLS and Deprivation of Liberty
@@ -1989,7 +1999,7 @@ Source: https://social-work-resource.netlify.app/learning/dols-and-deprivation-o
 
 This module explains Deprivation of Liberty Safeguards, Court of Protection authorisation, and the changed legal position following the UK Supreme Court judgment on 2 June 2026.
 
-## Current Position: targeted update 22 October 2026
+## Current position
 
 On 2 June 2026, the UK Supreme Court handed down judgment in `[2026] UKSC 16`, changing the approach to what counts as deprivation of liberty. DHSC published an update on 15 June 2026.
 
@@ -2002,6 +2012,12 @@ DoLS has not disappeared. Where there is reason to believe a person is deprived 
 - for children, legal advice may be needed, including High Court inherent jurisdiction or Court of Protection depending on age and circumstances
 
 If in doubt, refer for DoLS or seek legal advice. DHSC has said a cautious approach is needed in borderline cases while the sector adjusts.
+
+## Hospital care and Article 5 — 16 December 2026
+
+In [Sheffield Teaching Hospitals NHS Foundation Trust v AB & Anor](https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/66) [2026] EWCOP 66 (T3), paragraphs 19–29, the court considered a birth plan and possible restrictions during recovery. It found that the planned measures did not amount to a deprivation of liberty on those facts. The anticipated interventions were brief and aimed at reducing distress and keeping AB safe. The evidence suggested distress about an unfamiliar environment, rather than opposition to the proposed delivery. The court did not infer valid consent from a lack of objection.
+
+**Practice point.** Ask what the person is communicating. Record how you distinguished distress from refusal, what adjustments were offered, and the purpose, frequency, duration and impact of any restrictions. Plan with the person, their supporters and the clinical team for care before and after treatment. Check capacity, best interests and authority for restraint separately. Reassess promptly if the person objects or restrictions intensify. Seek legal advice where the position is uncertain. This decision gives no general exemption for hospital care.
 
 ## What Changed in 2026
 
@@ -2590,10 +2606,32 @@ Review:
 # Children, Families, and Transitions — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/children-families-and-transitions.html
 
 # 07 - Children, Families, and Transitions
+
+## Sibling contact in England — 16 December 2026
+
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions.
+
+First establish the child’s legal status. A child accommodated voluntarily under section 20 is also looked after, but section 34 does not apply on that basis alone. Consider the wider duty to promote sibling contact for all looked after children. Ask each child what feels safe and important to them and what help they need to stay connected.
+
+- **Care plan.** Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review.
+- **Placement changes.** Check regulation 13 before placement. For a child in care, give the required written notice to siblings before placement or, for an emergency placement, within five working days of its start. If a child sibling’s age and understanding make direct notice inappropriate, notify someone with parental responsibility for them or an adult they live with. Check confidentiality and safety restrictions before disclosing details.
+- **Restrictions.** Check regulation 8 information duties if contact is refused. Seek legal advice promptly about orders, safeguards and any urgent limitation. Record the basis, duration and review arrangements.
+
+### Coming up in England
+
+- **31 January 2027** — Section 2 requires safeguarding partners to make arrangements for designated education and childcare agencies to work with safeguarding partners.
+- **1 April 2027** — Section 3 requires arrangements for one or more multi-agency child protection teams to support local authority section 47 enquiries.
+
+These are future commencement dates as of 16 December 2026. Check implementation guidance before changing local arrangements.
+
+- [Children’s Wellbeing and Schools Act 2026, section 10](https://www.legislation.gov.uk/ukpga/2026/21/section/10)
+- [Commencement dates, SI 2026/1165, regulations 4–6](https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf)
+- [Care planning in England, SI 2026/1232, regulations 2–3](https://www.legislation.gov.uk/uksi/2026/1232/pdfs/uksi_20261232_en.pdf)
+- [DfE supplementary statutory guidance on sibling contact](https://www.gov.uk/government/publications/sibling-contact-for-children-in-care)
 
 ## Purpose
 
@@ -2946,7 +2984,7 @@ From 30 September 2026, the Information Commissioner’s functions transferred t
 # Quick Reference — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/quick-reference.html
 
 # Quick Reference
@@ -3067,6 +3105,12 @@ Ask:
 - England children: KCSIE 2026 applies from 1 September; section 16LA information-sharing duty from 30 September. Check the duty’s scope and safeguards.
 
 See the relevant modules and Source Library for primary sources, jurisdiction, court level and limits. These are targeted updates, not a complete re-review.
+
+## Sibling contact in England — 16 December 2026
+
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions.
+
+Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review. See the [DfE guidance](https://www.gov.uk/government/publications/sibling-contact-for-children-in-care) for the wider duty to promote contact for looked after children.
 
 
 ---
@@ -3471,7 +3515,7 @@ Review point:
 # Practice Scenarios — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/practice-scenarios.html
 
 # Practice Scenarios
@@ -3628,6 +3672,18 @@ Fictional case: A financial deputy offers to arrange care using direct payments 
 
 Discussion: Check specific authority rather than the deputy’s title. Re Direct Payments [2026] EWCOP 42 (T2) identifies welfare decisions within management of direct payments. Obtain advice on authority and the scheme; it does not mean everyone managing payments must become a deputy.
 
+## Siblings living apart — England, 16 December 2026
+
+A child under a care order wants to see her half-brother. They live with different carers. Her plan says “family time as agreed”, but there have been no visits for six weeks.
+
+- What would you ask each child privately?
+- How would you check the legal position and safety of contact?
+- Who will arrange transport, and when will you check the plan is working?
+
+### Discussion
+
+Check the care order, any contact orders and each child’s wishes and welfare. Explore practical barriers and agree who will help. Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review.
+
 
 ## Worked cases
 
@@ -3658,8 +3714,9 @@ Care home restrictions, fluctuating dementia, sedating medication, leaving, and 
 - What restrictions are in place?
 - What are the person's wishes and feelings?
 - Which authorisation route may be needed?
+- How would you distinguish distress about the environment from objection to treatment?
 
-Discussion: Use a multifactorial assessment, explore consent and objection carefully, and seek DoLS or legal advice where Article 5 may be engaged.
+Discussion: Use a multifactorial assessment, explore consent and objection carefully, and seek DoLS or legal advice where Article 5 may be engaged. Compare Sheffield Teaching Hospitals v AB [2026] EWCOP 66 (T3). Check the purpose and actual impact of restrictions. Its finding about short hospital interventions cannot simply be transferred to continuing restrictions in a care home.
 
 ### MHA, MCA, or DoLS?
 
@@ -3720,17 +3777,27 @@ A financial deputy offers to arrange care using direct payments and shows a stan
 
 Discussion: Check specific authority rather than the deputy’s title. Re Direct Payments [2026] EWCOP 42 (T2) identifies welfare decisions within management of direct payments. Obtain advice on authority and the scheme; it does not mean everyone managing payments must become a deputy.
 
+### Siblings living apart
+
+A child under a care order wants to see her half-brother. They live with different carers. Her plan says “family time as agreed”, but there have been no visits for six weeks.
+
+- What would you ask each child privately?
+- How would you check the legal position and safety of contact?
+- Who will arrange transport, and when will you check the plan is working?
+
+Discussion: Check the care order, any contact orders and each child’s wishes and welfare. Explore practical barriers and agree who will help. Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review.
+
 ---
 
 # Source Library — England
 
 Jurisdiction: England
-Baseline learning content check: 24 July 2026. Selected legal corrections: 22 October 2026; selected guidance updates: 8 December 2026. See each lesson for scope. This is not a complete re-review.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/source-library.html
 
 # Source Library
 
-Baseline source check: 24 July 2026. Targeted additions: 22 October 2026. This date does not certify that all listed sources or every provision have been rechecked.
+Baseline source check: 24 July 2026. Selected additions on 22 October, 8 December and 16 December 2026. This date does not certify that all listed sources or every provision have been rechecked.
 
 Use this page to go back to primary or authoritative sources. For live cases, check current local policy and legal advice.
 
@@ -3900,12 +3967,27 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 Selected guidance and commencement updates were reviewed on 8 December 2026. See the children and student modules and jurisdiction source libraries for their scope. Historical comprehensive review dates remain unchanged.
 
-Outstanding: the full judgment in Sheffield Teaching Hospitals NHS Foundation Trust v AB & Anor [2026] EWCOP 66 (T3) was not retrieved, so no detailed holding is added. The DHSC letter of 13 November describes further AGNI interim guidance as in development; the public guidance page still lists 22 September. BC subsequent appeals/orders remain unverified. Detailed Scottish children commencement, Australian December amendment, Irish standards/DSS documents and New York SCN manual checks remain open.
+The Sheffield judgment was verified on 16 December. The DHSC letter of 13 November describes further AGNI interim guidance as in development; the public guidance page still lists 22 September. BC subsequent appeals/orders remain unverified. See the 16 December follow-up below for later checks.
 
 - [DHSC letter, 13 November 2026](https://committees.parliament.uk/publications/55902/documents/315321/default/)
 - [Current published deprivation-of-liberty guidance](https://www.gov.uk/government/publications/changes-to-the-definition-of-deprivation-of-liberty)
 
 This is not a full independent practitioner review.
+
+## Targeted follow-up — 16 December 2026
+
+The children module covers sibling contact, England’s care planning changes and the two forthcoming safeguarding duties. The Welsh lesson covers section 34 separately.
+
+- [Children’s Wellbeing and Schools Act 2026, section 10](https://www.legislation.gov.uk/ukpga/2026/21/section/10)
+- [Commencement dates, SI 2026/1165, regulations 4–6](https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf)
+- [Care planning in England, SI 2026/1232, regulations 2–3](https://www.legislation.gov.uk/uksi/2026/1232/pdfs/uksi_20261232_en.pdf)
+- [DfE supplementary statutory guidance on sibling contact](https://www.gov.uk/government/publications/sibling-contact-for-children-in-care)
+
+The Scottish commencement instrument and scrutiny report, Irish residential standard 2.1 and Irish representative reporting intervals have been checked for the points taught. See the relevant location libraries for the limits of these checks.
+
+[Sheffield Teaching Hospitals NHS Foundation Trust v AB & Anor](https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/66) [2026] EWCOP 66 (T3), paragraphs 19–29 — hospital restrictions, objection and the individual circumstances of care. See the deprivation of liberty lesson.
+
+Check for later DHSC guidance, Mental Health Act commencement orders and subsequent British Columbia proceedings. Australian schedules, Irish register guidance, New York manual details, California chapter text and individual Ontario exam dates remain open. A successful link check alone does not verify the content.
 
 
 ---
@@ -4356,7 +4438,7 @@ Check the current Social Care Wales Code and the requirements of the actual role
 # Learning Flashcards — Wales
 
 Jurisdiction: Wales
-Final learning guide. See the Source Library for references and review scope. Independent Wales practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/wales/learning-flashcards.html
 
 # Learning Flashcards — Wales practice guide
@@ -4543,7 +4625,7 @@ Welsh care and support, child protection and education duties need to be mapped 
 
 ### Which distinction must be kept clear?
 
-From 1 September 2026 the supervision exemption from regulated activity with children was removed in England and Wales. Supervision alone no longer excludes a role where the other regulated-activity criteria are met. Recheck affected staff and volunteer roles, the required enhanced DBS and barred-list checks, and referral duties against current guidance.
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions. Use Welsh care planning rules and the Welsh code. The English placement notification and transitional review regulations do not apply in Wales.
 
 
 ### What are the key local actions?
@@ -4717,7 +4799,7 @@ Welsh care and support, child protection and education duties need to be mapped 
 
 ### Children, Families and Transitions: Which distinction must be kept clear?
 
-From 1 September 2026 the supervision exemption from regulated activity with children was removed in England and Wales. Supervision alone no longer excludes a role where the other regulated-activity criteria are met. Recheck affected staff and volunteer roles, the required enhanced DBS and barred-list checks, and referral duties against current guidance.
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions. Use Welsh care planning rules and the Welsh code. The English placement notification and transitional review regulations do not apply in Wales.
 
 ### Children, Families and Transitions: What are the key local actions?
 
@@ -6387,7 +6469,7 @@ Targeted editorial update: 2026-10-22. Limited to the identified corrections; ot
 # Children, Families and Transitions — Wales
 
 Jurisdiction: Wales
-Final learning guide. See the Source Library for references and review scope. Independent Wales practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/wales/children-families-and-transitions.html
 
 # Children, Families and Transitions
@@ -6442,6 +6524,8 @@ On 6 October 2026, Welsh Government announced Stronger Safeguarding for a Safer 
 
 From 1 September 2026 the supervision exemption from regulated activity with children was removed in England and Wales. Supervision alone no longer excludes a role where the other regulated-activity criteria are met. Recheck affected staff and volunteer roles, the required enhanced DBS and barred-list checks, and referral duties against current guidance.
 
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions. Use Welsh care planning rules and the Welsh code. The English placement notification and transitional review regulations do not apply in Wales.
+
 ### Decision pathway
 
 - Identify the child’s support and protection needs and the relevant Welsh statutory route.
@@ -6455,9 +6539,9 @@ Disagreement about an ALN decision can involve the applicable reconsideration, d
 
 ### Additional worked case
 
-Fictional case: A young person has an IDP but no agreed adult support when leaving school, and each service assumes the plan guarantees the other’s provision.
+Fictional case: A young person has an IDP but no agreed adult support when leaving school, and each service assumes the plan guarantees the other’s provision. The young person is under a care order and wants to keep seeing a half-sister after moving.
 
-Separate education duties from adult care assessment and service eligibility. Identify the young person’s goals, obtain named decisions and arrange a coordinated transition. The existence of an IDP does not establish that adult social-care support has been agreed.
+Separate education duties from adult care assessment and service eligibility. Identify the young person’s goals, obtain named decisions and arrange a coordinated transition. The existence of an IDP does not establish that adult social-care support has been agreed. Ask both siblings what they want. Check welfare, orders and practical support for reasonable contact under section 34. Record who will organise and review it under Welsh arrangements.
 
 Common error to avoid: Treating an education plan as a substitute for care assessment or a completed transition handover.
 
@@ -6468,13 +6552,15 @@ Common error to avoid: Treating an education plan as a substitute for care asses
 - [Example IDP standard form, June 2026](https://www.gov.wales/individual-development-plan-idp-example-standard-form)
 - [Stronger Safeguarding for a Safer Wales — 6 October 2026](https://www.gov.wales/written-statement-stronger-safeguarding-safer-wales)
 - [DBS: September 2026 regulated-activity change](https://www.gov.uk/government/news/change-to-the-definition-of-regulated-activity-with-children-from-1-september-2026)
+- [Children’s Wellbeing and Schools Act 2026, section 10](https://www.legislation.gov.uk/ukpga/2026/21/section/10)
+- [Commencement dates, SI 2026/1165, regulations 4–6](https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf)
 - [Welsh statutory guidance](https://socialcare.wales/resources-guidance/information-and-learning-hub/sswbact/statutory-guidance)
 - [Wales Safeguarding Procedures](https://safeguarding.wales/)
 - [ALN Code and official IDP examples](https://www.gov.wales/additional-learning-needs-code)
 
 Editorial expansion: 8 September 2026. Check current law, commencement and local procedure before operational use. Independent practitioner review has not been recorded.
 
-Targeted editorial update: 2026-10-22. Limited to the identified corrections; other source-check dates are unchanged.
+Targeted editorial update: 2026-12-16. Limited to the identified corrections; other source-check dates are unchanged.
 
 
 ---
@@ -6719,7 +6805,7 @@ Targeted editorial update: 2026-10-22. Limited to the identified corrections; ot
 # Quick Reference — Wales
 
 Jurisdiction: Wales
-Final learning guide. See the Source Library for references and review scope. Independent Wales practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/wales/quick-reference.html
 
 # Practice reference — Wales practice guide
@@ -6882,6 +6968,8 @@ On 6 October 2026, Welsh Government announced Stronger Safeguarding for a Safer 
 
 From 1 September 2026 the supervision exemption from regulated activity with children was removed in England and Wales. Supervision alone no longer excludes a role where the other regulated-activity criteria are met. Recheck affected staff and volunteer roles, the required enhanced DBS and barred-list checks, and referral duties against current guidance.
 
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions. Use Welsh care planning rules and the Welsh code. The English placement notification and transitional review regulations do not apply in Wales.
+
 
 - Identify the child’s support and protection needs and the relevant Welsh statutory route.
 - Hear the child and family with suitable language and communication support.
@@ -6897,6 +6985,8 @@ Disagreement about an ALN decision can involve the applicable reconsideration, d
 - [Example IDP standard form, June 2026](https://www.gov.wales/individual-development-plan-idp-example-standard-form)
 - [Stronger Safeguarding for a Safer Wales — 6 October 2026](https://www.gov.wales/written-statement-stronger-safeguarding-safer-wales)
 - [DBS: September 2026 regulated-activity change](https://www.gov.uk/government/news/change-to-the-definition-of-regulated-activity-with-children-from-1-september-2026)
+- [Children’s Wellbeing and Schools Act 2026, section 10](https://www.legislation.gov.uk/ukpga/2026/21/section/10)
+- [Commencement dates, SI 2026/1165, regulations 4–6](https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf)
 - [Welsh statutory guidance](https://socialcare.wales/resources-guidance/information-and-learning-hub/sswbact/statutory-guidance)
 - [Wales Safeguarding Procedures](https://safeguarding.wales/)
 - [ALN Code and official IDP examples](https://www.gov.wales/additional-learning-needs-code)
@@ -7089,7 +7179,7 @@ Use these ten structures to practise recording facts, analysis, the person’s p
 # Printable Tools — Wales
 
 Jurisdiction: Wales
-Final learning guide. See the Source Library for references and review scope. Independent Wales practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/wales/printable-tools.html
 
 # Wales printable practice tools
@@ -7453,6 +7543,8 @@ On 6 October 2026, Welsh Government announced Stronger Safeguarding for a Safer 
 
 From 1 September 2026 the supervision exemption from regulated activity with children was removed in England and Wales. Supervision alone no longer excludes a role where the other regulated-activity criteria are met. Recheck affected staff and volunteer roles, the required enhanced DBS and barred-list checks, and referral duties against current guidance.
 
+From 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions. Use Welsh care planning rules and the Welsh code. The English placement notification and transitional review regulations do not apply in Wales.
+
 Local pathway:
 Identify the child’s support and protection needs and the relevant Welsh statutory route.
 Hear the child and family with suitable language and communication support.
@@ -7484,6 +7576,8 @@ https://www.gov.wales/additional-learning-needs-aln-decision-making-and-communic
 https://www.gov.wales/individual-development-plan-idp-example-standard-form
 https://www.gov.wales/written-statement-stronger-safeguarding-safer-wales
 https://www.gov.uk/government/news/change-to-the-definition-of-regulated-activity-with-children-from-1-september-2026
+https://www.legislation.gov.uk/ukpga/2026/21/section/10
+https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf
 https://socialcare.wales/resources-guidance/information-and-learning-hub/sswbact/statutory-guidance
 https://safeguarding.wales/
 https://www.gov.wales/additional-learning-needs-code
@@ -7564,7 +7658,7 @@ Notes:
 # Practice Scenarios — Wales
 
 Jurisdiction: Wales
-Final learning guide. See the Source Library for references and review scope. Independent Wales practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/wales/practice-scenarios.html
 
 # Scenario Workouts — Wales practice guide
@@ -7665,7 +7759,7 @@ Consider the protection criteria, dependency and safe ways to hear the adult. Ar
 
 ## Children, Families and Transitions
 
-A young person has an IDP but no agreed adult support when leaving school, and each service assumes the plan guarantees the other’s provision.
+A young person has an IDP but no agreed adult support when leaving school, and each service assumes the plan guarantees the other’s provision. The young person is under a care order and wants to keep seeing a half-sister after moving.
 
 
 - Which local framework and decision-maker apply?
@@ -7675,7 +7769,7 @@ A young person has an IDP but no agreed adult support when leaving school, and e
 
 ### Discussion
 
-Separate education duties from adult care assessment and service eligibility. Identify the young person’s goals, obtain named decisions and arrange a coordinated transition. The existence of an IDP does not establish that adult social-care support has been agreed.
+Separate education duties from adult care assessment and service eligibility. Identify the young person’s goals, obtain named decisions and arrange a coordinated transition. The existence of an IDP does not establish that adult social-care support has been agreed. Ask both siblings what they want. Check welfare, orders and practical support for reasonable contact under section 34. Record who will organise and review it under Welsh arrangements.
 
 
 ## Rights, Language and Recording
@@ -7757,13 +7851,13 @@ Discussion: Consider the protection criteria, dependency and safe ways to hear t
 
 ### Children, Families and Transitions
 
-A young person has an IDP but no agreed adult support when leaving school, and each service assumes the plan guarantees the other’s provision.
+A young person has an IDP but no agreed adult support when leaving school, and each service assumes the plan guarantees the other’s provision. The young person is under a care order and wants to keep seeing a half-sister after moving.
 
 - Which local framework and decision-maker apply?
 - What evidence and support could change the next step?
 - How will the person participate, challenge and obtain review?
 
-Discussion: Separate education duties from adult care assessment and service eligibility. Identify the young person’s goals, obtain named decisions and arrange a coordinated transition. The existence of an IDP does not establish that adult social-care support has been agreed.
+Discussion: Separate education duties from adult care assessment and service eligibility. Identify the young person’s goals, obtain named decisions and arrange a coordinated transition. The existence of an IDP does not establish that adult social-care support has been agreed. Ask both siblings what they want. Check welfare, orders and practical support for reasonable contact under section 34. Record who will organise and review it under Welsh arrangements.
 
 ### Rights, Language and Recording
 
@@ -7780,7 +7874,7 @@ Discussion: Revisit the evidence and any capacity or eligibility conclusions aff
 # Source Library — Wales
 
 Jurisdiction: Wales
-Final learning guide. See the Source Library for references and review scope. Independent Wales practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/wales/source-library.html
 
 # Source Library — Wales practice guide
@@ -7856,6 +7950,8 @@ Social Care Wales
 - [Example IDP standard form, June 2026](https://www.gov.wales/individual-development-plan-idp-example-standard-form)
 - [Stronger Safeguarding for a Safer Wales — 6 October 2026](https://www.gov.wales/written-statement-stronger-safeguarding-safer-wales)
 - [DBS: September 2026 regulated-activity change](https://www.gov.uk/government/news/change-to-the-definition-of-regulated-activity-with-children-from-1-september-2026)
+- [Children’s Wellbeing and Schools Act 2026, section 10](https://www.legislation.gov.uk/ukpga/2026/21/section/10)
+- [Commencement dates, SI 2026/1165, regulations 4–6](https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf)
 - [Welsh statutory guidance](https://socialcare.wales/resources-guidance/information-and-learning-hub/sswbact/statutory-guidance)
 - [Wales Safeguarding Procedures](https://safeguarding.wales/)
 - [ALN Code and official IDP examples](https://www.gov.wales/additional-learning-needs-code)
@@ -7888,7 +7984,10 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
 
-Targeted editorial corrections through 2026-10-22: dols, mha, safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+
+Targeted editorial corrections through 2026-12-16: dols, mha, safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -8286,7 +8385,7 @@ Explain your SSSC role, employer and the purpose of involvement; check any speci
 # Learning Flashcards — Scotland — Scotland
 
 Jurisdiction: Scotland
-Final learning guide. See the Source Library for references and review scope. Independent Scotland practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/scotland/learning-flashcards.html
 
 # Learning Flashcards — Scotland practice guide
@@ -8473,7 +8572,7 @@ The Children (Scotland) Act 1995 and Children’s Hearings (Scotland) Act 2011 p
 
 ### Which distinction must be kept clear?
 
-The Children (Care, Care Experience and Services Planning) (Scotland) Act 2026 has staged commencement. SSI 2026/258 brought specified provisions into force on 30 September 2026, including section 29 concerning services taking cross-border placements. Some listed provisions commence only for consultation or other specified purposes. Read the schedule and operative provision before asserting a new duty; this is not commencement of every advocacy or family group decision-making reform.
+SSI 2026/335 names 1 December 2026 for sections 2(3) (trauma in children’s hearings) and 6(3) (movement restrictions) of the Children (Care and Justice) (Scotland) Act 2024. The Government considers this effective. The scrutiny committee questioned the omission of sections 2(1) and 6(1). Check subsequent commencement and legal advice. Sections 3(1), 3(7) and 27(1)–(4) are commenced here only for specified regulation-making purposes concerning emergency secure placements and service approval. This instrument alone does not authorise a placement.
 
 
 ### What are the key local actions?
@@ -8647,7 +8746,7 @@ The Children (Scotland) Act 1995 and Children’s Hearings (Scotland) Act 2011 p
 
 ### Children, Families and Transitions — Scotland: Which distinction must be kept clear?
 
-The Children (Care, Care Experience and Services Planning) (Scotland) Act 2026 has staged commencement. SSI 2026/258 brought specified provisions into force on 30 September 2026, including section 29 concerning services taking cross-border placements. Some listed provisions commence only for consultation or other specified purposes. Read the schedule and operative provision before asserting a new duty; this is not commencement of every advocacy or family group decision-making reform.
+SSI 2026/335 names 1 December 2026 for sections 2(3) (trauma in children’s hearings) and 6(3) (movement restrictions) of the Children (Care and Justice) (Scotland) Act 2024. The Government considers this effective. The scrutiny committee questioned the omission of sections 2(1) and 6(1). Check subsequent commencement and legal advice. Sections 3(1), 3(7) and 27(1)–(4) are commenced here only for specified regulation-making purposes concerning emergency secure placements and service approval. This instrument alone does not authorise a placement.
 
 ### Children, Families and Transitions — Scotland: What are the key local actions?
 
@@ -9708,7 +9807,7 @@ Targeted editorial update: 2026-12-08. Limited to the identified corrections; ot
 # Children, Families and Transitions — Scotland — Scotland
 
 Jurisdiction: Scotland
-Final learning guide. See the Source Library for references and review scope. Independent Scotland practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/scotland/children-families-and-transitions.html
 
 # Children, Families and Transitions — Scotland
@@ -9724,6 +9823,8 @@ The Children (Scotland) Act 1995 and Children’s Hearings (Scotland) Act 2011 p
 A child’s plan and a lead professional can coordinate services. Referral to the Children’s Reporter and decisions in the hearings system are separate from an ordinary support meeting. Explain which process is being used, why, and how the child and family can participate.
 
 The Children (Care, Care Experience and Services Planning) (Scotland) Act 2026 has staged commencement. SSI 2026/258 brought specified provisions into force on 30 September 2026, including section 29 concerning services taking cross-border placements. Some listed provisions commence only for consultation or other specified purposes. Read the schedule and operative provision before asserting a new duty; this is not commencement of every advocacy or family group decision-making reform.
+
+SSI 2026/335 names 1 December 2026 for sections 2(3) (trauma in children’s hearings) and 6(3) (movement restrictions) of the Children (Care and Justice) (Scotland) Act 2024. The Government considers this effective. The scrutiny committee questioned the omission of sections 2(1) and 6(1). Check subsequent commencement and legal advice. Sections 3(1), 3(7) and 27(1)–(4) are commenced here only for specified regulation-making purposes concerning emergency secure placements and service approval. This instrument alone does not authorise a placement.
 
 ## Understand the child’s daily experience
 
@@ -9781,10 +9882,12 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [Children (Scotland) Act 1995](https://www.legislation.gov.uk/ukpga/1995/36/contents)
 - [Children’s Hearings (Scotland) Act 2011](https://www.legislation.gov.uk/asp/2011/1/contents)
 - [Scottish children’s reform: first commencement schedule](https://www.legislation.gov.uk/ssi/2026/258/pdfs/ssi_20260258_en.pdf)
+- [Commencement No. 4, regulation 2](https://www.legislation.gov.uk/ssi/2026/335/pdfs/ssi_20260335_en.pdf)
+- [Scottish Parliament scrutiny report, paragraphs 5–11](https://www.parliament.scot/chamber-and-committees/committees/committee-reports/dplr/2026/12/1/dplrs072026r22)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
 
-Targeted editorial update: 2026-10-22. Limited to the identified corrections; other source-check dates are unchanged.
+Targeted editorial update: 2026-12-16. Limited to the identified corrections; other source-check dates are unchanged.
 
 
 ---
@@ -9875,7 +9978,7 @@ Targeted editorial update: 2026-10-22. Limited to the identified corrections; ot
 # Quick Reference — Scotland — Scotland
 
 Jurisdiction: Scotland
-Final learning guide. See the Source Library for references and review scope. Independent Scotland practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/scotland/quick-reference.html
 
 # Practice reference — Scotland practice guide
@@ -10020,6 +10123,8 @@ A child’s plan and a lead professional can coordinate services. Referral to th
 
 The Children (Care, Care Experience and Services Planning) (Scotland) Act 2026 has staged commencement. SSI 2026/258 brought specified provisions into force on 30 September 2026, including section 29 concerning services taking cross-border placements. Some listed provisions commence only for consultation or other specified purposes. Read the schedule and operative provision before asserting a new duty; this is not commencement of every advocacy or family group decision-making reform.
 
+SSI 2026/335 names 1 December 2026 for sections 2(3) (trauma in children’s hearings) and 6(3) (movement restrictions) of the Children (Care and Justice) (Scotland) Act 2024. The Government considers this effective. The scrutiny committee questioned the omission of sections 2(1) and 6(1). Check subsequent commencement and legal advice. Sections 3(1), 3(7) and 27(1)–(4) are commenced here only for specified regulation-making purposes concerning emergency secure placements and service approval. This instrument alone does not authorise a placement.
+
 
 - Use the child’s account and daily-life evidence alongside family strengths and protection concerns.
 - Apply GIRFEC and current national child-protection guidance without treating a wellbeing concern as automatic compulsory authority.
@@ -10035,6 +10140,8 @@ Children should receive accessible explanations and appropriate advocacy or lega
 - [Children (Scotland) Act 1995](https://www.legislation.gov.uk/ukpga/1995/36/contents)
 - [Children’s Hearings (Scotland) Act 2011](https://www.legislation.gov.uk/asp/2011/1/contents)
 - [Scottish children’s reform: first commencement schedule](https://www.legislation.gov.uk/ssi/2026/258/pdfs/ssi_20260258_en.pdf)
+- [Commencement No. 4, regulation 2](https://www.legislation.gov.uk/ssi/2026/335/pdfs/ssi_20260335_en.pdf)
+- [Scottish Parliament scrutiny report, paragraphs 5–11](https://www.parliament.scot/chamber-and-committees/committees/committee-reports/dplr/2026/12/1/dplrs072026r22)
 
 
 ## Rights, Culture and Recording — Scotland
@@ -10085,7 +10192,7 @@ Work with fictional information. Separate the person’s words, evidence and ana
 # Printable Tools — Scotland — Scotland
 
 Jurisdiction: Scotland
-Final learning guide. See the Source Library for references and review scope. Independent Scotland practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/scotland/printable-tools.html
 
 # Printable Tools — Scotland
@@ -10381,6 +10488,8 @@ A child’s plan and a lead professional can coordinate services. Referral to th
 
 The Children (Care, Care Experience and Services Planning) (Scotland) Act 2026 has staged commencement. SSI 2026/258 brought specified provisions into force on 30 September 2026, including section 29 concerning services taking cross-border placements. Some listed provisions commence only for consultation or other specified purposes. Read the schedule and operative provision before asserting a new duty; this is not commencement of every advocacy or family group decision-making reform.
 
+SSI 2026/335 names 1 December 2026 for sections 2(3) (trauma in children’s hearings) and 6(3) (movement restrictions) of the Children (Care and Justice) (Scotland) Act 2024. The Government considers this effective. The scrutiny committee questioned the omission of sections 2(1) and 6(1). Check subsequent commencement and legal advice. Sections 3(1), 3(7) and 27(1)–(4) are commenced here only for specified regulation-making purposes concerning emergency secure placements and service approval. This instrument alone does not authorise a placement.
+
 Local pathway:
 Use the child’s account and daily-life evidence alongside family strengths and protection concerns.
 Apply GIRFEC and current national child-protection guidance without treating a wellbeing concern as automatic compulsory authority.
@@ -10412,6 +10521,8 @@ https://www.gov.scot/policies/girfec/
 https://www.legislation.gov.uk/ukpga/1995/36/contents
 https://www.legislation.gov.uk/asp/2011/1/contents
 https://www.legislation.gov.uk/ssi/2026/258/pdfs/ssi_20260258_en.pdf
+https://www.legislation.gov.uk/ssi/2026/335/pdfs/ssi_20260335_en.pdf
+https://www.parliament.scot/chamber-and-committees/committees/committee-reports/dplr/2026/12/1/dplrs072026r22
 
 ```
 
@@ -10733,7 +10844,7 @@ Discussion: Arrange suitable communication support, correct the inaccurate infer
 # Source Library — Scotland — Scotland
 
 Jurisdiction: Scotland
-Final learning guide. See the Source Library for references and review scope. Independent Scotland practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/scotland/source-library.html
 
 # Source Library — Scotland practice guide
@@ -10794,6 +10905,8 @@ Scottish Social Services Council (SSSC)
 - [Children (Scotland) Act 1995](https://www.legislation.gov.uk/ukpga/1995/36/contents)
 - [Children’s Hearings (Scotland) Act 2011](https://www.legislation.gov.uk/asp/2011/1/contents)
 - [Scottish children’s reform: first commencement schedule](https://www.legislation.gov.uk/ssi/2026/258/pdfs/ssi_20260258_en.pdf)
+- [Commencement No. 4, regulation 2](https://www.legislation.gov.uk/ssi/2026/335/pdfs/ssi_20260335_en.pdf)
+- [Scottish Parliament scrutiny report, paragraphs 5–11](https://www.parliament.scot/chamber-and-committees/committees/committee-reports/dplr/2026/12/1/dplrs072026r22)
 
 
 ### Rights, Culture and Recording — Scotland
@@ -10821,10 +10934,13 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
-Children (Care and Justice) commencement instrument SSI 2026/335 and the 1 December scrutiny committee report require detailed follow-up, including purpose limits and drafting concerns. No blanket commencement claim is made here.
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+SSI 2026/335 and the scrutiny report have been checked. Verify any subsequent commencement of sections 2(1) and 6(1) and implementing regulations before relying on the amendments.
 
 
-Targeted editorial corrections through 2026-12-08: safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-12-16: safeguarding, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -13478,7 +13594,7 @@ Discussion: Identify the disability-related barrier and the applicable adjustmen
 # Source Library — Northern Ireland — Northern Ireland
 
 Jurisdiction: Northern Ireland
-Final learning guide. See the Source Library for references and review scope. Independent Northern Ireland practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/northern-ireland/source-library.html
 
 # Source Library — Northern Ireland practice guide
@@ -13563,6 +13679,9 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
 
 
 Targeted editorial corrections through 2026-12-08: mha, children, rights. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
@@ -13775,7 +13894,7 @@ Confirm your professional role, competence and any specialist authority needed. 
 # Learning Flashcards — Ireland — Ireland
 
 Jurisdiction: Ireland
-Final learning guide. See the Source Library for references and review scope. Independent Ireland practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/ireland/learning-flashcards.html
 
 # Learning Flashcards — Ireland practice guide
@@ -13850,7 +13969,7 @@ The Assisted Decision-Making (Capacity) Act 2015, as amended, uses a functional,
 
 ### Which distinction must be kept clear?
 
-Decision-making assistants, co-decision-makers and court-appointed decision-making representatives have different functions. Enduring powers of attorney and advance healthcare directives require their own checks. The Decision Support Service (DSS) registers or supervises relevant arrangements and provides Codes; it does not itself become the person’s decision-maker.
+For a court-appointed decision-making representative, DSS guidance sets the first annual report deadline within 12 months of the representation order. Submit each subsequent report within 12 months of the previous submission. Check the order and current DSS instructions. Other decision support roles have separate reporting rules.
 
 
 ### What are the key local actions?
@@ -13906,7 +14025,7 @@ The Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides
 
 ### Which distinction must be kept clear?
 
-On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
+For non-acute community residential mental health centres, MHC Standard 2.1 puts residents at the centre of planning. Record communication needs in the care plan, support access to advocates or peers, and revise the plan as the resident’s goals change. Check commencement and the centre’s regulatory status separately.
 
 
 ### What are the key local actions?
@@ -14056,7 +14175,7 @@ The Assisted Decision-Making (Capacity) Act 2015, as amended, uses a functional,
 
 ### Decision-Making and Capacity — Ireland: Which distinction must be kept clear?
 
-Decision-making assistants, co-decision-makers and court-appointed decision-making representatives have different functions. Enduring powers of attorney and advance healthcare directives require their own checks. The Decision Support Service (DSS) registers or supervises relevant arrangements and provides Codes; it does not itself become the person’s decision-maker.
+For a court-appointed decision-making representative, DSS guidance sets the first annual report deadline within 12 months of the representation order. Submit each subsequent report within 12 months of the previous submission. Check the order and current DSS instructions. Other decision support roles have separate reporting rules.
 
 ### Decision-Making and Capacity — Ireland: What are the key local actions?
 
@@ -14096,7 +14215,7 @@ The Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides
 
 ### Mental Health — Ireland: Which distinction must be kept clear?
 
-On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
+For non-acute community residential mental health centres, MHC Standard 2.1 puts residents at the centre of planning. Record communication needs in the care plan, support access to advocates or peers, and revise the plan as the resident’s goals change. Check commencement and the centre’s regulatory status separately.
 
 ### Mental Health — Ireland: What are the key local actions?
 
@@ -14884,7 +15003,7 @@ Editorial expansion: 8 September 2026. The sources support the distinctions taug
 # Decision-Making and Capacity — Ireland — Ireland
 
 Jurisdiction: Ireland
-Final learning guide. See the Source Library for references and review scope. Independent Ireland practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/ireland/assisted-decision-making-and-capacity-ireland.html
 
 # Decision-Making and Capacity — Ireland
@@ -14898,6 +15017,8 @@ Identify the precise decision, provide practical decision support, apply the loc
 The Assisted Decision-Making (Capacity) Act 2015, as amended, uses a functional, decision- and time-specific approach. Presume capacity, provide support and consider understanding, retention, use or weighing of relevant information, and communication. The person’s will and preferences are central to the statutory approach.
 
 Decision-making assistants, co-decision-makers and court-appointed decision-making representatives have different functions. Enduring powers of attorney and advance healthcare directives require their own checks. The Decision Support Service (DSS) registers or supervises relevant arrangements and provides Codes; it does not itself become the person’s decision-maker.
+
+For a court-appointed decision-making representative, DSS guidance sets the first annual report deadline within 12 months of the representation order. Submit each subsequent report within 12 months of the previous submission. Check the order and current DSS instructions. Other decision support roles have separate reporting rules.
 
 ## Start with the decision and the support
 
@@ -14953,8 +15074,11 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [DSS capacity and decision-support Code](https://www.decisionsupportservice.ie/resources/codes-practice/code-practice-supporting-decision-making-and-assessing-capacity)
 - [Assisted Decision-Making (Capacity) Act 2015](https://www.irishstatutebook.ie/eli/2015/act/64/enacted/en/html)
 - [DSS guidance materials](https://www.decisionsupportservice.ie/resources/guidance-materials)
+- [DSS annual report guidelines for decision-making representatives](https://decisionsupportservice.ie/sites/default/files/2025-08/Annual%20report%20guidelines%20for%20decision-making%20representatives.pdf)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
+
+Targeted editorial update: 2026-12-16. Limited to the identified corrections; other source-check dates are unchanged.
 
 
 ---
@@ -15038,7 +15162,7 @@ Editorial expansion: 8 September 2026. The sources support the distinctions taug
 # Mental Health — Ireland — Ireland
 
 Jurisdiction: Ireland
-Final learning guide. See the Source Library for references and review scope. Independent Ireland practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/ireland/mental-health-ireland.html
 
 # Mental Health — Ireland
@@ -15054,6 +15178,8 @@ The Mental Health Act 2026 was signed into law on 7 May 2026. Section 1 provides
 For a real case, identify the operative provisions and current Mental Health Commission (MHC) guidance. The existing 2001 framework has separate application, medical recommendation and consultant-psychiatrist admission stages, with independent tribunal safeguards. Explain the route actually in force for the person rather than mixing stages from old and new legislation.
 
 On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
+
+For non-acute community residential mental health centres, MHC Standard 2.1 puts residents at the centre of planning. Record communication needs in the care plan, support access to advocates or peers, and revise the plan as the resident’s goals change. Check commencement and the centre’s regulatory status separately.
 
 ## Assess the crisis in context
 
@@ -15111,10 +15237,11 @@ Ask a supervisor to identify a missing fact that could change your conclusion. R
 - [Mental Health Act 2001](https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html)
 - [Mental Health Commission](https://www.mhcirl.ie/)
 - [MHC: community residential mental-health standards](https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres)
+- [MHC residential standards, 2.1.4–2.1.8](https://www.mhcirl.ie/sites/default/files/2026-10/MHC%20National%20Standards%20for%20Community%20%28Residential%29%20Mental%20Health%20Centres%20Oct%202026.pdf)
 
 Editorial expansion: 8 September 2026. The sources support the distinctions taught here; check their current text, amendments, commencement and applicable local procedure before operational use. Independent practitioner review has not been recorded.
 
-Targeted editorial update: 2026-12-08. Limited to the identified corrections; other source-check dates are unchanged.
+Targeted editorial update: 2026-12-16. Limited to the identified corrections; other source-check dates are unchanged.
 
 
 ---
@@ -15355,7 +15482,7 @@ Editorial expansion: 8 September 2026. The sources support the distinctions taug
 # Quick Reference — Ireland — Ireland
 
 Jurisdiction: Ireland
-Final learning guide. See the Source Library for references and review scope. Independent Ireland practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/ireland/quick-reference.html
 
 # Practice reference — Ireland practice guide
@@ -15413,6 +15540,8 @@ The Assisted Decision-Making (Capacity) Act 2015, as amended, uses a functional,
 
 Decision-making assistants, co-decision-makers and court-appointed decision-making representatives have different functions. Enduring powers of attorney and advance healthcare directives require their own checks. The Decision Support Service (DSS) registers or supervises relevant arrangements and provides Codes; it does not itself become the person’s decision-maker.
 
+For a court-appointed decision-making representative, DSS guidance sets the first annual report deadline within 12 months of the representation order. Submit each subsequent report within 12 months of the previous submission. Check the order and current DSS instructions. Other decision support roles have separate reporting rules.
+
 
 - State the precise decision and provide accessible information and communication support.
 - Use the DSS capacity-assessment Code and record evidence against the relevant functional abilities.
@@ -15426,6 +15555,7 @@ Use the appropriate DSS complaint or court route for concerns about arrangements
 - [DSS capacity and decision-support Code](https://www.decisionsupportservice.ie/resources/codes-practice/code-practice-supporting-decision-making-and-assessing-capacity)
 - [Assisted Decision-Making (Capacity) Act 2015](https://www.irishstatutebook.ie/eli/2015/act/64/enacted/en/html)
 - [DSS guidance materials](https://www.decisionsupportservice.ie/resources/guidance-materials)
+- [DSS annual report guidelines for decision-making representatives](https://decisionsupportservice.ie/sites/default/files/2025-08/Annual%20report%20guidelines%20for%20decision-making%20representatives.pdf)
 
 
 ## Restrictions and Liberty — Ireland
@@ -15455,6 +15585,8 @@ For a real case, identify the operative provisions and current Mental Health Com
 
 On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
 
+For non-acute community residential mental health centres, MHC Standard 2.1 puts residents at the centre of planning. Record communication needs in the care plan, support access to advocates or peers, and revise the plan as the resident’s goals change. Check commencement and the centre’s regulatory status separately.
+
 
 - Check the commencement record and current MHC operational guidance before choosing forms, criteria or time limits.
 - Identify voluntary alternatives and the purpose of the proposed assessment, admission or treatment.
@@ -15470,6 +15602,7 @@ The person needs an accessible explanation of their status, legal support and th
 - [Mental Health Act 2001](https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html)
 - [Mental Health Commission](https://www.mhcirl.ie/)
 - [MHC: community residential mental-health standards](https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres)
+- [MHC residential standards, 2.1.4–2.1.8](https://www.mhcirl.ie/sites/default/files/2026-10/MHC%20National%20Standards%20for%20Community%20%28Residential%29%20Mental%20Health%20Centres%20Oct%202026.pdf)
 
 
 ## Adult Safeguarding — Ireland
@@ -15558,7 +15691,7 @@ Work with fictional information. Separate the person’s words, evidence and ana
 # Printable Tools — Ireland — Ireland
 
 Jurisdiction: Ireland
-Final learning guide. See the Source Library for references and review scope. Independent Ireland practitioner review is not recorded.
+Selected teaching updates on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/ireland/printable-tools.html
 
 # Printable Tools — Ireland
@@ -15675,6 +15808,8 @@ The Assisted Decision-Making (Capacity) Act 2015, as amended, uses a functional,
 
 Decision-making assistants, co-decision-makers and court-appointed decision-making representatives have different functions. Enduring powers of attorney and advance healthcare directives require their own checks. The Decision Support Service (DSS) registers or supervises relevant arrangements and provides Codes; it does not itself become the person’s decision-maker.
 
+For a court-appointed decision-making representative, DSS guidance sets the first annual report deadline within 12 months of the representation order. Submit each subsequent report within 12 months of the previous submission. Check the order and current DSS instructions. Other decision support roles have separate reporting rules.
+
 Local pathway:
 State the precise decision and provide accessible information and communication support.
 Use the DSS capacity-assessment Code and record evidence against the relevant functional abilities.
@@ -15704,6 +15839,7 @@ Sources:
 https://www.decisionsupportservice.ie/resources/codes-practice/code-practice-supporting-decision-making-and-assessing-capacity
 https://www.irishstatutebook.ie/eli/2015/act/64/enacted/en/html
 https://www.decisionsupportservice.ie/resources/guidance-materials
+https://decisionsupportservice.ie/sites/default/files/2025-08/Annual%20report%20guidelines%20for%20decision-making%20representatives.pdf
 
 ```
 
@@ -15763,6 +15899,8 @@ For a real case, identify the operative provisions and current Mental Health Com
 
 On 2 November 2026 the Mental Health Commission published National Standards for Community (Residential) Mental Health Centres (other than acute mental health centres). These support preparation for the Mental Health Act 2026 framework. The publication announcement does not establish commencement of the whole Act or all registration, inspection and enforcement provisions. Consult the full standards and applicable commencement instruments before treating a requirement as operational.
 
+For non-acute community residential mental health centres, MHC Standard 2.1 puts residents at the centre of planning. Record communication needs in the care plan, support access to advocates or peers, and revise the plan as the resident’s goals change. Check commencement and the centre’s regulatory status separately.
+
 Local pathway:
 Check the commencement record and current MHC operational guidance before choosing forms, criteria or time limits.
 Identify voluntary alternatives and the purpose of the proposed assessment, admission or treatment.
@@ -15794,6 +15932,7 @@ https://www.gov.ie/en/department-of-health/press-releases/mental-health-act-2026
 https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html
 https://www.mhcirl.ie/
 https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres
+https://www.mhcirl.ie/sites/default/files/2026-10/MHC%20National%20Standards%20for%20Community%20%28Residential%29%20Mental%20Health%20Centres%20Oct%202026.pdf
 
 ```
 
@@ -16199,7 +16338,7 @@ Discussion: Clarify the purpose and the minimum information actually required, t
 # Source Library — Ireland — Ireland
 
 Jurisdiction: Ireland
-Final learning guide. See the Source Library for references and review scope. Independent Ireland practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/ireland/source-library.html
 
 # Source Library — Ireland practice guide
@@ -16232,6 +16371,7 @@ CORU Social Workers Registration Board
 - [DSS capacity and decision-support Code](https://www.decisionsupportservice.ie/resources/codes-practice/code-practice-supporting-decision-making-and-assessing-capacity)
 - [Assisted Decision-Making (Capacity) Act 2015](https://www.irishstatutebook.ie/eli/2015/act/64/enacted/en/html)
 - [DSS guidance materials](https://www.decisionsupportservice.ie/resources/guidance-materials)
+- [DSS annual report guidelines for decision-making representatives](https://decisionsupportservice.ie/sites/default/files/2025-08/Annual%20report%20guidelines%20for%20decision-making%20representatives.pdf)
 
 
 ### Restrictions and Liberty — Ireland
@@ -16246,6 +16386,7 @@ CORU Social Workers Registration Board
 - [Mental Health Act 2001](https://www.irishstatutebook.ie/eli/2001/act/25/enacted/en/html)
 - [Mental Health Commission](https://www.mhcirl.ie/)
 - [MHC: community residential mental-health standards](https://www.mhcirl.ie/news/mhc-publishes-irelands-first-national-standards-community-mental-health-centres)
+- [MHC residential standards, 2.1.4–2.1.8](https://www.mhcirl.ie/sites/default/files/2026-10/MHC%20National%20Standards%20for%20Community%20%28Residential%29%20Mental%20Health%20Centres%20Oct%202026.pdf)
 
 
 ### Adult Safeguarding — Ireland
@@ -16285,12 +16426,15 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
-The full community residential standards and newly linked DSS reporting/register guidance need document-level review before detailed compliance additions.
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+The targeted check covers MHC Standard 2.1 and DSS annual reporting intervals for representatives. Other standards, register access and role-specific requirements remain open.
 
 S.I. 50/2026 and its 17 February commencement are verified. Individual award and registration-route applicability still require CORU confirmation. Other enactment announcements do not establish provision-by-provision commencement.
 
 
-Targeted editorial corrections through 2026-12-08: foundations, mha. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
+Targeted editorial corrections through 2026-12-16: foundations, mca, mha. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.
 
 
 ---
@@ -18965,7 +19109,7 @@ Discussion: Check the current collection-notification requirements and any appli
 # Source Library — Aotearoa New Zealand — Aotearoa New Zealand
 
 Jurisdiction: Aotearoa New Zealand
-Final learning guide. See the Source Library for references and review scope. Independent Aotearoa New Zealand practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/new-zealand/source-library.html
 
 # Source Library — Aotearoa New Zealand practice guide
@@ -19055,6 +19199,9 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
 
 The SWRB practical-experience policy and identified October Oranga Tamariki policies have been reviewed for the stated teaching points. Individual registration eligibility, role-specific implementation and inaccessible consolidated statutory texts remain to be checked.
 
@@ -21708,7 +21855,7 @@ Discussion: Clarify the housing decision, the relevant information and the appli
 # Source Library — New South Wales — New South Wales
 
 Jurisdiction: New South Wales
-Final learning guide. See the Source Library for references and review scope. Independent New South Wales practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/australia-nsw/source-library.html
 
 # Source Library — New South Wales practice guide
@@ -21794,7 +21941,10 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
-December amendment F2026L01650 still needs full schedule and commencement verification before detailed changes are taught.
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+The 1 December Aged Care Rules compilation identifies F2026L01650. Its individual schedules and commencement still require verification before detailed changes are taught.
 
 The aged-care definition amendment is verified. Equivalence of the newly hosted AASW Code of Ethics 2020 remains unverified; current consolidated statutory texts and detailed amendment comparisons remain outstanding.
 
@@ -24446,7 +24596,7 @@ Discussion: Identify the organisation’s legal status, purpose of disclosure an
 # Source Library — Ontario — Ontario
 
 Jurisdiction: Ontario
-Final learning guide. See the Source Library for references and review scope. Independent Ontario practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/canada-ontario/source-library.html
 
 # Source Library — Ontario practice guide
@@ -24532,6 +24682,9 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
 
 The identified AI and older-adult articles and planned exam rollout have been reviewed. Exact exam dates and individual applicability remain to be confirmed; the draft-policy consultation is not an operative requirement.
 
@@ -27179,7 +27332,7 @@ Discussion: Check whether Part 2 applies and what the request, consent and curre
 # Source Library — California — California
 
 Jurisdiction: California
-Final learning guide. See the Source Library for references and review scope. Independent California practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/united-states-california/source-library.html
 
 # Source Library — California practice guide
@@ -27267,6 +27420,9 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
 
 The BBS 2026 legislative table is now verified, including its future effective dates. Detailed chapter text and application remain unverified; several current statutory section URLs remain inaccessible.
 
@@ -29938,7 +30094,7 @@ Discussion: Identify the rights affected, the purpose of the restriction and rea
 # Source Library — Victoria — Victoria
 
 Jurisdiction: Victoria
-Final learning guide. See the Source Library for references and review scope. Independent Victoria practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/australia-victoria/source-library-victoria.html
 
 # Source Library — Victoria practice guide
@@ -30030,7 +30186,10 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
-December amendment F2026L01650 still needs full schedule and commencement verification before detailed changes are taught.
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+The 1 December Aged Care Rules compilation identifies F2026L01650. Its individual schedules and commencement still require verification before detailed changes are taught.
 
 The aged-care definition amendment is verified. Equivalence of the newly hosted AASW Code of Ethics 2020 remains unverified; current consolidated statutory texts and detailed amendment comparisons remain outstanding.
 
@@ -32684,7 +32843,7 @@ Discussion: Determine the provider’s actual legal obligations and purpose of s
 # Source Library — British Columbia — British Columbia
 
 Jurisdiction: British Columbia
-Final learning guide. See the Source Library for references and review scope. Independent British Columbia practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/canada-british-columbia/source-library-british-columbia.html
 
 # Source Library — British Columbia practice guide
@@ -32770,7 +32929,10 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
-The 8 December published-source search did not locate a verified later appeal, stay or extension order. No completed court-register search was obtained; later filings and orders remain unverified. Do not infer that none exists.
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+The 16 December published-source search did not locate a verified later appeal, stay or extension order. No completed court-register search was obtained; later filings and orders remain unverified. Do not infer that none exists.
 
 2026 BCSC 1416: paragraphs 1115–1127 of the supplied reasons verify the declarations and their six-month suspension. No verified later appeal decision, stay or extension was located in the 22 October published-source search. The CSO register search required a CAPTCHA and was not completed. A separately entered order, later filings/orders, variation and legislative response remain unverified; absence of a located result does not establish that none exists.
 
@@ -35416,7 +35578,7 @@ Discussion: Check the record’s coverage under state mental-hygiene law and any
 # Source Library — New York — New York
 
 Jurisdiction: New York
-Final learning guide. See the Source Library for references and review scope. Independent New York practitioner review is not recorded.
+Selected source checks on 16 December 2026. See the Source Library for open checks. This is not a full independent practitioner review.
 Source: https://social-work-resource.netlify.app/learning/united-states-new-york/source-library-new-york.html
 
 # Source Library — New York practice guide
@@ -35504,6 +35666,9 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
+
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
 
 The November 2026 SCN operations manual remains a document-level review lead.
 

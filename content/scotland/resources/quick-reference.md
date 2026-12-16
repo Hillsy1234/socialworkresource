@@ -140,6 +140,8 @@ A child’s plan and a lead professional can coordinate services. Referral to th
 
 The Children (Care, Care Experience and Services Planning) (Scotland) Act 2026 has staged commencement. SSI 2026/258 brought specified provisions into force on 30 September 2026, including section 29 concerning services taking cross-border placements. Some listed provisions commence only for consultation or other specified purposes. Read the schedule and operative provision before asserting a new duty; this is not commencement of every advocacy or family group decision-making reform.
 
+SSI 2026/335 names 1 December 2026 for sections 2(3) (trauma in children’s hearings) and 6(3) (movement restrictions) of the Children (Care and Justice) (Scotland) Act 2024. The Government considers this effective. The scrutiny committee questioned the omission of sections 2(1) and 6(1). Check subsequent commencement and legal advice. Sections 3(1), 3(7) and 27(1)–(4) are commenced here only for specified regulation-making purposes concerning emergency secure placements and service approval. This instrument alone does not authorise a placement.
+
 
 - Use the child’s account and daily-life evidence alongside family strengths and protection concerns.
 - Apply GIRFEC and current national child-protection guidance without treating a wellbeing concern as automatic compulsory authority.
@@ -155,6 +157,8 @@ Children should receive accessible explanations and appropriate advocacy or lega
 - [Children (Scotland) Act 1995](https://www.legislation.gov.uk/ukpga/1995/36/contents)
 - [Children’s Hearings (Scotland) Act 2011](https://www.legislation.gov.uk/asp/2011/1/contents)
 - [Scottish children’s reform: first commencement schedule](https://www.legislation.gov.uk/ssi/2026/258/pdfs/ssi_20260258_en.pdf)
+- [Commencement No. 4, regulation 2](https://www.legislation.gov.uk/ssi/2026/335/pdfs/ssi_20260335_en.pdf)
+- [Scottish Parliament scrutiny report, paragraphs 5–11](https://www.parliament.scot/chamber-and-committees/committees/committee-reports/dplr/2026/12/1/dplrs072026r22)
 
 
 ## Rights, Culture and Recording — Scotland

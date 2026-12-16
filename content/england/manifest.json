@@ -49,7 +49,7 @@
       "topicId": "flashcards",
       "jurisdiction": "england",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "student-asye-pathway",
@@ -162,7 +162,7 @@
       "topicId": "dols",
       "jurisdiction": "england",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "mha",
@@ -200,7 +200,7 @@
       "topicId": "children",
       "jurisdiction": "england",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": "2026-12-08"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "rights",
@@ -226,7 +226,7 @@
       "topicId": "quick-reference",
       "jurisdiction": "england",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "templates",
@@ -265,7 +265,7 @@
       "topicId": "scenarios",
       "jurisdiction": "england",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": "2026-10-22"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "sources",
@@ -278,7 +278,7 @@
       "topicId": "sources",
       "jurisdiction": "england",
       "sourceCheckedAt": "2026-07-24",
-      "editorialUpdatedAt": "2026-12-08"
+      "editorialUpdatedAt": "2026-12-16"
     },
     {
       "id": "about-us",
@@ -665,6 +665,10 @@
         {
           "prompt": "Which September 2026 safeguarding changes are now operative in England?",
           "answer": "KCSIE 2026 replaced the previous edition on 1 September. The section 16LA children’s information-sharing duty took effect on 30 September: use the final DfE guidance and check its scope, conditions and data-protection safeguards."
+        },
+        {
+          "prompt": "What must an English care plan say about sibling contact for a child in care from 16 December 2026?",
+          "answer": "Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review."
         }
       ]
     },
@@ -1550,9 +1554,10 @@
       "prompts": [
         "What restrictions are in place?",
         "What are the person's wishes and feelings?",
-        "Which authorisation route may be needed?"
+        "Which authorisation route may be needed?",
+        "How would you distinguish distress about the environment from objection to treatment?"
       ],
-      "reveal": "Use a multifactorial assessment, explore consent and objection carefully, and seek DoLS or legal advice where Article 5 may be engaged."
+      "reveal": "Use a multifactorial assessment, explore consent and objection carefully, and seek DoLS or legal advice where Article 5 may be engaged. Compare Sheffield Teaching Hospitals v AB [2026] EWCOP 66 (T3). Check the purpose and actual impact of restrictions. Its finding about short hospital interventions cannot simply be transferred to continuing restrictions in a care home."
     },
     {
       "title": "MHA, MCA, or DoLS?",
@@ -1642,6 +1647,21 @@
         "Which payment scheme and alternative lawful arrangements apply?"
       ],
       "reveal": "Check specific authority rather than the deputy’s title. Re Direct Payments [2026] EWCOP 42 (T2) identifies welfare decisions within management of direct payments. Obtain advice on authority and the scheme; it does not mean everyone managing payments must become a deputy."
+    },
+    {
+      "title": "Siblings living apart",
+      "summary": "A child under a care order wants to see her half-brother. They live with different carers. Her plan says “family time as agreed”, but there have been no visits for six weeks.",
+      "routes": [
+        "children",
+        "quick-reference",
+        "sources"
+      ],
+      "prompts": [
+        "What would you ask each child privately?",
+        "How would you check the legal position and safety of contact?",
+        "Who will arrange transport, and when will you check the plan is working?"
+      ],
+      "reveal": "Check the care order, any contact orders and each child’s wishes and welfare. Explore practical barriers and agree who will help. Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review."
     }
   ],
   "printableTemplates": [
@@ -1720,10 +1740,10 @@
   ],
   "id": "england",
   "label": "England practice guide",
-  "version": "2026-12-08-legal-update",
+  "version": "2026-12-16-legal-update",
   "hero": "A practical learning hub for Care Act, MCA, DoLS, Mental Health Act, safeguarding, social work theory, children’s models, equality, human rights, and evidence-led recording.",
   "alerts": [
-    "Targeted legal update: 22 October 2026; see the modules for scope and sources.",
+    "Sibling contact duties changed on 16 December 2026. See Children, Families, and Transitions for the new care planning requirements.",
     "KCSIE 2026 and the section 16LA information-sharing duty are now operative in England.",
     "Check provision-specific MHA commencement and the September/October case-law notes."
   ],

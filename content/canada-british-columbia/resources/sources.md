@@ -81,7 +81,10 @@ The further 22 October check retried all 64 previously unresolved URLs: 22 yield
 
 December review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.
 
-The 8 December published-source search did not locate a verified later appeal, stay or extension order. No completed court-register search was obtained; later filings and orders remain unverified. Do not infer that none exists.
+
+Source follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.
+
+The 16 December published-source search did not locate a verified later appeal, stay or extension order. No completed court-register search was obtained; later filings and orders remain unverified. Do not infer that none exists.
 
 2026 BCSC 1416: paragraphs 1115–1127 of the supplied reasons verify the declarations and their six-month suspension. No verified later appeal decision, stay or extension was located in the 22 October published-source search. The CSO register search required a CAPTCHA and was not completed. A separately entered order, later filings/orders, variation and legislative response remain unverified; absence of a located result does not establish that none exists.
 

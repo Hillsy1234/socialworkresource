@@ -17,3 +17,9 @@ These flashcards summarise learning points from the resource. For live cases, al
 ## Targeted revision — 22 October 2026
 
 The interactive decks now include the September safeguarding changes, MHA commencement, capacity concerns in TDB, direct-payment deputy authority and the October liberty cases. Read the linked modules and Source Library for judgment status and limits.
+
+## Sibling contact in England — 16 December 2026
+
+What must an English care plan say about sibling contact for a child in care from 16 December 2026?
+
+Record the nature and intended frequency of contact with each sibling. If there is no arrangement, record why and what steps the authority will take. Amend existing care plans at the next statutory review.

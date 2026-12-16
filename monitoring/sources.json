@@ -1507,6 +1507,26 @@
       "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
     },
     {
+      "id": "2ccf10a2a1f0e8b7",
+      "url": "https://www.parliament.scot/chamber-and-committees/committees/committee-reports/dplr/2026/12/1/dplrs072026r22",
+      "title": "Scottish Parliament scrutiny report, paragraphs 5–11",
+      "publisher": "www.parliament.scot",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "scotland"
+      ],
+      "references": [
+        {
+          "jurisdiction": "scotland",
+          "id": "children",
+          "title": "Children, Families and Transitions — Scotland",
+          "path": "content/scotland/resources/children.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
+    },
+    {
       "id": "2ce4975b01fbf0ac",
       "url": "https://socialcare.wales/qualifications-funding/social-work-qualifications/consolidation-programme-questions",
       "title": "Social Care Wales consolidation questions",
@@ -2006,6 +2026,32 @@
         }
       ],
       "coverageNote": "Checks this URL only; a portal does not cover every linked law or document."
+    },
+    {
+      "id": "3e7d633b3a575fec",
+      "url": "https://www.socialworkengland.org.uk/news/strengthened-education-standards-to-better-prepare-social-work-students-for-practice/",
+      "title": "Social Work England education standards",
+      "publisher": "www.socialworkengland.org.uk",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "england"
+      ],
+      "references": [
+        {
+          "jurisdiction": "england",
+          "id": "foundations",
+          "title": "Professional Foundations",
+          "path": "modules/01-Professional-Foundations.md"
+        },
+        {
+          "jurisdiction": "england",
+          "id": "student-asye-pathway",
+          "title": "Student and ASYE Pathway",
+          "path": "STUDENT_ASYE_PATHWAY.md"
+        }
+      ],
+      "coverageNote": "Check the linked text, jurisdiction and effective dates before use. Access alone does not verify legal effect."
     },
     {
       "id": "4105a8c2adb23533",
@@ -3202,6 +3248,32 @@
       "coverageNote": "Checks this URL only; a portal does not cover every linked law or document."
     },
     {
+      "id": "6987e1f018ee7978",
+      "url": "https://www.gov.uk/government/publications/sibling-contact-for-children-in-care",
+      "title": "DfE supplementary statutory guidance on sibling contact",
+      "publisher": "www.gov.uk",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "england"
+      ],
+      "references": [
+        {
+          "jurisdiction": "england",
+          "id": "children",
+          "title": "Children, Families, and Transitions",
+          "path": "modules/07-Children-Families-and-Transitions.md"
+        },
+        {
+          "jurisdiction": "england",
+          "id": "sources",
+          "title": "Source Library",
+          "path": "SOURCE_LIBRARY.md"
+        }
+      ],
+      "coverageNote": "Check the linked text, jurisdiction and effective dates before use. Access alone does not verify legal effect."
+    },
+    {
       "id": "69c564ca98911793",
       "url": "https://www.gov.scot/publications/adult-support-protection-scotland-act-2007-guidance-general-practice/pages/32/",
       "title": "Adult Support and Protection capacity guidance",
@@ -3350,6 +3422,39 @@
         }
       ],
       "coverageNote": "Checks this URL only; a portal does not cover every linked law or document."
+    },
+    {
+      "id": "70cf41127ccff3ac",
+      "url": "https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf",
+      "title": "Commencement dates, SI 2026/1165, regulations 4–6",
+      "publisher": "www.legislation.gov.uk",
+      "category": "legislation",
+      "kind": "document",
+      "jurisdictions": [
+        "england",
+        "wales"
+      ],
+      "references": [
+        {
+          "jurisdiction": "england",
+          "id": "children",
+          "title": "Children, Families, and Transitions",
+          "path": "modules/07-Children-Families-and-Transitions.md"
+        },
+        {
+          "jurisdiction": "england",
+          "id": "sources",
+          "title": "Source Library",
+          "path": "SOURCE_LIBRARY.md"
+        },
+        {
+          "jurisdiction": "wales",
+          "id": "children",
+          "title": "Children, Families and Transitions",
+          "path": "content/wales/resources/children.md"
+        }
+      ],
+      "coverageNote": "Check the linked text, jurisdiction and effective dates before use. Access alone does not verify legal effect."
     },
     {
       "id": "712e34409811781f",
@@ -4018,6 +4123,26 @@
         }
       ],
       "coverageNote": "Checks this URL only; a portal does not cover every linked law or document."
+    },
+    {
+      "id": "829b058a97a982ba",
+      "url": "https://decisionsupportservice.ie/sites/default/files/2025-08/Annual%20report%20guidelines%20for%20decision-making%20representatives.pdf",
+      "title": "DSS annual report guidelines for decision-making representatives",
+      "publisher": "decisionsupportservice.ie",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "ireland"
+      ],
+      "references": [
+        {
+          "jurisdiction": "ireland",
+          "id": "mca",
+          "title": "Decision-Making and Capacity — Ireland",
+          "path": "content/ireland/resources/mca.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
     },
     {
       "id": "82d52e0bf3e35463",
@@ -5407,6 +5532,26 @@
       "coverageNote": "Checks this URL only; a portal does not cover every linked law or document."
     },
     {
+      "id": "acf189bba168f4f1",
+      "url": "https://www.mhcirl.ie/sites/default/files/2026-10/MHC%20National%20Standards%20for%20Community%20%28Residential%29%20Mental%20Health%20Centres%20Oct%202026.pdf",
+      "title": "MHC residential standards, 2.1.4–2.1.8",
+      "publisher": "www.mhcirl.ie",
+      "category": "policy",
+      "kind": "document",
+      "jurisdictions": [
+        "ireland"
+      ],
+      "references": [
+        {
+          "jurisdiction": "ireland",
+          "id": "mha",
+          "title": "Mental Health — Ireland",
+          "path": "content/ireland/resources/mha.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
+    },
+    {
       "id": "ad02adfcab9d80db",
       "url": "https://www.gov.scot/policies/mental-health/legislation-and-guidance/",
       "title": "Scottish mental-health law and guidance",
@@ -5876,6 +6021,39 @@
       "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
     },
     {
+      "id": "bd2b34e67a09d18d",
+      "url": "https://www.legislation.gov.uk/ukpga/2026/21/section/10",
+      "title": "Children’s Wellbeing and Schools Act 2026, section 10",
+      "publisher": "www.legislation.gov.uk",
+      "category": "legislation",
+      "kind": "document",
+      "jurisdictions": [
+        "england",
+        "wales"
+      ],
+      "references": [
+        {
+          "jurisdiction": "england",
+          "id": "children",
+          "title": "Children, Families, and Transitions",
+          "path": "modules/07-Children-Families-and-Transitions.md"
+        },
+        {
+          "jurisdiction": "england",
+          "id": "sources",
+          "title": "Source Library",
+          "path": "SOURCE_LIBRARY.md"
+        },
+        {
+          "jurisdiction": "wales",
+          "id": "children",
+          "title": "Children, Families and Transitions",
+          "path": "content/wales/resources/children.md"
+        }
+      ],
+      "coverageNote": "Check the linked text, jurisdiction and effective dates before use. Access alone does not verify legal effect."
+    },
+    {
       "id": "bd8a175a92523698",
       "url": "https://www.disabilitysupport.govt.nz/disabled-people/assessment-and-funding/how-to-access-support",
       "title": "DSS access to support",
@@ -5965,6 +6143,26 @@
           "id": "rights",
           "title": "Rights, Culture and Recording — New York",
           "path": "content/united-states-new-york/resources/rights.md"
+        }
+      ],
+      "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
+    },
+    {
+      "id": "bf9813719f4a4eec",
+      "url": "https://www.legislation.gov.uk/ssi/2026/335/pdfs/ssi_20260335_en.pdf",
+      "title": "Commencement No. 4, regulation 2",
+      "publisher": "www.legislation.gov.uk",
+      "category": "legislation",
+      "kind": "document",
+      "jurisdictions": [
+        "scotland"
+      ],
+      "references": [
+        {
+          "jurisdiction": "scotland",
+          "id": "children",
+          "title": "Children, Families and Transitions — Scotland",
+          "path": "content/scotland/resources/children.md"
         }
       ],
       "coverageNote": "Checks this specific official source URL. Linked documents and commencement changes require editorial review; inclusion does not certify legal completeness."
@@ -7031,6 +7229,32 @@
         }
       ],
       "coverageNote": "Checks this URL only; a portal does not cover every linked law or document."
+    },
+    {
+      "id": "e20aa7034bd823f0",
+      "url": "https://www.legislation.gov.uk/uksi/2026/1232/pdfs/uksi_20261232_en.pdf",
+      "title": "Care planning in England, SI 2026/1232, regulations 2–3",
+      "publisher": "www.legislation.gov.uk",
+      "category": "legislation",
+      "kind": "document",
+      "jurisdictions": [
+        "england"
+      ],
+      "references": [
+        {
+          "jurisdiction": "england",
+          "id": "children",
+          "title": "Children, Families, and Transitions",
+          "path": "modules/07-Children-Families-and-Transitions.md"
+        },
+        {
+          "jurisdiction": "england",
+          "id": "sources",
+          "title": "Source Library",
+          "path": "SOURCE_LIBRARY.md"
+        }
+      ],
+      "coverageNote": "Check the linked text, jurisdiction and effective dates before use. Access alone does not verify legal effect."
     },
     {
       "id": "e39373f553bc1bf1",

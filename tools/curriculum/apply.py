@@ -223,13 +223,14 @@ Editorial expansion: 8 September 2026. Check current law, commencement and local
     library.append('\n## Outstanding source checks\n\nThe further 22 October check retried all 64 previously unresolved URLs: 22 yielded substantive page content or authorised statute PDFs, 15 yielded portal/version listings or indexed primary content, 2 yielded only navigation, 1 remained blocked online but its supplied judgment was verified, and 24 remained unresolved. Retrieval is not a full legal review. Unresolved monitoring observations and detailed statutory checks remain open; historical comprehensive source-check dates are unchanged.')
     library.append('\nDecember review (8 December 2026): selected verified changes have been added where relevant. Other statutory applicability and inaccessible-source checks remain open. A changed webpage fingerprint is not proof of a legal change.')
     december_flags = {
-        'canada-british-columbia': 'The 8 December published-source search did not locate a verified later appeal, stay or extension order. No completed court-register search was obtained; later filings and orders remain unverified. Do not infer that none exists.',
-        'scotland': 'Children (Care and Justice) commencement instrument SSI 2026/335 and the 1 December scrutiny committee report require detailed follow-up, including purpose limits and drafting concerns. No blanket commencement claim is made here.',
-        'australia-nsw': 'December amendment F2026L01650 still needs full schedule and commencement verification before detailed changes are taught.',
-        'australia-victoria': 'December amendment F2026L01650 still needs full schedule and commencement verification before detailed changes are taught.',
-        'ireland': 'The full community residential standards and newly linked DSS reporting/register guidance need document-level review before detailed compliance additions.',
+        'canada-british-columbia': 'The 16 December published-source search did not locate a verified later appeal, stay or extension order. No completed court-register search was obtained; later filings and orders remain unverified. Do not infer that none exists.',
+        'scotland': 'SSI 2026/335 and the scrutiny report have been checked. Verify any subsequent commencement of sections 2(1) and 6(1) and implementing regulations before relying on the amendments.',
+        'australia-nsw': 'The 1 December Aged Care Rules compilation identifies F2026L01650. Its individual schedules and commencement still require verification before detailed changes are taught.',
+        'australia-victoria': 'The 1 December Aged Care Rules compilation identifies F2026L01650. Its individual schedules and commencement still require verification before detailed changes are taught.',
+        'ireland': 'The targeted check covers MHC Standard 2.1 and DSS annual reporting intervals for representatives. Other standards, register access and role-specific requirements remain open.',
         'united-states-new-york': 'The November 2026 SCN operations manual remains a document-level review lead.'
     }
+    library.append('\nSource follow-up — 16 December 2026. Changed and inaccessible links were retried across the resource. Portal responses, blocked documents and legal effects that could not be confirmed remain open. This was a targeted check, not a full practitioner review.')
     if jurisdiction in december_flags:
         library.append(december_flags[jurisdiction])
     if jurisdiction in follow_up_flags:
@@ -238,7 +239,10 @@ Editorial expansion: 8 September 2026. Check current law, commencement and local
     if updated_topics:
         library.append('\nTargeted editorial corrections through ' + latest_update + ': ' + ', '.join(updated_topics) + '. This is not a full re-review. Individually labelled secondary reports or inaccessible judgments require verification before operational reliance.')
         for companion in ['quick-reference', 'sources', 'flashcards', 'scenarios', 'student-pathway', 'printable-tools', 'case-route-finder', 'glossary']:
-            resources[companion]['editorialUpdatedAt'] = latest_update
+            # Only mark a companion updated if its content changed in this release.
+            if latest_update != '2026-12-16' or companion in ['quick-reference', 'flashcards', 'printable-tools'] or (jurisdiction == 'wales' and companion == 'scenarios'):
+                resources[companion]['editorialUpdatedAt'] = latest_update
+    resources['sources']['editorialUpdatedAt'] = '2026-12-16'
     if jurisdiction == 'canada-british-columbia':
         library = [s.replace('## Official sources by topic', '## Sources by topic, including judgment and outstanding subsequent checks') for s in library]
     write(manifest_path, json.dumps(m, ensure_ascii=False, indent=2))

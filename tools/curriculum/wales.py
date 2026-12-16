@@ -107,3 +107,10 @@ DATA['children']['sources'].append(S('DBS: September 2026 regulated-activity cha
 DATA['rights']['legal'] += '\n\nFrom 30 September 2026, the Information Commissioner’s functions transferred to the Information Commission under SI 2026/1015. The regulations preserve continuity for earlier acts and ongoing proceedings. This institutional change does not itself supply a legal basis for disclosing personal information; identify the applicable duty or power and data-protection conditions for the particular disclosure.'
 DATA['rights']['editorialUpdatedAt'] = '2026-10-22'
 DATA['rights']['sources'].append(S('Information Commission: transfer and continuity, SI 2026/1015', 'https://www.legislation.gov.uk/uksi/2026/1015/pdfs/uksi_20261015_en.pdf'))
+
+DATA['children']['legal'] += '\n\nFrom 16 December 2026, section 34 of the Children Act 1989 requires a local authority to allow a child in its care reasonable contact with full, half and step-siblings (by marriage or civil partnership), so far as consistent with the child’s welfare. Check any court orders and applicable restrictions. Use Welsh care planning rules and the Welsh code. The English placement notification and transitional review regulations do not apply in Wales.'
+DATA['children']['editorialUpdatedAt'] = '2026-12-16'
+DATA['children']['sources'].extend([{'title': 'Children’s Wellbeing and Schools Act 2026, section 10', 'url': 'https://www.legislation.gov.uk/ukpga/2026/21/section/10', 'category': 'legislation'}, {'title': 'Commencement dates, SI 2026/1165, regulations 4–6', 'url': 'https://www.legislation.gov.uk/uksi/2026/1165/pdfs/uksi_20261165_en.pdf', 'category': 'legislation'}])
+
+DATA['children']['case'] += ' The young person is under a care order and wants to keep seeing a half-sister after moving.'
+DATA['children']['answer'] += ' Ask both siblings what they want. Check welfare, orders and practical support for reasonable contact under section 34. Record who will organise and review it under Welsh arrangements.'

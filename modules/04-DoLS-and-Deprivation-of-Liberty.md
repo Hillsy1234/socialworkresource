@@ -4,7 +4,7 @@
 
 This module explains Deprivation of Liberty Safeguards, Court of Protection authorisation, and the changed legal position following the UK Supreme Court judgment on 2 June 2026.
 
-## Current Position: targeted update 22 October 2026
+## Current position
 
 On 2 June 2026, the UK Supreme Court handed down judgment in `[2026] UKSC 16`, changing the approach to what counts as deprivation of liberty. DHSC published an update on 15 June 2026.
 
@@ -17,6 +17,12 @@ DoLS has not disappeared. Where there is reason to believe a person is deprived 
 - for children, legal advice may be needed, including High Court inherent jurisdiction or Court of Protection depending on age and circumstances
 
 If in doubt, refer for DoLS or seek legal advice. DHSC has said a cautious approach is needed in borderline cases while the sector adjusts.
+
+## Hospital care and Article 5 — 16 December 2026
+
+In [Sheffield Teaching Hospitals NHS Foundation Trust v AB & Anor](https://caselaw.nationalarchives.gov.uk/ewcop/t3/2026/66) [2026] EWCOP 66 (T3), paragraphs 19–29, the court considered a birth plan and possible restrictions during recovery. It found that the planned measures did not amount to a deprivation of liberty on those facts. The anticipated interventions were brief and aimed at reducing distress and keeping AB safe. The evidence suggested distress about an unfamiliar environment, rather than opposition to the proposed delivery. The court did not infer valid consent from a lack of objection.
+
+**Practice point.** Ask what the person is communicating. Record how you distinguished distress from refusal, what adjustments were offered, and the purpose, frequency, duration and impact of any restrictions. Plan with the person, their supporters and the clinical team for care before and after treatment. Check capacity, best interests and authority for restraint separately. Reassess promptly if the person objects or restrictions intensify. Seek legal advice where the position is uncertain. This decision gives no general exemption for hospital care.
 
 ## What Changed in 2026
 
